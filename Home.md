@@ -1,4 +1,4 @@
-[Mobile-Pulse Notes](notes)
+[Mobile-Pulse Notes](Notes)
 
 
 # Architecture
