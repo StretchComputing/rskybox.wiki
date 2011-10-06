@@ -13,39 +13,39 @@
 
 ## App Engine REST APIs
 ### Crash Detect
-* [[Create Crash Detect API]]
-* [[Get a List of Crash Detects API]]
-* [[Get Crash Detect Info API]]
-* [[Update Crash Detect API]]
-* [[Get Crash Stack Data URL]]
+* [Create Crash Detect API](wiki/api/crash_detect/create)
+* [Get a List of Crash Detects API](wiki/api/crash_detect/list)
+* [Get Crash Detect Info API](wiki/api/crash_detect/get)
+* [Update Crash Detect API](wiki/api/crash_detect/update)
+* [Get Crash Stack Data URL](wiki/api/crash_detect/stack_data_url)
 
 ### Feedback
-* [[Create Feedback API]]
-* [[Get a List of Feedbacks API]]
-* [[Get Feedback Info API]]
-* [[Update Feedback API]]
-* [[Get Audio Feedback URL]]
+* [Create Feedback API]
+* [Get a List of Feedbacks API]
+* [Get Feedback Info API]
+* [Update Feedback API]
+* [Get Audio Feedback URL]
 
 ### Client Log
-* [[Create Client Log API]]
-* [[Get a List of Client Logs API]]
-* [[Get Client Log Info API]]
-* [[Update Client Log API]]
+* [Create Client Log API]
+* [Get a List of Client Logs API]
+* [Get Client Log Info API]
+* [Update Client Log API]
 
 ### User
-* [[Create User API]]
-* [[Get a List of Users API]]
-* [[Get User Info API]]
-* [[Update User API]]
+* [Create User API]
+* [Get a List of Users API]
+* [Get User Info API]
+* [Update User API]
 
 ### Beta Tester
-* [[Create Beta Tester API]]
-* [[Get a List of Beta Tester API]]
-* [[Get Beta Tester Info API]]
-* [[Update Beta Tester API]]
+* [Create Beta Tester API]
+* [Get a List of Beta Tester API]
+* [Get Beta Tester Info API]
+* [Update Beta Tester API]
 
 ### Mobile Carrier
-* [[Get a List of Mobile Carriers API]]
+* [Get a List of Mobile Carriers API]
 
 
 ## Limitations
