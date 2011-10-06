@@ -1,7 +1,7 @@
 [Mobile-Pulse Notes](notes)
 
 
-== Architecture ==
+# Architecture
 * 100% client based
 ** any user can just down load and use
 ** App Engine could provide geolocation, usage statistics, etc
