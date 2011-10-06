@@ -1,7 +1,7 @@
 [Mobile-Pulse Notes](wiki/Notes)
 
 
-# Architecture
+## Architecture
 * 100% client based
 ** any user can just down load and use
 ** App Engine could provide geolocation, usage statistics, etc
@@ -13,8 +13,8 @@
 ** user credentials stored on the phone (user doesn't have to log in each time)
 
 
-== App Engine REST APIs ==
-====Crash Detect====
+## App Engine REST APIs
+### Crash Detect
 * [[Create Crash Detect API]]
 * [[Get a List of Crash Detects API]]
 * [[Get Crash Detect Info API]]
