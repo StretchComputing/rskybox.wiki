@@ -1,4 +1,4 @@
-<link href="wiki/style.css" rel="stylesheet"></link>
+<link href="wiki/styles.css" rel="stylesheet"></link>
 ### Description
 Create a crash detect log record.
 
