@@ -12,40 +12,40 @@
   * user credentials stored on the phone (user doesn't have to log in each time)
 
 ## App Engine REST APIs
-### Crash Detect
-* [Create Crash Detect API](wiki/api-crashdetect-create)
-* [Get a List of Crash Detects API](wiki/api-crashdetect-list)
-* [Get Crash Detect Info API](wiki/api/crashdetect-get)
-* [Update Crash Detect API](wiki/api-crashdetect-update)
-* [Get Crash Stack Data URL](wiki/api-crashdetect-stack_data_url)
+### Crash Detect API
+* [Create](wiki/api-crashdetect-create)
+* [List](wiki/api-crashdetect-list)
+* [Get](wiki/api/crashdetect-get)
+* [Update](wiki/api-crashdetect-update)
+* [Get Stack Data URL](wiki/api-crashdetect-stack_data_url)
 
-### Feedback
-* [Create Feedback API](wiki/api-feedback-create)
-* [Get a List of Feedbacks API](wiki/api-feedback-list)
-* [Get Feedback Info API](wiki/api-feedback-get)
-* [Update Feedback API](wiki/api-feedback-update)
-* [Get Audio Feedback URL](wiki/api-feedback-audio_url)
+### Feedback API
+* [Create](wiki/api-feedback-create)
+* [List](wiki/api-feedback-list)
+* [Get](wiki/api-feedback-get)
+* [Update](wiki/api-feedback-update)
+* [Get Audio URL](wiki/api-feedback-audio_url)
 
-### Client Log
-* [Create Client Log API]
-* [Get a List of Client Logs API]
-* [Get Client Log Info API]
-* [Update Client Log API]
+### Client Log API
+* [Create](wiki/api-clientlog-create)
+* [List](wiki/api-clientlog-list)
+* [Get](wiki/api-clientlog-get)
+* [Update](wiki/api-clientlog-update)
 
-### User
-* [Create User API]
-* [Get a List of Users API]
-* [Get User Info API]
-* [Update User API]
+### User API
+* [Create](wiki/api-user-create)
+* [List](wiki/api-user-list)
+* [Get](wiki/api-user-get)
+* [Update](wiki/api-user-update)
 
-### Beta Tester
-* [Create Beta Tester API]
-* [Get a List of Beta Tester API]
-* [Get Beta Tester Info API]
-* [Update Beta Tester API]
+### Beta Tester API
+* [Create](wiki/api-betatester-create)
+* [List](wiki/api-betatester-list)
+* [Get](wiki/api-betatester-get)
+* [Update](wiki/api-betatester-update)
 
-### Mobile Carrier
-* [Get a List of Mobile Carriers API]
+### Mobile Carrier API
+* [List](wiki/api-mobilecarrier-list)
 
 ## Limitations
 * IP Address Access Control (if enabled, user can only use LiveFeed mobile app on company wifi)
