@@ -22,11 +22,13 @@ Currently open to all users.
 ### JSON Input
 ```
 {
-  "logLevel"        : "<log_level>",        // Log level. Possible values: [debug, info, error, exception]. Default is 'error'.
+  "logLevel"        : "<log_level>",        // Log level. Possible values: [debug, info, error, exception].
+                                            // Default is 'error'.
   "message"         : "<message>",          // log message
   "stackBackTrace"  : "<stack_back_trace>", // stack back trace. Only applicable to exceptions.
   "userName"        : "<user_name>",        // User name of user providing feedback.
-  "instanceUrl"     : "<instance_url>",     // ServiceNow instance URL that user was logged into when they provided feedback.
+  "instanceUrl"     : "<instance_url>",     // ServiceNow instance URL that user was logged into when they
+                                            // provided feedback.
 }
 ```
 
