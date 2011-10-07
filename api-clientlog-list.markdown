@@ -30,7 +30,8 @@ Example: https://tr-sandbox.appspot.com/rest/clientLogs?status=archived
 ### JSON Returned
 ```
 {
-  "apiStatus" : "<status message of request>",  // contains success indication or error message if API request fails
+  "apiStatus" : "<status message of request>",  // contains success indication or error message if API
+                                                // request fails
   "clientLogs" : [ {
     "id" : "<client_log_id>",
     "date" : "<created_date>",
