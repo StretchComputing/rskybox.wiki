@@ -33,7 +33,8 @@ Currently open to all users.
                                                   // provided the feedback
   "status"      : "<status>",                     // Status of crash detect. Options: [new, archived]
 }
-// Fields only returned if they have been set. So if a field has never been set, neither the 'label' nor 'value' are returned in the JSON object.
+// Fields only returned if they have been set. So if a field has never been set, neither the 'label' nor
+// 'value' are returned in the JSON object.
 ```
 
 ### apiStatus Values
