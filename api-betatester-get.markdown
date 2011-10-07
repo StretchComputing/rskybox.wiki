@@ -22,14 +22,14 @@ Currently open to all users.
 ### JSON Returned
 ```
 {
-  "apiStatus" : "<status message of request>",  // contains success indication or error message if API
-                                                // request fails
-  "id"          : "<beta_tester_id>",           // exact same beta tester ID that was passed in via the URL
-  "userName"    : "<user_name>",                // User name of beta tester. Could be email address, etc.
-  "application" : "<application>",              // The application name that is being beta tested.
-  "version"     : "<version>",                  // Application version number that is currently being used by
-                                                // the beta tester.
-  "instanceUrl" : "<instance_url>",             // URL of service being accessed by application, if any.
+  "apiStatus"   : "<status message of request>",  // contains success indication or error message if API
+                                                  // request fails
+  "id"          : "<beta_tester_id>",             // exact same beta tester ID that was passed in via the URL
+  "userName"    : "<user_name>",                  // User name of beta tester. Could be email address, etc.
+  "application" : "<application>",                // The application name that is being beta tested.
+  "version"     : "<version>",                    // Application version number that is currently being used
+                                                  // by the beta tester.
+  "instanceUrl" : "<instance_url>",               // URL of service being accessed by application, if any.
 }
 
 // Fields only returned if they have been set. So if a field has never been set, neither the 'label' nor
