@@ -13,7 +13,7 @@
 
 ## App Engine REST APIs
 ### Crash Detect
-* [Create Crash Detect API](wiki/api/crash_detect/create)
+* [Create Crash Detect API](wiki/api-crashdetect-create)
 * [Get a List of Crash Detects API](wiki/api/crash_detect/list)
 * [Get Crash Detect Info API](wiki/api/crash_detect/get)
 * [Update Crash Detect API](wiki/api/crash_detect/update)
