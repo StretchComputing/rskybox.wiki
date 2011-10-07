@@ -1,0 +1,25 @@
+### Description
+Get crash stack data stream for specified crash detect.
+
+### Resource URI
+https://mobilepulse.tr-sandbox.appspot.com/crashStackData/{crashDetectId}.plcrash
+
+### Method
+HTTPS GET
+
+### Authentication Required
+No
+
+### Authorization
+Currently open to all users.
+
+### Returns
+```
+200  Success
+```
+
+### Returned
+Raw crash stack data steam returned with mime type: __application/octet-stream__
+
+Note: crash stack data stream is __not__ base64 encoded
+
