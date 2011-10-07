@@ -25,14 +25,14 @@ Currently open to all users.
   "apiStatus" : "<status message of request>",  // contains success indication or error message if API
                                                 // request fails
   "users" : [ {
-    "id" : "<user_id>",
-    "firstName" : "<first_name>",
-    "lastName" : "<lastName>",
-    "emailAddress" : "<email_address>",
-    "phoneNumber" : "<phone_number>",
-    "mobileCarrierName" : "<mobile_carrier_name>",
-    "sendEmailNotifications" : <boolean>,
-    "sendEmailNotifications" : <boolean>
+    "id"                      : "<user_id>",
+    "firstName"               : "<first_name>",
+    "lastName"                : "<lastName>",
+    "emailAddress"            : "<email_address>",
+    "phoneNumber"             : "<phone_number>",
+    "mobileCarrierName"       : "<mobile_carrier_name>",
+    "sendEmailNotifications"  : <boolean>,
+    "sendEmailNotifications"  : <boolean>
   }, ...]
 }
 
