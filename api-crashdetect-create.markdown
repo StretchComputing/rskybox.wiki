@@ -1,0 +1,35 @@
+### Description
+Create a crash detect log record.
+
+### Resource URI
+https://tr-sandbox.appspot.com/rest/crashDetects
+
+### Method
+HTTPS POST
+
+### Authentication Required
+No
+
+### Authorization
+Currently open to all users.
+
+### Returns
+* 201   URI of this new resource is in the response message, in the “Location” header field<br>
+* 500   Internal Server Error
+
+### JSON Input
+  {
+  "summary" : "<summary_message>",     // Optional.  Summary of the crash.<br>
+  "userName" : "<user_name>",                // Optional. User name of user running the application when the crash occurred.<br>
+  "stackData" : "<stack_data>",                 // Optional. Base64 encoded stack backtrace data.<br>
+  "date" : "<detected_date>",      // Optional. Date crash was detected. Crash is detected next time user runs app after crash. Must be in format: YYYY-MM-DD kk:mm (24 hr clock)
+  }
+
+### JSON Returned
+  {
+  "apiStatus" : "<status message of request>",  // contains success indication or error message if API request fails<br>
+  }
+
+### apiStatus Values
+* 100   SUCCESS
+* 402   INVALID_DETECTED_DATE_PARAMETER
