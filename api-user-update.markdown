@@ -1,0 +1,47 @@
+### Description
+Update specified user. Only fields that currently can be updated are the settings. If a modifiable field is not specified in the JSON Input, then its value is not modified.
+
+### Resource URI
+https://mobile.pulse.tr-sandbox.appspot.com/rest/users/{userId}
+
+### Method
+HTTPS PUT
+
+### Authentication Required
+No
+
+### Authorization
+Currently open to all users.
+
+### Returns
+```
+201  URI of this new resource is in the response message, in the “Location” header field
+500  Internal Server Error
+```
+
+### JSON Input
+```
+{
+  "sendEmailNotifications"  : <boolean>,  // Used to turn email notifications on and off. If true, email
+                                          // notifications turned on; if false, email notifications are
+                                          // turned off.
+  "sendSmsNotifications"    : <boolean>,  // Used to turn SMS notifications on and off. If true, SMS
+                                          // notifications turned on; if false, SMS notifications are turned
+                                          // off.
+}
+```
+
+### JSON Returned
+```
+{
+  "apiStatus" : "<status message of request>",  // contains success indication or error message if API
+                                                // request fails
+}
+```
+
+### apiStatus Values
+```
+100  SUCCESS
+600  USER_NOT_FOUND
+```
+

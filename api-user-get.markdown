@@ -1,0 +1,50 @@
+### Description
+Get detailed information on the specified user.
+
+### Resource URI
+https://tr-sandbox.appspot.com/rest/users/{userId}
+
+### Method
+HTTPS GET
+
+### Authentication Required
+No
+
+### Authorization
+Currently open to all users.
+
+### Returns
+```
+200  Success
+500  Internal Server Error
+```
+
+### JSON Returned
+```
+{
+  "apiStatus"               : "<status message of request>",  // contains success indication or error message
+                                                              // if API request fails
+  "id"                      : "<user_id>",                    // exact same user ID that was passed in via
+                                                              // the URL
+  "firstName"               : "<first_name>",                 // User's first name 
+  "lastName"                : "<last_name>",                  // User's last name
+  "emailAddress"            : "<email_address>",              // User's email address that matches the Google
+                                                              // account email address used to access this app
+  "phoneNumber"             : "<phone_number>",               // User's phone number
+  "mobileCarrierName"       : "<mobile_carrier_name>",        // Name of user's mobile carrier.
+  "sendEmailNotifications"  : <boolean>,                      // 'true' if email notifications are active;
+                                                              // 'false' otherwise.
+  "sendEmailNotifications"  : <boolean>,                      // 'true' if sms notifications are active:
+                                                              // 'false' otherwise.
+}
+
+// Fields only returned if they have been set. So if a field has never been set, neither the 'label' nor
+// 'value' are returned in the JSON object.
+```
+
+### apiStatus Values
+```
+100  SUCCESS
+600  USER_NOT_FOUND
+```
+

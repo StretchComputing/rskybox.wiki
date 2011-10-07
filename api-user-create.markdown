@@ -1,0 +1,57 @@
+### Description
+Create a new user.
+
+### Resource URI
+https://tr-sandbox.appspot.com/rest/users
+
+### Method
+HTTPS POST
+
+### Authentication Required
+No
+
+### Authorization
+Currently open to all users.
+
+### Returns
+```
+201  URI of this new resource is in the response message, in the "Location" header field
+500  Internal Server Error
+```
+
+### JSON Input
+```
+{
+  "firstName"               : "<first_name>",         // Optional. First name of user.
+  "lastName"                : "<last_name>",          // Optional. Last name of user.
+  "emailAddress"            : "<email_address>",      // Required. Email address of user. Must be same as
+                                                      // Google account used to access the app.
+  "phoneNumber"             : "<phone_number>",       // Optional. Phone number of user.
+  "mobileCarrierId"         : "<mobile_carrier_id>",  // Optional. User's mobile carrier ID (must use ID
+                                                      // obtained from mobileCarriers API). Only applicable
+                                                      // if phone number provided too.
+  "sendEmailNotifications"  : <boolean>,              // Send email notifications. Options: [true, false].
+                                                      // Default is false. Note: value is boolean, not a
+                                                      // string.
+  "sendSmsNotifications"    : <boolean>,              // Send sms notifications. Options: [true, false].
+                                                      // Default is false. Only applicable if phoneNumber and
+                                                      // mobileCarrier fields also provided; ignored
+                                                      // otherwise. Note: value is boolean, not a string.
+}
+```
+
+### JSON Returned
+```
+{
+  "apiStatus" : "<status message of request>",  // contains success indication or error message if API
+                                                // request fails
+}
+```
+
+### apiStatus Values
+```
+100  SUCCESS
+403  INVALID_EMAIL_ADDRESS_PARAMETER
+605  MOBILE_CARRIER_NOT_FOUND
+```
+
