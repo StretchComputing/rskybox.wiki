@@ -14,17 +14,17 @@
 ## App Engine REST APIs
 ### Crash Detect
 * [Create Crash Detect API](wiki/api-crashdetect-create)
-* [Get a List of Crash Detects API](wiki/api/crash_detect/list)
-* [Get Crash Detect Info API](wiki/api/crash_detect/get)
-* [Update Crash Detect API](wiki/api/crash_detect/update)
-* [Get Crash Stack Data URL](wiki/api/crash_detect/stack_data_url)
+* [Get a List of Crash Detects API](wiki/api-crashdetect-list)
+* [Get Crash Detect Info API](wiki/api/crashdetect-get)
+* [Update Crash Detect API](wiki/api-crashdetect-update)
+* [Get Crash Stack Data URL](wiki/api-crashdetect-stack_data_url)
 
 ### Feedback
-* [Create Feedback API]
-* [Get a List of Feedbacks API]
-* [Get Feedback Info API]
-* [Update Feedback API]
-* [Get Audio Feedback URL]
+* [Create Feedback API](wiki/api-feedback-create)
+* [Get a List of Feedbacks API](wiki/api-feedback-list)
+* [Get Feedback Info API](wiki/api-feedback-get)
+* [Update Feedback API](wiki/api-feedback-update)
+* [Get Audio Feedback URL](wiki/api-feedback-audio_url)
 
 ### Client Log
 * [Create Client Log API]
@@ -47,11 +47,9 @@
 ### Mobile Carrier
 * [Get a List of Mobile Carriers API]
 
-
 ## Limitations
 * IP Address Access Control (if enabled, user can only use LiveFeed mobile app on company wifi)
 * No Push Notifications to the phone
-
 
 ## Enhanced Version
 * approaches
