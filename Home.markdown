@@ -15,7 +15,7 @@
 ### Crash Detect API
 * [Create](wiki/api-crashdetect-create)
 * [List](wiki/api-crashdetect-list)
-* [Get](wiki/api/crashdetect-get)
+* [Get](wiki/api-crashdetect-get)
 * [Update](wiki/api-crashdetect-update)
 * [Get Stack Data URL](wiki/api-crashdetect-stack_data_url)
 
