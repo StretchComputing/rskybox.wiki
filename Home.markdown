@@ -56,3 +56,9 @@
   * mid server
   * update set
 * allows enhanced features like IP access control workaround, push notifications, etc
+
+# Fruition
+Temporarily placing pages for Fruition here until we have enough to warrant its own repository.
+
+* [How to Register for LiveFeed Beta](wiki/fruition-livefeed-beta)
+* [FruSuite](wiki/fruition-frusuite)
