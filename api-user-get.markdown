@@ -45,6 +45,7 @@ Currently open to all users.
 ### apiStatus Values
 ```
 100  SUCCESS
+303  USER_ID_REQUIRED
 600  USER_NOT_FOUND
 ```
 

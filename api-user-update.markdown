@@ -1,5 +1,5 @@
 ### Description
-Update specified user. Only fields that currently can be updated are the settings. If a modifiable field is not specified in the JSON Input, then its value is not modified.
+Update specified user. Only fields that currently can be updated are the settings. If a modifiable field is not specified in the JSON Input, then its value is not modified. If a non-modifiable field is specified, it is silently ignored. 
 
 ### Resource URI
 https://mobile.pulse.tr-sandbox.appspot.com/rest/users/{userId}
