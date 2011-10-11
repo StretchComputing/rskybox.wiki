@@ -2,7 +2,7 @@
 Get detailed information on the specified feedback.
 
 ### Resource URI
-https://tr-sandbox.appspot.com/rest/feedback/{feedbackId}
+https://mobile-pulse.appspot.com/rest/feedback/{feedbackId}
 
 ### Method
 HTTPS GET
