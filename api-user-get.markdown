@@ -41,7 +41,7 @@ Currently open to all users.
   "mobileCarrierId"         : "<mobile_carrier_id>",          // ID of user's mobile carrier.
   "sendEmailNotifications"  : <boolean>,                      // 'true' if email notifications are active;
                                                               // 'false' otherwise.
-  "sendEmailNotifications"  : <boolean>,                      // 'true' if sms notifications are active:
+  "sendSmeNotifications"    : <boolean>,                      // 'true' if sms notifications are active:
                                                               // 'false' otherwise.
 }
 
