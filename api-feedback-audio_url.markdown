@@ -2,7 +2,7 @@
 Get audio stream for specified feedback.
 
 ### Resource URI
-https://tr-sandbox.appspot.com/audio/{feedbackId}
+https://mobile-pulse.appspot.com/audio/{feedbackId}
 
 ### Method
 HTTPS GET
