@@ -1,8 +1,8 @@
 ### Description
-Get detailed information on the specified user.
+Get detailed information on the specified user. Special Case: userId = "current". If the user currently logged into their associated Google account and they are authorized to use the application, user information is returned for the 'currently logged in user'.
 
 ### Resource URI
-https://tr-sandbox.appspot.com/rest/users/{userId}
+https://mobile-pulse.appspot.com/rest/users/{userId}
 
 ### Method
 HTTPS GET
@@ -16,6 +16,7 @@ Currently open to all users.
 ### Returns
 ```
 200  Success
+401  Unauthorized
 500  Internal Server Error
 ```
 
