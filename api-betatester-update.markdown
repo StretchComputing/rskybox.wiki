@@ -2,7 +2,7 @@
 Update specified beta tester. Currently, only the 'version' field can be updated.
 
 ### Resource URI
-https://mobile.pulse.tr-sandbox.appspot.com/rest/betaTesters/{betaTesterId}
+https://mobile-pulse.appspot.com/rest/betaTesters/{betaTesterId}
 
 ### Method
 HTTPS PUT
