@@ -2,7 +2,7 @@
 Get crash stack data stream for specified crash detect.
 
 ### Resource URI
-https://mobilepulse.tr-sandbox.appspot.com/crashStackData/{crashDetectId}.plcrash
+https://mobile-pulse.appspot.com/crashStackData/{crashDetectId}.plcrash
 
 ### Method
 HTTPS GET
