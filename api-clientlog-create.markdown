@@ -2,7 +2,7 @@
 Create a client log.
 
 ### Resource URI
-https://tr-sandbox.appspot.com/rest/clientLogs
+https://mobile-pulse.appspot.com/rest/clientLogs
 
 ### Method
 HTTPS POST
