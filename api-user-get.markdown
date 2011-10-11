@@ -38,6 +38,7 @@ Currently open to all users.
                                                               // account email address used to access this app
   "phoneNumber"             : "<phone_number>",               // User's phone number
   "mobileCarrierName"       : "<mobile_carrier_name>",        // Name of user's mobile carrier.
+  "mobileCarrierId"         : "<mobile_carrier_id>",          // ID of user's mobile carrier.
   "sendEmailNotifications"  : <boolean>,                      // 'true' if email notifications are active;
                                                               // 'false' otherwise.
   "sendEmailNotifications"  : <boolean>,                      // 'true' if sms notifications are active:
