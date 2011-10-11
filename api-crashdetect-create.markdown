@@ -3,7 +3,7 @@
 Create a crash detect log record.
 
 ### Resource URI
-https://tr-sandbox.appspot.com/rest/crashDetects
+https://mobile-pulse.appspot.com/rest/crashDetects
 
 ### Method
 HTTPS POST
