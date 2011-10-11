@@ -2,7 +2,7 @@
 Get a list of beta testers.
 
 ### Resource URI
-https://mobilePulse.tr-sandbox.appspot.com/rest/betaTesters
+https://mobile-pulse.appspot.com/rest/betaTesters
 
 ### Method
 HTTPS GET
