@@ -2,7 +2,7 @@
 Create a feedback.
 
 ### Resource URI
-https://tr-sandbox.appspot.com/rest/feedback
+https://mobile-pulse.appspot.com/rest/feedback
 
 ### Method
 HTTPS POST
