@@ -2,7 +2,7 @@
 Get detailed information on the specified beta tester.
 
 ### Resource URI
-https://tr-sandbox.appspot.com/rest/betaTesters/{betaTesterId}
+https://mobile-pulse.appspot.com/rest/betaTesters/{betaTesterId}
 
 ### Method
 HTTPS GET
