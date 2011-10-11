@@ -11,6 +11,12 @@
   * uses basic authentication in each SOAP message
   * user credentials stored on the phone (user doesn't have to log in each time)
 
+## Project Setup
+* The Eclipse project is part of the github repository. Just import the existing project into your workspace.
+* There is an external build action that is disabled by default in Eclipse. To use it:
+    * install the jekyll ruby gem
+    * enable the Jeykll build action under project Properties -> Builders
+
 ## App Engine REST APIs
 ### Crash Detect API
 * [Create](wiki/api-crashdetect-create)
