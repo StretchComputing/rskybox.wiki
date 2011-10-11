@@ -1,5 +1,7 @@
 ### Description
-Get detailed information on the specified user. Special Case: userId = "current". If the user currently logged into their associated Google account and they are authorized to use the application, user information is returned for the 'currently logged in user'.
+Get detailed information on the specified user. 
+
+**Special Case**: userId = "current". If the user currently logged into their associated Google account and they are authorized to use the application, user information is returned for the 'currently logged in user'.
 
 ### Resource URI
 https://mobile-pulse.appspot.com/rest/users/{userId}
