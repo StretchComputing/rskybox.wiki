@@ -2,7 +2,7 @@
 Get detailed information on the specified client log.
 
 ### Resource URI
-https://tr-sandbox.appspot.com/rest/clientLogs/{clientLogId}
+https://mobile-pulse.appspot.com/rest/clientLogs/{clientLogId}
 
 ### Method
 HTTPS GET
