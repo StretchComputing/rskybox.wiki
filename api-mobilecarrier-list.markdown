@@ -2,7 +2,7 @@
 Get list of all the mobile carriers currently supported.
 
 ### Resource URI
-https://mobilePulse.tr-sandbox.appspot.com/rest/mobileCarriers
+https://mobile-pulse.appspot.com/rest/mobileCarriers
 
 ### Method
 HTTPS GET
