@@ -2,7 +2,7 @@
 Create a new user.
 
 ### Resource URI
-https://tr-sandbox.appspot.com/rest/users
+https://mobile-pulse.appspot.com/rest/users
 
 ### Method
 HTTPS POST
