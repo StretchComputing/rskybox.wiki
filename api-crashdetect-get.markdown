@@ -2,7 +2,7 @@
 Get detailed information on the specified crash detect.
 
 ### Resource URI
-https://tr-sandbox.appspot.com/rest/crashDetects/{crashDetectId}
+https://mobile-pulse.appspot.com/rest/crashDetects/{crashDetectId}
 
 ### Method
 HTTPS GET
