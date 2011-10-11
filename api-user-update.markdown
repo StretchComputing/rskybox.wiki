@@ -1,5 +1,5 @@
 ### Description
-Update specified user. Only fields that currently can be updated are the settings. If a modifiable field is not specified in the JSON Input, then its value is not modified. If a non-modifiable field is specified, it is silently ignored. 
+Update specified user. If a modifiable field is not specified in the JSON Input, then its value is not modified. If a non-modifiable field is specified, it is silently ignored. 
 
 ### Resource URI
 https://mobile-pulse.appspot.com/rest/users/{userId}
@@ -22,12 +22,14 @@ Currently open to all users.
 ### JSON Input
 ```
 {
-  "sendEmailNotifications"  : <boolean>,  // Used to turn email notifications on and off. If true, email
-                                          // notifications turned on; if false, email notifications are
-                                          // turned off.
-  "sendSmsNotifications"    : <boolean>,  // Used to turn SMS notifications on and off. If true, SMS
-                                          // notifications turned on; if false, SMS notifications are turned
-                                          // off.
+  "phoneNumber"             : "<phone_number>",         // User's phone number.
+  "mobileCarrierId"         : "<mobile_carrier_id>",    // User's mobile carrier ID. 
+  "sendEmailNotifications"  : <boolean>,           // Used to turn email notifications on and off. If true, email
+                                                   // notifications turned on; if false, email notifications are
+                                                   // turned off.
+  "sendSmsNotifications"    : <boolean>,           // Used to turn SMS notifications on and off. If true, SMS
+                                                   // notifications turned on; if false, SMS notifications are turned
+                                                   // off.
 }
 ```
 
