@@ -43,7 +43,8 @@ Currently open to all users.
                                                               // 'false' otherwise.
   "sendSmsNotifications"    : <boolean>,                      // 'true' if sms notifications are active:
                                                               // 'false' otherwise.
-  "isAdmin" : <boolean>,                                      // 'true' if user is app engine admin; false otherwise
+  "isAdmin" : <boolean>,                                      // 'true' if user is app engine admin; false otherwise.
+                                                              // NOTE: only returned if {userId} is "current"
 }
 
 // Fields only returned if they have been set. So if a field has never been set, neither the 'label' nor
