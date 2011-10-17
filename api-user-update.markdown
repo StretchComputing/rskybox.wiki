@@ -22,6 +22,10 @@ Currently open to all users.
 ### JSON Input
 ```
 {
+  "firstName"               : "<first_name>",           // User's first name.
+  "lastName"                : "<last_name>",            // User's last name.
+  "emailAddress"            : "<email_address>",        // User's email address. Must be the same as the Google
+                                                        // account used to access this app.
   "phoneNumber"             : "<phone_number>",         // User's phone number.
   "mobileCarrierId"         : "<mobile_carrier_id>",    // User's mobile carrier ID. 
   "sendEmailNotifications"  : <boolean>,           // Used to turn email notifications on and off. If true, email
