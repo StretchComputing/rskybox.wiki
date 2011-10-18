@@ -25,7 +25,8 @@ Currently open to all users.
   "firstName"               : "<first_name>",           // User's first name.
   "lastName"                : "<last_name>",            // User's last name.
   "emailAddress"            : "<email_address>",        // User's email address. Must be the same as the Google
-                                                        // account used to access this app.
+                                                        // account used to access this app. Cannot be used by
+                                                        // another user.
   "phoneNumber"             : "<phone_number>",         // User's phone number.
   "mobileCarrierId"         : "<mobile_carrier_id>",    // User's mobile carrier ID. 
   "sendEmailNotifications"  : <boolean>,           // Used to turn email notifications on and off. If true, email
@@ -48,6 +49,7 @@ Currently open to all users.
 ### apiStatus Values
 ```
 100  SUCCESS
+405  EMAIL_ADDRESS_ALREADY_USED
 600  USER_NOT_FOUND
 ```
 
