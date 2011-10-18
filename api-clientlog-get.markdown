@@ -2,7 +2,7 @@
 Get detailed information on the specified client log.
 
 ### Resource URI
-https://mobile-pulse.appspot.com/rest/clientLogs/{clientLogId}
+https://mobile-pulse.appspot.com/rest/v1/clientLogs/{clientLogId}
 
 ### Method
 HTTPS GET
