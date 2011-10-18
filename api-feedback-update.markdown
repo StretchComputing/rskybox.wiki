@@ -38,6 +38,7 @@ Currently open to all users.
 ```
 100  SUCCESS
 201  INVALID_STATUS
+300  FEEDBACK_ID_REQUIRED
 601  FEEDBACK_NOT_FOUND
 ```
 
