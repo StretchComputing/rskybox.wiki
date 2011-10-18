@@ -43,6 +43,7 @@
 * [List](wiki/api-user-list)
 * [Get](wiki/api-user-get)
 * [Update](wiki/api-user-update)
+* [Delete](wiki/api-user-delete)
 
 ### Beta Tester API
 * [Create](wiki/api-betatester-create)
