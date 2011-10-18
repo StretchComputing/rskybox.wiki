@@ -2,7 +2,7 @@
 Get a list of users.
 
 ### Resource URI
-https://mobile-pulse.appspot.com/rest/users
+https://mobile-pulse.appspot.com/rest/v1/users
 
 ### Method
 HTTPS GET
