@@ -49,6 +49,7 @@ Currently open to all users.
 ### apiStatus Values
 ```
 100  SUCCESS
+303  USER_ID_REQUIRED
 405  EMAIL_ADDRESS_ALREADY_USED
 600  USER_NOT_FOUND
 ```
