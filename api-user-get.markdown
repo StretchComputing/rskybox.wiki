@@ -7,7 +7,7 @@ are authorized to use the application, user information is returned for the curr
 ```
 
 ### Resource URI
-https://mobile-pulse.appspot.com/rest/users/{userId}
+https://mobile-pulse.appspot.com/rest/v1/users/{userId}
 
 ### Method
 HTTPS GET
