@@ -25,7 +25,8 @@ Currently open to all users.
   "firstName"               : "<first_name>",         // Optional. First name of user.
   "lastName"                : "<last_name>",          // Optional. Last name of user.
   "emailAddress"            : "<email_address>",      // Required. Email address of user. Must be same as
-                                                      // Google account used to access the app.
+                                                      // Google account used to access the app. Cannot be used
+                                                      // by another user.
   "phoneNumber"             : "<phone_number>",       // Optional. Phone number of user.
   "mobileCarrierId"         : "<mobile_carrier_id>",  // Optional. User's mobile carrier ID (must use ID
                                                       // obtained from mobileCarriers API). Only applicable
@@ -53,5 +54,6 @@ Currently open to all users.
 100  SUCCESS
 403  INVALID_EMAIL_ADDRESS_PARAMETER
 404  INVALID_MOBILE_CARRIER_PARAMETER
+405  EMAIL_ADDRESS_ALREADY_USED
 ```
 
