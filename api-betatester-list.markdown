@@ -2,7 +2,7 @@
 Get a list of beta testers.
 
 ### Resource URI
-https://mobile-pulse.appspot.com/rest/betaTesters
+https://mobile-pulse.appspot.com/rest/v1/betaTesters
 
 ### Method
 HTTPS GET
