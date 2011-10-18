@@ -2,7 +2,7 @@
 Get a list of feedback.
 
 ### Resource URI
-https://mobile-pulse.appspot.com/rest/feedback
+https://mobile-pulse.appspot.com/rest/v1/feedback
 
 ### Method
 HTTPS GET
