@@ -2,7 +2,7 @@
 Update specified client log. Only field that currently can be updated is 'status'.
 
 ### Resource URI
-https://mobile-pulse.appspot.com/rest/clientLogs/{clientLogId}
+https://mobile-pulse.appspot.com/rest/v1/clientLogs/{clientLogId}
 
 ### Method
 HTTPS PUT
