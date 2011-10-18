@@ -37,6 +37,7 @@ Currently open to all users.
 ### apiStatus Values
 ```
 100  SUCCESS
+304  BETA_TESTER_ID_REQUIRED
 604  BETA_TESTER_NOT_FOUND
 ```
 
