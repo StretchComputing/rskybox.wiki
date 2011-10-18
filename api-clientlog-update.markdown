@@ -38,6 +38,7 @@ Currently open to all users.
 ```
 100  SUCCESS
 201  INVALID_STATUS
+302  CLIENT_LOG_ID_REQUIRED
 603  CLIENT_LOG_NOT_FOUND
 ```
 
