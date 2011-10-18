@@ -2,7 +2,7 @@
 Get a list of client logs.
 
 ### Resource URI
-https://mobile-pulse.appspot.com/rest/clientLogs
+https://mobile-pulse.appspot.com/rest/v1/clientLogs
 
 ### Method
 HTTPS GET
