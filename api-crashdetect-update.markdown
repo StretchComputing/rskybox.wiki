@@ -2,7 +2,7 @@
 Update specified crash detect. Only field that currently can be updated is 'status'.
 
 ### Resource URI
-https://mobile-pulse.appspot.com/rest/crashDetects/{crashDetectId}
+https://mobile-pulse.appspot.com/rest/v1/crashDetects/{crashDetectId}
 
 ### Method
 HTTPS PUT
