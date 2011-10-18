@@ -2,7 +2,7 @@
 Create a new beta tester.
 
 ### Resource URI
-https://mobile-pulse.appspot.com/rest/BetaTesters
+https://mobile-pulse.appspot.com/rest/betaTesters
 
 ### Method
 HTTPS POST
