@@ -2,7 +2,7 @@
 Update specified user. If a modifiable field is not specified in the JSON Input, then its value is not modified. If a non-modifiable field is specified, it is silently ignored. 
 
 ### Resource URI
-https://mobile-pulse.appspot.com/rest/users/{userId}
+https://mobile-pulse.appspot.com/rest/v1/users/{userId}
 
 ### Method
 HTTPS PUT
