@@ -44,6 +44,7 @@
 * [Get](wiki/api-user-get)
 * [Update](wiki/api-user-update)
 * [Delete](wiki/api-user-delete)
+* [Get Logout URL](wiki/api-user-get-logout-url)
 
 ### Beta Tester API
 * [Create](wiki/api-betatester-create)
