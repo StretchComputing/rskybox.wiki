@@ -45,6 +45,10 @@ Currently open to all users.
                                                               // 'false' otherwise.
   "isAdmin" : <boolean>,                                      // 'true' if user is app engine admin; false otherwise.
                                                               // NOTE: only returned if {userId} = {current}
+  "logoutUrl"               : "<logout_URL>,                  // Google logout URL that allows user to logout. On
+                                                              // next call to app (if any) user will get redirected
+                                                              // to log into their Google account.
+                                                              // NOTE: only returned if {userId} = {current}
 }
 
 // Fields only returned if they have been set. So if a field has never been set, neither the 'label' nor
