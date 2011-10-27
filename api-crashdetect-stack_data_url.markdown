@@ -16,6 +16,10 @@ Currently open to all users.
 ### Returns
 ```
 200  Success
+203  USER_NOT_AUTHORIZED_FOR_APPLICATION
+305  APPLICATION_ID_REQUIRED
+605  APPLICATION_NOT_FOUND
+
 ```
 
 ### Returned
