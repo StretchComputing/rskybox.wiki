@@ -49,10 +49,10 @@ Currently open to all users.
                                                               // next call to app (if any) user will get redirected
                                                               // to log into their Google account.
                                                               // NOTE: only returned if {userId} = {current}
-  "applications" : [ {
-       "id"        : "<application_id>",
+  "applications" : [ {                                        // Array of applications that user is registered for.
+       "id"        : "<application_id>",                      // NOTE: only returned if {userId} = {current}
        "name"      : "<application_name>"
-
+  }, ...]
 }
 
 // Fields only returned if they have been set. So if a field has never been set, neither the 'label' nor
