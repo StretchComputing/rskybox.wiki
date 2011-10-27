@@ -2,7 +2,7 @@
 Get a list of crash detects.
 
 ### Resource URI
-https://mobile-pulse.appspot.com/rest/v1/crashDetects
+https://mobile-pulse.appspot.com/rest/v1/applications/<applicationId>/crashDetects
 
 ### Method
 HTTPS GET
