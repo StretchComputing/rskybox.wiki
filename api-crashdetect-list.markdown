@@ -61,5 +61,8 @@ Example: https://tr-sandbox.appspot.com/rest/crashDetects?status#archived
 ### apiStatus Values
 ```
 100  SUCCESS
+203  USER_NOT_AUTHORIZED_FOR_APPLICATION
+305  APPLICATION_ID_REQUIRED
 400  INVALID_STATUS_PARAMETER
+605  APPLICATION_NOT_FOUND
 ```
