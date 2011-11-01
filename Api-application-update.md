@@ -13,6 +13,12 @@ No
 ### Authorization
 Currently open to all users.
 
+### Returns
+```
+200  Success
+500  Internal Server Error
+```
+
 ### JSON Input
 ```
 {
