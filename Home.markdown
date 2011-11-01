@@ -26,6 +26,7 @@
 * [View Applications Details](wiki/use-case-view-application-details)
 * [Remove User from Application](wiki/use-case-remove-user-application)
 * [Delete Application](wiki/use-case-delete-application)
+* [Manage Users for Application]
 
 
 
