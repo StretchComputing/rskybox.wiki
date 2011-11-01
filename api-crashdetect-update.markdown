@@ -15,11 +15,8 @@ Currently open to all users.
 
 ### Returns
 ```
-201  URI of this new resource is in the response message, in the “Location” header field
-203  USER_NOT_AUTHORIZED_FOR_APPLICATION
-305  APPLICATION_ID_REQUIRED
+200  Success
 500  Internal Server Error
-605  APPLICATION_NOT_FOUND
 ```
 
 ### JSON Input
