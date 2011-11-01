@@ -13,6 +13,15 @@ No
 ### Authorization
 Currently open to all users.
 
+### Parameters
+```
+resend:
+  Required
+  Possible values: [true]
+
+Example: https://mobile-pulse.appspot.com/rest/v1/applications/<applicationId>/appMembers/{appMemberId}?resend=true
+```
+
 ### Returns
 ```
 200  Success
