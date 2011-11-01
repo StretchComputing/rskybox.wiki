@@ -2,7 +2,7 @@
 Get detailed information on the specified crash detect.
 
 ### Resource URI
-https://mobile-pulse.appspot.com/rest/v1/applications/<applicationId>/crashDetects/{crashDetectId}
+https://mobile-pulse.appspot.com/rest/v1/applications/<applicationId>/appMembers/{appMemberId}
 
 ### Method
 HTTPS GET
@@ -22,16 +22,14 @@ Currently open to all users.
 ### JSON Returned
 ```
 {
-  "apiStatus"   : "<status message of request>",  // contains success indication or error message if API
+  "apiStatus"    : "<status message of request>", // contains success indication or error message if API
                                                   // request fails
-  "id"          : "<crash_detect_id>",            // exact same crash detect ID that was passed in via the URL
-  "summary"     : "<summary_message>",            // summary message about the crash
-  "date"        : "<detected_date>",              // date crash detect was detected. Returns format
+  "id"           : "<app_member_id>",             // exact same app member ID that was passed in via the URL
+  "emailAddress" : "<summary_message>",           // summary message about the crash
+  "date"         : "<created_date>",              // date crash detect was detected. Returns format
                                                   // MM/dd/yyyy 'at' HH:mm a (e.g. 7/4/2011 at 7:45 PM)
-  "userName"    : "<user_name>",                  // SNC user_name/login ID that provided the feedback
-  "instanceUrl" : "<instance_url>",               // SNC instance URL the user was connected to when they
-                                                  // provided the feedback
-  "status"      : "<status>",                     // Status of crash detect. Options: [new, archived]
+  "role"         : "<user_name>",                 // SNC user_name/login ID that provided the feedback
+  "status"       : "<status>",                    // Status of crash detect. Options: [new, archived]
 }
 // Fields only returned if they have been set. So if a field has never been set, neither the 'label' nor
 // 'value' are returned in the JSON object.
@@ -42,6 +40,7 @@ Currently open to all users.
 100  SUCCESS
 203  USER_NOT_AUTHORIZED_FOR_APPLICATION
 305  APPLICATION_ID_REQUIRED
-602  CRASH_DETECT_NOT_FOUND
+307  APP_MEMBER_ID_REQUIRED
 605  APPLICATION_NOT_FOUND
+606  APP_MEMBER_NOT_FOUND
 ```
