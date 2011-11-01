@@ -1,9 +1,9 @@
 <link href="wiki/styles.css" rel="stylesheet"></link>
 ### Description
-Create a crash detect log record.
+Create a new application member. Email verification will be sent to specified email address.
 
 ### Resource URI
-https://mobile-pulse.appspot.com/rest/v1/applications/<applicationId>/crashDetects
+https://mobile-pulse.appspot.com/rest/v1/applications/<applicationId>/appMembers
 
 ### Method
 HTTPS POST
@@ -23,11 +23,8 @@ Currently open to all users.
 ### JSON Input
 ```
 {
-"summary"   : "<summary_message>", // Optional. Summary of the crash.
-"userName"  : "<user_name>",       // Optional. User name of user running the application when the crash occurred.
-"stackData" : "<stack_data>",      // Optional. Base64 encoded stack backtrace data.
-"date"      : "<detected_date>"    // Optional. Date crash was detected. Crash is detected next time user runs app
-                                   // after crash. Must be in format: YYYY-MM-DD kk:mm (24 hr clock).
+"emailAddress" : "<email_address>", // Optional. Summary of the crash.
+"role"         : "<role>",       // Optional. User name of user running the application when the crash occurred.
 }
 ```
 
@@ -43,6 +40,6 @@ Currently open to all users.
 100  SUCCESS
 203  USER_NOT_AUTHORIZED_FOR_APPLICATION
 305  APPLICATION_ID_REQUIRED
-402  INVALID_DETECTED_DATE_PARAMETER
+407  USER_ALREADY_MEMBER
 605  APPLICATION_NOT_FOUND
 ```
