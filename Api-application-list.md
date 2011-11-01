@@ -1,8 +1,8 @@
 ### Description
-Get a list of crash detects.
+Get a list of applications.
 
 ### Resource URI
-https://mobile-pulse.appspot.com/rest/v1/applications/<applicationId>/crashDetects
+https://mobile-pulse.appspot.com/rest/v1/applications
 
 ### Method
 HTTPS GET
@@ -15,12 +15,7 @@ Currently open to all users.
 
 ### Parameters
 ```
-status:
-  Optional
-  Default: 'new'
-  Possible values: [new, archived, all]
-
-Example: https://tr-sandbox.appspot.com/rest/crashDetects?status#archived
+TODO: add a created date range
 ```
 
 ### Returns
@@ -34,35 +29,25 @@ Example: https://tr-sandbox.appspot.com/rest/crashDetects?status#archived
 {
   "apiStatus"     : "<status message of request>",  // contains success indication or error message if API
                                                     // request fails
-  "crashDetects"  : [ {
-    "id"          : "<crash_detect_id>",
-    "summary"     : "<summary_message>",
-    "date"        : "<detected_date>",
-    "userName"    : "<user_name>",
-    "instanceUrl" : "<instance_url>",
-    "status"      : "<status>"
+    "applications"  : [ {
+    "name"          : "<unique_application_name>",
+    "version"       : "<current_application_version>",
+    "createdDate"   " "<created_date>
   }, {
-    "id"          : "<crash_detect_id>",
-    "summary"     : "<summary_message>",
-    "date"        : "<detected_date>",
-    "userName"    : "<user_name>",
-    "instanceUrl" : "<instance_url>",
-    "status"      : "<status>"
+    "name"          : "<unique_application_name>",
+    "version"       : "<current_application_version>",
+    "createdDate"   " "<created_date>
+
   }, ...]
 }
 
 // Fields only returned if they have been set. So if a field has never been set, neither the 'label' nor
 // 'value' are returned in the JSON object.
 //
-// status options: [new, archived]
 // date: returns format MM/dd/yy kk:mm  (e.g. 7/4/11 14:45)
 ```
 
 ### apiStatus Values
 ```
 100  SUCCESS
-203  USER_NOT_AUTHORIZED_FOR_APPLICATION
-305  APPLICATION_ID_REQUIRED
-400  INVALID_STATUS_PARAMETER
-605  APPLICATION_NOT_FOUND
 ```
