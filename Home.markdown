@@ -42,6 +42,7 @@
 * [List](wiki/api-appmember-list)
 * [Get](wiki/api-appmember-get)
 * [Update](wiki/api-appmember-update)
+* [Resend Member Email Verification](wiki/api-appmember-resend-member-email-verification)
 
 ### Crash Detect API
 * [Create](wiki/api-crashdetect-create)
