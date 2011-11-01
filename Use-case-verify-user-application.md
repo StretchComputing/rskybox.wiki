@@ -1,4 +1,4 @@
-1. Person received email indicating they been invited to application and clicks on embedded link to activate.
+1. Person receives email indicating they been invited to application and clicks on embedded link to activate.
 2. Person presented with create account screen with following options:
   * register with user ID and password
   * register using Google Account
