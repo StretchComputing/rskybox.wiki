@@ -24,7 +24,7 @@ Currently open to all users.
 ```
 {
 "emailAddress" : "<email_address>", // Optional. Summary of the crash.
-"role"         : "<role>",       // Optional. User name of user running the application when the crash occurred.
+"role"         : "<role>",          // Optional. User name of user running the application when the crash occurred.
 }
 ```
 
