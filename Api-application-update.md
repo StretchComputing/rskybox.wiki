@@ -13,19 +13,10 @@ No
 ### Authorization
 Currently open to all users.
 
-### Returns
-```
-201  URI of this new resource is in the response message, in the “Location” header field
-203  USER_NOT_AUTHORIZED_FOR_APPLICATION
-305  APPLICATION_ID_REQUIRED
-500  Internal Server Error
-605  APPLICATION_NOT_FOUND
-```
-
 ### JSON Input
 ```
 {
-  "status" : "<status>",  // Status of crash detect. Options: [new, archived]
+  "version" : "<version>",  // Current version of application.
 }
 ```
 
@@ -40,7 +31,6 @@ Currently open to all users.
 ### apiStatus Values
 ```
 100  SUCCESS
-201  INVALID_STATUS
-301  CRASH_DETECT_ID_REQUIRED
-602  CRASH_DETECT_NOT_FOUND
+305  APPLICATION_ID_REQUIRED
+605  APPLICATION_NOT_FOUND
 ```
