@@ -1,8 +1,8 @@
 ### Description
-Get detailed information on the specified crash detect.
+Get detailed information on the specified application.
 
 ### Resource URI
-https://mobile-pulse.appspot.com/rest/v1/applications/<applicationId>/crashDetects/{crashDetectId}
+https://mobile-pulse.appspot.com/rest/v1/applications
 
 ### Method
 HTTPS GET
@@ -24,14 +24,9 @@ Currently open to all users.
 {
   "apiStatus"   : "<status message of request>",  // contains success indication or error message if API
                                                   // request fails
-  "id"          : "<crash_detect_id>",            // exact same crash detect ID that was passed in via the URL
-  "summary"     : "<summary_message>",            // summary message about the crash
-  "date"        : "<detected_date>",              // date crash detect was detected. Returns format
-                                                  // MM/dd/yyyy 'at' HH:mm a (e.g. 7/4/2011 at 7:45 PM)
-  "userName"    : "<user_name>",                  // SNC user_name/login ID that provided the feedback
-  "instanceUrl" : "<instance_url>",               // SNC instance URL the user was connected to when they
-                                                  // provided the feedback
-  "status"      : "<status>",                     // Status of crash detect. Options: [new, archived]
+  "id"          : "<application_id>",            // exact same crash detect ID that was passed in via the URL
+  "name"        : "<unique_application_name>",   // summary message about the crash
+  "version"     : "<version>",                   // current application version
 }
 // Fields only returned if they have been set. So if a field has never been set, neither the 'label' nor
 // 'value' are returned in the JSON object.
