@@ -13,10 +13,6 @@ No
 ### Authorization
 Currently open to all users.
 
-### Parameters
-```
-```
-
 ### Returns
 ```
 200  Success
