@@ -22,7 +22,8 @@ Currently open to all users.
 ### JSON Input
 ```
 {
-  "status" : "<status>",  // Status of crash detect. Options: [new, archived]
+  "role"   : "<role>",    // Role of member. Options: [owner, developer]
+  "status" : "<status>",  // Status of crash detect. Options: [pending, active]
 }
 ```
 
@@ -38,6 +39,7 @@ Currently open to all users.
 ```
 100  SUCCESS
 201  INVALID_STATUS
-301  CRASH_DETECT_ID_REQUIRED
-602  CRASH_DETECT_NOT_FOUND
+307  APP_MEMBER_ID_REQUIRED
+408  INVALID_ROLE
+606  APP_MEMBER_NOT_FOUND
 ```
