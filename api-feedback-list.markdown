@@ -20,7 +20,7 @@ status:
   Default: 'new'
   Possible values: [new, archived, all]
 
-Example: https://tr-sandbox.appspot.com/rest/feedback?status=archived
+Example: https://mobile-pulse.appspot.com/rest/feedback?status=archived
 ```
 
 ### Returns
