@@ -31,6 +31,18 @@
 
 
 ## App Engine REST APIs
+### Application API
+* [Create](wiki/api-application-create)
+* [List](wiki/api-application-list)
+* [Get](wiki/api-application-get)
+* [Update](wiki/api-application-update)
+
+### App Member API
+* [Create](wiki/api-appmember-create)
+* [List](wiki/api-appmember-list)
+* [Get](wiki/api-appmember-get)
+* [Update](wiki/api-appmember-update)
+
 ### Crash Detect API
 * [Create](wiki/api-crashdetect-create)
 * [List](wiki/api-crashdetect-list)
