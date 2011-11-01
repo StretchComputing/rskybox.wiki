@@ -15,7 +15,7 @@ Currently open to all users.
 
 ### Returns
 ```
-201  URI of this new resource is in the response message, in the "Location" header field
+200  Success
 500  Internal Server Error
 ```
 
