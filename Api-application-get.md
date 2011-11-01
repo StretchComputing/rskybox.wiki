@@ -2,7 +2,7 @@
 Get detailed information on the specified application.
 
 ### Resource URI
-https://mobile-pulse.appspot.com/rest/v1/applications
+https://mobile-pulse.appspot.com/rest/v1/applications/{applicationId}
 
 ### Method
 HTTPS GET
@@ -24,7 +24,7 @@ Currently open to all users.
 {
   "apiStatus"   : "<status message of request>",  // contains success indication or error message if API
                                                   // request fails
-  "id"          : "<application_id>",            // exact same crash detect ID that was passed in via the URL
+  "id"          : "<application_id>",            // exact same application ID that was passed in via the URL
   "name"        : "<unique_application_name>",   // summary message about the crash
   "version"     : "<version>",                   // current application version
 }
