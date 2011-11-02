@@ -33,12 +33,12 @@ TODO: add a created date range
     "id"            : "<application_id>",
     "name"          : "<unique_application_name>",
     "version"       : "<current_application_version>",
-    "createdDate"   : "<created_date>
+    "createdDate"   : "<created_date>"
   }, {
     "id"            : "<application_id>",
     "name"          : "<unique_application_name>",
     "version"       : "<current_application_version>",
-    "createdDate"   : "<created_date>
+    "createdDate"   : "<created_date>"
 
   }, ...]
 }
