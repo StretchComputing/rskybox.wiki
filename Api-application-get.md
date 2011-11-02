@@ -27,7 +27,7 @@ Currently open to all users.
   "id"          : "<application_id>",             // exact same application ID that was passed in via the URL
   "name"        : "<unique_application_name>",    // summary message about the crash
   "version"     : "<version>",                    // current application version
-  "createdDate" : "<created_date>",               // date and time application was created. Returns format
+  "date"        : "<created_date>",               // date and time application was created. Returns format
                                                   // MM/dd/yyyy 'at' HH:mm a (e.g. 7/4/2011 at 7:45 PM)
 }
 // Fields only returned if they have been set. So if a field has never been set, neither the 'label' nor
