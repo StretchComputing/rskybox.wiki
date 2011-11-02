@@ -30,10 +30,12 @@ TODO: add a created date range
   "apiStatus"     : "<status message of request>",  // contains success indication or error message if API
                                                     // request fails
     "applications"  : [ {
+    "id"            : "<application_id>",
     "name"          : "<unique_application_name>",
     "version"       : "<current_application_version>",
     "createdDate"   " "<created_date>
   }, {
+    "id"            : "<application_id>",
     "name"          : "<unique_application_name>",
     "version"       : "<current_application_version>",
     "createdDate"   " "<created_date>
