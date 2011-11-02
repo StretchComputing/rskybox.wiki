@@ -24,9 +24,10 @@ Currently open to all users.
 {
   "apiStatus"   : "<status message of request>",  // contains success indication or error message if API
                                                   // request fails
-  "id"          : "<application_id>",            // exact same application ID that was passed in via the URL
-  "name"        : "<unique_application_name>",   // summary message about the crash
-  "version"     : "<version>",                   // current application version
+  "id"          : "<application_id>",             // exact same application ID that was passed in via the URL
+  "name"        : "<unique_application_name>",    // summary message about the crash
+  "version"     : "<version>",                    // current application version
+  "createdDate" : "<created_date>",               // date and time application was created
 }
 // Fields only returned if they have been set. So if a field has never been set, neither the 'label' nor
 // 'value' are returned in the JSON object.
