@@ -28,6 +28,7 @@ Currently open to all users.
   "name"        : "<unique_application_name>",    // summary message about the crash
   "version"     : "<version>",                    // current application version
   "createdDate" : "<created_date>",               // date and time application was created
+                                                  // returns format MM/dd/yy kk:mm  (e.g. 7/4/11 14:45)
 }
 // Fields only returned if they have been set. So if a field has never been set, neither the 'label' nor
 // 'value' are returned in the JSON object.
