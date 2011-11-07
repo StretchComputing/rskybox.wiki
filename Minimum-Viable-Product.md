@@ -1,4 +1,4 @@
-1. User sign up/password reset
+1. User sign up/password reset/email verifications
 1. Billing
 1. 30 day free trial
 1. Create/admin application(s)
