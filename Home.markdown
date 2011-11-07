@@ -1,4 +1,6 @@
-[Mobile-Pulse Notes](wiki/Notes)
+[rSkybox Notes](wiki/Notes)
+
+[Minimum Viable Product](wiki/Minimum-Viable-Product)
 
 ## Architecture
 * 100% client based
