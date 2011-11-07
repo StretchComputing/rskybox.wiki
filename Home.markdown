@@ -30,12 +30,6 @@
 * [Delete Application](wiki/use-case-delete-application)
 * [Manage Users for Application]
 
-## To Do's
-* host home page on GAE
-* set up HTTPS for all app access
-* non-HTTPS for rskybox.com
-* link to app from home page
-
 ## App Engine REST APIs
 ### Application API
 * [Create](wiki/api-application-create)
