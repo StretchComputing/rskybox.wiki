@@ -23,4 +23,6 @@
 
 ## Release 2 and Beyond
 1. Create github issues programmatically
-1. stackoverflow integration
+2. stackoverflow integration
+3. A/B testing
+4. Send screenshots from iPhone
