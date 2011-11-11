@@ -3,12 +3,12 @@
 1. 30 day free trial
 1. Create/admin application(s)
 1. Website
-    1. homepage/login
-    1. feature documentation
+    * homepage/login
+    * feature documentation
 1. Client mini-framework
-    1. iOS
-    1. Android
-    1. HTML5
+    * iOS
+    * Android
+    * HTML5
 1. examples (iOS code snippets, instructions)
 1. URL forwarding
 1. HTTPS for app access
