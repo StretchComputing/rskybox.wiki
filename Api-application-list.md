@@ -29,7 +29,8 @@ TODO: add a created date range
 {
   "apiStatus"     : "<status message of request>",  // contains success indication or error message if API
                                                     // request fails
-    "applications"  : [ {
+  "isAdmin        : <true_or_false>,                // true if the current user is an admin, false otherwise
+  "applications"  : [ {
     "id"            : "<application_id>",
     "name"          : "<unique_application_name>",
     "version"       : "<current_application_version>",
