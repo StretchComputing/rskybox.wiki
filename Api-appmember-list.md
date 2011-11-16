@@ -2,7 +2,7 @@
 Get a list application members, pending and active.
 
 ### Resource URI
-https://mobile-pulse.appspot.com/rest/v1/applications/<applicationId>/appMembers
+https://mobile-pulse.appspot.com/rest/v1/applications/{applicationId}/appMembers
 
 ### Method
 HTTPS GET
