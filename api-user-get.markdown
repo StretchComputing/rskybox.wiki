@@ -43,7 +43,7 @@ Currently open to all users.
                                                               // 'false' otherwise.
   "sendSmsNotifications"    : <boolean>,                      // 'true' if sms notifications are active:
                                                               // 'false' otherwise.
-  "isAdmin" : <boolean>,                                      // 'true' if user is app engine admin; false otherwise.
+  "isSuperAdmin"            : <boolean>,                      // 'true' if user is app engine admin; false otherwise.
                                                               // NOTE: only returned if {userId} = {current}
   "logoutUrl"               : "<logout_URL>,                  // Google logout URL that allows user to logout. On
                                                               // next call to app (if any) user will get redirected
