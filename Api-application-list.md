@@ -1,5 +1,5 @@
 ### Description
-Get a list of applications.
+Get a list of applications for the current user.
 
 ### Resource URI
 https://mobile-pulse.appspot.com/rest/v1/applications
