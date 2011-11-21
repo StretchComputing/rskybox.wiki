@@ -34,13 +34,14 @@ TODO: add a created date range
     "id"            : "<application_id>",
     "name"          : "<unique_application_name>",
     "version"       : "<current_application_version>",
-    "date"          : "<created_date>"
+    "date"          : "<created_date>",
+    "role"          : "<current_user_role>
   }, {
     "id"            : "<application_id>",
     "name"          : "<unique_application_name>",
     "version"       : "<current_application_version>",
     "date"          : "<created_date>"
-
+    "role"          : "<current_user_role>
   }, ...]
 }
 
@@ -48,6 +49,7 @@ TODO: add a created date range
 // 'value' are returned in the JSON object.
 //
 // date: returns format MM/dd/yy kk:mm  (e.g. 7/4/11 14:45)
+// role: posible values ['owner', 'manager', 'fan']
 ```
 
 ### apiStatus Values
