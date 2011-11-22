@@ -44,8 +44,10 @@ Currently open to all users.
 ### JSON Returned
 ```
 {
-  "apiStatus" : "<status message of request>",  // contains success indication or error message if API
-                                                // request fails
+  "apiStatus"  : "<status message of request>",  // contains success indication or error message if API request fails
+  "token"      : "<authentication_token>",       // authentication token used to authenticate most API requests
+  "authHeader" : "<authorization_header>',       // Pre-built HTTP authorization header with format:
+                                                 // _Basic rSkyboxLogin:<token_value>_ (<token_value> is Base64 encoded)
 }
 ```
 
