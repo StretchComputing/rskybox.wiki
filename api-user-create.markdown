@@ -48,7 +48,7 @@ Currently open to all users.
   "token"      : "<authentication_token>",       // authentication token used to authenticate most API requests
   "authHeader" : "<authorization_header>",       // Pre-built HTTP authorization header with format:
                                                  // Basic rSkyboxLogin:<token_value>
-                                                 // Note: <token_value> is already Base64 encoded
+                                                 // "rSkyboxLogin:<token_value>" portion is already Base64 encoded
 }
 ```
 
