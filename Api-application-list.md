@@ -49,7 +49,7 @@ TODO: add a created date range
 // 'value' are returned in the JSON object.
 //
 // date: returns format MM/dd/yy kk:mm  (e.g. 7/4/11 14:45)
-// role: posible values ['owner', 'manager', 'fan']
+// role: posible values ['owner', 'manager', 'member']
 ```
 
 ### apiStatus Values
