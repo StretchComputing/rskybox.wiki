@@ -22,7 +22,7 @@ Currently open to all users.
 ### JSON Input
 ```
 {
-  "role"   : "<role>",    // Role of member. Options: [owner, developer]
+  "role"   : "<role>",    // Role of member. Options: [owner, manager, member]
   "status" : "<status>",  // Status of membership. Options: [pending, active]
 }
 ```
