@@ -23,8 +23,8 @@ Currently open to all users.
 ### JSON Input
 ```
 {
-"emailAddress" : "<email_address>", // Optional. Summary of the crash.
-"role"         : "<role>",          // Optional. User name of user running the application when the crash occurred.
+"emailAddress" : "<email_address>", // Email Address of member being added to application.
+"role"         : "<role>",          // Member's role in application. Possible values: ['owner', 'manager', 'fan']
 }
 ```
 
