@@ -24,7 +24,7 @@ Currently open to all users.
 ```
 {
 "emailAddress" : "<email_address>", // Email Address of member being added to application.
-"role"         : "<role>",          // Member's role in application. Possible values: ['owner', 'manager', 'fan']
+"role"         : "<role>",          // Member's role in application. Options: [owner, manager, member]
 }
 ```
 
