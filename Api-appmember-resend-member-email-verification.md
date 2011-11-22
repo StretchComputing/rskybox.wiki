@@ -34,10 +34,10 @@ Example: https://mobile-pulse.appspot.com/rest/v1/applications/<applicationId>/a
   "apiStatus"    : "<status message of request>", // contains success indication or error message if API
                                                   // request fails
   "id"           : "<app_member_id>",             // exact same app member ID that was passed in via the URL
-  "emailAddress" : "<summary_message>",           // summary message about the crash
+  "emailAddress" : "<email_address>",             // summary message about the crash
   "date"         : "<created_date>",              // date crash detect was detected. Returns format
                                                   // MM/dd/yyyy 'at' HH:mm a (e.g. 7/4/2011 at 7:45 PM)
-  "role"         : "<user_name>",                 // SNC user_name/login ID that provided the feedback
+  "role"         : "<role>",                      // role of member specified. Options: [owner, manager, member]
   "status"       : "<status>",                    // Status of crash detect. Options: [new, archived]
 }
 // Fields only returned if they have been set. So if a field has never been set, neither the 'label' nor
