@@ -23,7 +23,7 @@ Currently open to all users.
 ```
 {
   "role"   : "<role>",    // Role of member. Options: [owner, developer]
-  "status" : "<status>",  // Status of crash detect. Options: [pending, active]
+  "status" : "<status>",  // Status of membership. Options: [pending, active]
 }
 ```
 
