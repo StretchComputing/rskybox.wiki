@@ -2,7 +2,9 @@
 Get detailed information on the specified crash detect.
 
 ### Resource URI
-https://mobile-pulse.appspot.com/rest/v1/applications/<applicationId>/crashDetects/{crashDetectId}
+```
+/rest/v1/applications/<applicationId>/crashDetects/<crashDetectId>
+```
 
 ### Method
 HTTPS GET
@@ -28,8 +30,8 @@ Currently open to all users.
   "summary"     : "<summary_message>",            // summary message about the crash
   "date"        : "<detected_date>",              // date crash detect was detected. Returns format
                                                   // MM/dd/yyyy 'at' HH:mm a (e.g. 7/4/2011 at 7:45 PM)
-  "userName"    : "<user_name>",                  // SNC user_name/login ID that provided the feedback
-  "instanceUrl" : "<instance_url>",               // SNC instance URL the user was connected to when they
+  "userName"    : "<user_name>",                  // Monitored app user_name/login ID that provided the feedback
+  "instanceUrl" : "<instance_url>",               // Monitored app instance URL the user was connected to when they
                                                   // provided the feedback
   "status"      : "<status>",                     // Status of crash detect. Options: [new, archived]
 }
