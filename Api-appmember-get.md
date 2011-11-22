@@ -28,7 +28,7 @@ Currently open to all users.
   "emailAddress" : "<summary_message>",           // summary message about the crash
   "date"         : "<created_date>",              // date crash detect was detected. Returns format
                                                   // MM/dd/yyyy 'at' HH:mm a (e.g. 7/4/2011 at 7:45 PM)
-  "role"         : "<user_name>",                 // SNC user_name/login ID that provided the feedback
+  "role"         : "<role>",                      // Role of member. Options: [owner, manager, member]
   "status"       : "<status>",                    // Status of crash detect. Options: [new, archived]
 }
 // Fields only returned if they have been set. So if a field has never been set, neither the 'label' nor
