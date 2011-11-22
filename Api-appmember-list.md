@@ -25,21 +25,21 @@ Currently open to all users.
   "apiStatus"     : "<status message of request>",  // contains success indication or error message if API
                                                     // request fails
   "appMembers"  : [ {
-    "id"           : "<crash_detect_id>",
-    "emailAddress" : "<summary_message>",
-    "role"         : "<detected_date>",
-    "status"       : "<user_name>",
+    "id"           : "<app_member_id>",
+    "emailAddress" : "<email_address>",
+    "role"         : "<role>",
+    "status"       : "<status>",
   }, {
-    "id"           : "<crash_detect_id>",
-    "emailAddress" : "<summary_message>",
-    "role"         : "<detected_date>",
-    "status"       : "<user_name>",
+    "id"           : "<app_member_id>",
+    "emailAddress" : "<email_address>",
+    "role"         : "<role>",
+    "status"       : "<status>",
   }, ...]
 }
 
 // Fields only returned if they have been set. So if a field has never been set, neither the 'label' nor
 // 'value' are returned in the JSON object.
-//
+// role options: [owner, manager, member]
 // status options: [pending, active]
 ```
 
