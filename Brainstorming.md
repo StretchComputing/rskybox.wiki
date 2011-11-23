@@ -6,3 +6,9 @@
   * promotions
   * known bugs/major bug fixes
   * etc
+
+2. Allow signup using an email address OR a phone number.
+
+  * allows receipt of a text message for confirmation
+  * gives users a choice
+  * might be more convenient for some users
