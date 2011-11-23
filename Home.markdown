@@ -4,6 +4,8 @@
 
 [Neighborhood of Competition](wiki/neighborhood-of-competition)
 
+[Brainstorming](wiki/brainstorming)
+
 ## Architecture
 * 100% client based
   * any user can just down load and use
