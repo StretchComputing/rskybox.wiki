@@ -2,6 +2,8 @@
 
 [Minimum Viable Product](wiki/Minimum-Viable-Product)
 
+[Neighborhood of Competition](wiki/neighborhood-of-competition)
+
 ## Architecture
 * 100% client based
   * any user can just down load and use
