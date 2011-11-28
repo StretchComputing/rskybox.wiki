@@ -34,6 +34,6 @@
 ### Email Address is Not Unique
 (alternate step 6 from Main Scenario)
 
-  * System determines email address is already used and redisplays the registration page with an appropriate error message
-  * User enters a new email address and clicks the register button
-  * continue in Main Scenario with step 6
+  6. System determines email address is already used and redisplays the registration page with an appropriate error message
+  7. User enters a new email address and clicks the register button
+  8. continue in Main Scenario with step 6
