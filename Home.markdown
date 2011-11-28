@@ -1,4 +1,4 @@
-[Project Setup)(wiki/project-setup)
+[Project Setup](wiki/project-setup)
 
 [rSkybox Notes](wiki/Notes)
 
