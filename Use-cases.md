@@ -1,4 +1,3 @@
-## Use Cases
 * [Register for Service](wiki/use-case-register-service)
 * [Create New Application](wiki/use-case-create-new-application)
 * [Add User to Application](wiki/use-case-add-user-application)
