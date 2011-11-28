@@ -6,17 +6,6 @@
 
 [Brainstorming](wiki/brainstorming)
 
-## Architecture
-* 100% client based
-  * any user can just down load and use
-  * App Engine could provide geolocation, usage statistics, etc
-  * no update sets required
-* Communication
-  * Uses Direct Web Services via SOAP to Service-Now instance
-* Security
-  * uses basic authentication in each SOAP message
-  * user credentials stored on the phone (user doesn't have to log in each time)
-
 ## Project Setup
 * The Eclipse project is part of the github repository. Just import the existing project into your workspace.
 * There is an external build action that is disabled by default in Eclipse. To use it:
