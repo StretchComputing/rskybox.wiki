@@ -18,13 +18,13 @@
 
 ## Extensions
 ### Register with Google Account
-5a. User clicks on 'register with google account'
-6a. System displays form with:
+5. User clicks on 'register with google account'
+6. System displays form with:
   * first name input field
   * last name input field
-7a. User completes name fields and clicks submit
-8a. System checks if user is currently logged in with google account. If so, goto to step 12a. Otherwise ...
-9a. System redirects user to Google login screen
-10a. User logs into Google account using Google account credentials.
-11a. Google verifies login and redirects to rskybox
-12a. System displays rskybox web application homepage
+7. User completes name fields and clicks submit
+8. System checks if user is currently logged in with google account. If so, goto to step 12. Otherwise ...
+9. System redirects user to Google login screen
+10. User logs into Google account using Google account credentials.
+11. Google verifies login and redirects to rskybox
+12. System displays rskybox web application homepage
