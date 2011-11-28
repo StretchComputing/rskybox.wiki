@@ -1,13 +1,14 @@
-[Project Setup](wiki/project-setup)
+## Getting Started
+* [Project Setup](wiki/project-setup)
 
-[rSkybox Notes](wiki/Notes)
+## Design
+* [rSkybox Notes](wiki/Notes)
+* [Brainstorming](wiki/brainstorming)
 
-[Minimum Viable Product](wiki/Minimum-Viable-Product)
+## Business Plan
+* [Minimum Viable Product](wiki/Minimum-Viable-Product)
+* [Neighborhood of Competition](wiki/neighborhood-of-competition)
 
-[Neighborhood of Competition](wiki/neighborhood-of-competition)
-
-[Brainstorming](wiki/brainstorming)
-
-[Use Cases](wiki/use-cases)
-
-[APIs](wiki/rest-apis)
+## Key Artifacts
+* [Use Cases](wiki/use-cases)
+* [APIs](wiki/rest-apis)
