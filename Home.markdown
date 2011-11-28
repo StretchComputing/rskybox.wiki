@@ -1,3 +1,5 @@
+[Register for Service](wiki/use-case-register-service)
+
 ## Getting Started
 * [Project Setup](wiki/project-setup)
 
