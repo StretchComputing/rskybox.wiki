@@ -18,6 +18,7 @@
 
 ## Extensions
 ### Register with Google Account
+(alternate step 5)
 5. User clicks on 'register with google account'
 6. System displays form with:
   * first name input field
