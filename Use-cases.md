@@ -1,0 +1,8 @@
+* [Register for Service](use-case-register-service)
+* [Create New Application](use-case-create-new-application)
+* [Add User to Application](use-case-add-user-application)
+* [Verify User for Application](use-case-verify-user-application)
+* [View Applications Details](use-case-view-application-details)
+* [Remove User from Application](use-case-remove-user-application)
+* [Delete Application](use-case-delete-application)
+* [Manage Users for Application]
