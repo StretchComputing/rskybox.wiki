@@ -1,6 +1,6 @@
 ## REST APIs
 ### Application API
-* [Create](wiki api-application-create)
+* [Create](api-application-create)
 * [List](wiki/api-application-list)
 * [Get](wiki/api-application-get)
 * [Update](wiki/api-application-update)
