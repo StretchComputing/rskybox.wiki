@@ -2,7 +2,9 @@
 Get a list of feedback.
 
 ### Resource URI
-https://mobile-pulse.appspot.com/rest/v1/feedback
+```
+/rest/v1/feedback
+```
 
 ### Method
 HTTPS GET
@@ -40,12 +42,6 @@ Example: https://mobile-pulse.appspot.com/rest/feedback?status=archived
     "userName"    : "<user_name>",
     "instanceUrl" : "<instance_url>",
     "status"      : "<status>"
-  }, {
-    "id"          : "<feedback_id>",
-    "date"        : "<recorded_date>",
-    "userName"    : "<user_name>",
-    "instanceUrl" : "<instance_url>",
-    "status"      : "<status>"
   }, ...]
 }
 
@@ -57,7 +53,7 @@ Example: https://mobile-pulse.appspot.com/rest/feedback?status=archived
 
 ### apiStatus Values
 ```
-* 100   SUCCESS
-* 400   INVALID_STATUS_PARAMETER
+100   SUCCESS
+400   INVALID_STATUS_PARAMETER
 ```
 

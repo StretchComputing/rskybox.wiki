@@ -2,7 +2,9 @@
 Get a list of client logs.
 
 ### Resource URI
-https://mobile-pulse.appspot.com/rest/v1/clientLogs
+```
+/rest/v1/clientLogs
+```
 
 ### Method
 HTTPS GET
@@ -19,7 +21,7 @@ status:
   Default: 'new'
   Possible values: [new, archived, all]
 
-Example: https://tr-sandbox.appspot.com/rest/clientLogs?status=archived
+Example: https://rskybox-stretchcom.appspot.com/rest/v1/clientLogs?status=archived
 
 ### Returns
 ```
@@ -30,17 +32,17 @@ Example: https://tr-sandbox.appspot.com/rest/clientLogs?status=archived
 ### JSON Returned
 ```
 {
-  "apiStatus" : "<status message of request>",  // contains success indication or error message if API
-                                                // request fails
+  "apiStatus"         : "<status message of request>",  // contains success indication or error message if API
+                                                        // request fails
   "clientLogs" : [ {
-    "id" : "<client_log_id>",
-    "date" : "<created_date>",
-    "userName" : "<user_name>",
-    "instanceUrl" : "<instance_url>",
-    "logLevel" : "<log_level>",
-    "message" : "<message>",
-    "stackBackTrace" : "<stack_back_trace>",
-    "status" : "<status>"
+    "id"              : "<client_log_id>",
+    "date"            : "<created_date>",
+    "userName"        : "<user_name>",
+    "instanceUrl"     : "<instance_url>",
+    "logLevel"        : "<log_level>",
+    "message"         : "<message>",
+    "stackBackTrace"  : "<stack_back_trace>",
+    "status"          : "<status>"
   }, ...]
 }
 

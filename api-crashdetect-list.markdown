@@ -2,7 +2,9 @@
 Get a list of crash detects.
 
 ### Resource URI
-https://mobile-pulse.appspot.com/rest/v1/applications/<applicationId>/crashDetects
+```
+/rest/v1/applications/<applicationId>/crashDetects
+```
 
 ### Method
 HTTPS GET
@@ -35,13 +37,6 @@ Example: https://tr-sandbox.appspot.com/rest/crashDetects?status#archived
   "apiStatus"     : "<status message of request>",  // contains success indication or error message if API
                                                     // request fails
   "crashDetects"  : [ {
-    "id"          : "<crash_detect_id>",
-    "summary"     : "<summary_message>",
-    "date"        : "<detected_date>",
-    "userName"    : "<user_name>",
-    "instanceUrl" : "<instance_url>",
-    "status"      : "<status>"
-  }, {
     "id"          : "<crash_detect_id>",
     "summary"     : "<summary_message>",
     "date"        : "<detected_date>",

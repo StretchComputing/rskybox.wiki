@@ -2,7 +2,9 @@
 Get detailed information on the specified feedback.
 
 ### Resource URI
-https://mobile-pulse.appspot.com/rest/v1/feedback/{feedbackId}
+```
+/rest/v1/feedback/<feedbackId>
+```
 
 ### Method
 HTTPS GET

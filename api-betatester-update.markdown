@@ -2,7 +2,9 @@
 Update specified beta tester. Currently, only the 'version' field can be updated.
 
 ### Resource URI
-https://mobile-pulse.appspot.com/rest/v1/betaTesters/{betaTesterId}
+```
+/rest/v1/betaTesters/<betaTesterId>
+```
 
 ### Method
 HTTPS PUT
@@ -22,7 +24,7 @@ Currently open to all users.
 ### JSON Input
 ```
 {
-  "version" : <version>  // Version of the application currently being used by the beta tester.
+  "version" : "<version>" // Version of the application currently being used by the beta tester.
 }
 ```
 

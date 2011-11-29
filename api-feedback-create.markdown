@@ -2,7 +2,9 @@
 Create a feedback.
 
 ### Resource URI
-https://mobile-pulse.appspot.com/rest/v1/feedback
+```
+/rest/v1/feedback
+```
 
 ### Method
 HTTPS POST

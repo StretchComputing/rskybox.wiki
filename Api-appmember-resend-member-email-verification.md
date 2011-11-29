@@ -2,7 +2,9 @@
 Resends email verification to the specified member.
 
 ### Resource URI
-https://mobile-pulse.appspot.com/rest/v1/applications/<applicationId>/appMembers/{appMemberId}
+```
+/rest/v1/applications/<applicationId>/appMembers/<appMemberId>
+```
 
 ### Method
 HTTPS GET

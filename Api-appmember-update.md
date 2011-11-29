@@ -2,7 +2,9 @@
 Update specified application member. Only fields that currently can be updated are: 'role' and 'status'. If role changes from 'pending' to 'active', userId will be initialized.
 
 ### Resource URI
-https://mobile-pulse.appspot.com/rest/v1/applications/<applicationId>/appMembers/{appMemberId}
+```
+/rest/v1/applications/<applicationId>/appMembers/<appMemberId>
+```
 
 ### Method
 HTTPS PUT

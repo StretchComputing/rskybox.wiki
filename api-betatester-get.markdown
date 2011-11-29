@@ -2,7 +2,9 @@
 Get detailed information on the specified beta tester.
 
 ### Resource URI
-https://mobile-pulse.appspot.com/rest/v1/betaTesters/{betaTesterId}
+```
+/rest/v1/betaTesters/<betaTesterId>
+```
 
 ### Method
 HTTPS GET

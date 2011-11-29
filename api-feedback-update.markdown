@@ -2,7 +2,9 @@
 Update specified feedback. Only field that currently can be updated is 'status'.
 
 ### Resource URI
-https://mobile-pulse.appspot.com/rest/v1/feedback/{feedbackId}
+```
+/rest/v1/feedback/<feedbackId>
+```
 
 ### Method
 HTTPS PUT
