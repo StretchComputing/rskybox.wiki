@@ -3,8 +3,9 @@
 Create a new application member. Email verification will be sent to specified email address.
 
 ### Resource URI
-https://mobile-pulse.appspot.com/rest/v1/applications/<applicationId>/appMembers
-
+```
+/rest/v1/applications/<applicationId>/appMembers
+```
 ### Method
 HTTPS POST
 
