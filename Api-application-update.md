@@ -2,7 +2,9 @@
 Update specified application. Only field that currently can be updated is 'version'.
 
 ### Resource URI
-https://mobile-pulse.appspot.com/rest/v1/applications/{applicationId}
+```
+/rest/v1/applications/{applicationId}
+```
 
 ### Method
 HTTPS PUT
