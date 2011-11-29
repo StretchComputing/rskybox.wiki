@@ -7,8 +7,10 @@ are authorized to use the application, user information is returned for the curr
 ```
 
 ### Resource URI
+```
 /rest/v1/users/{userId}
 /rest/v1/users/current
+```
 
 ### Method
 HTTPS GET
