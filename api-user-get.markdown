@@ -2,12 +2,13 @@
 Get detailed information on the specified user. 
 
 ```
-Special Case: {userId} = {current} If the user currently logged into their associated Google account and they
+Special Case: {userId} = 'current' : If the user currently logged into their associated Google account and they
 are authorized to use the application, user information is returned for the currently logged in user.
 ```
 
 ### Resource URI
-https://mobile-pulse.appspot.com/rest/v1/users/{userId}
+/rest/v1/users/{userId}
+/rest/v1/users/current
 
 ### Method
 HTTPS GET
