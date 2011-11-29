@@ -3,7 +3,9 @@
 Create a new application.
 
 ### Resource URI
-https://mobile-pulse.appspot.com/rest/v1/applications
+```
+/rest/v1/applications
+```
 
 ### Method
 HTTPS POST
