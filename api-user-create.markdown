@@ -26,11 +26,16 @@ Currently open to all users.
 {
   "firstName"               : "<first_name>",         // Optional. First name of user.
   "lastName"                : "<last_name>",          // Optional. Last name of user.
-  "emailAddress"            : "<email_address>",      // Required. Email address of user. Must be same as
-                                                      // Google account used to access the app. Cannot be used
-                                                      // by another user.
-  "phoneNumber"             : "<phone_number>",       // Optional. Phone number of user.
-  "mobileCarrierId"         : "<mobile_carrier_id>",  // Optional. User's mobile carrier ID (must use ID
+  "confirmationCode"        : "<conf_code>",          // Required. Confirmation code requested previously.
+  "emailAddress"            : "<email_address>",      // Required if confirmation code sent via email. 
+                                                      // Email address of user. If email address used to get
+                                                      // confirmation code, then it must be the same as that.
+  "phoneNumber"             : "<phone_number>",       // Required if confirmation code sent via SMS message.
+                                                      // Phone number of user. If phone number used to get
+                                                      // confirmation code, then it must be the same as that.     
+  "mobileCarrierId"         : "<mobile_carrier_id>",  // If phone number not used for confirmation code and phone
+                                                      // number is being provided now, then this field is required. 
+                                                      // User's mobile carrier ID (must use ID
                                                       // obtained from mobileCarriers API). Only applicable
                                                       // if phone number provided too.
   "sendEmailNotifications"  : <boolean>,              // Send email notifications. Options: [true, false].
