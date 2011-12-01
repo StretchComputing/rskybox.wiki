@@ -25,10 +25,12 @@ Currently open to all users.
 ```
 {
   "emailAddress"            : "<email_address>",      // Either emailAddress or phoneNumber is required.
-  "phoneNumber"             : "<phone_number>",       // Optional. Phone number of user.
-  "mobileCarrierId"         : "<mobile_carrier_id>",  // Optional. User's mobile carrier ID (must use ID
-                                                      // obtained from mobileCarriers API). Only applicable
-                                                      // if phone number provided too.
+                                                      // Email address of registering user.
+  "phoneNumber"             : "<phone_number>",       // Either emailAddress or phoneNumber is required.
+                                                      // Phone number of registering user.
+  "mobileCarrierId"         : "<mobile_carrier_id>",  // Required if phoneNumber specified.
+                                                      // User's mobile carrier ID (must use ID
+                                                      // obtained from mobileCarriers API).
 }
 ```
 
@@ -36,10 +38,6 @@ Currently open to all users.
 ```
 {
   "apiStatus"  : "<status message of request>",  // contains success indication or error message if API request fails
-  "token"      : "<authentication_token>",       // authentication token used to authenticate most API requests
-  "authHeader" : "<authorization_header>",       // Pre-built HTTP authorization header with format:
-                                                 // Basic rSkyboxLogin:<token_value>
-                                                 // "rSkyboxLogin:<token_value>" portion is already Base64 encoded
 }
 ```
 
@@ -49,4 +47,6 @@ Currently open to all users.
 403  INVALID_EMAIL_ADDRESS_PARAMETER
 404  INVALID_MOBILE_CARRIER_PARAMETER
 405  EMAIL_ADDRESS_ALREADY_USED
+410  INVALID_PHONE_NUMBER
+500  PHONE_NUMBER_AND_MOBILE_CARRIER_ID_MUST_BE_SPECIFIED_TOGETHER
 ```
