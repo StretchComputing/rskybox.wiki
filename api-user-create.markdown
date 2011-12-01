@@ -27,12 +27,12 @@ Currently open to all users.
   "firstName"               : "<first_name>",         // Optional. First name of user.
   "lastName"                : "<last_name>",          // Optional. Last name of user.
   "confirmationCode"        : "<conf_code>",          // Required. Confirmation code requested previously.
-  "emailAddress"            : "<email_address>",      // Required if confirmation code sent via email. 
-                                                      // Email address of user. If email address used to get
-                                                      // confirmation code, then it must be the same as that.
+  "emailAddress"            : "<email_address>",      // Required if confirmation code sent via email. Mutually
+                                                      // exclusive with phoneNumber - only one may be present.
+                                                      // Email address of user.
   "phoneNumber"             : "<phone_number>",       // Required if confirmation code sent via SMS message.
-                                                      // Phone number of user. If phone number used to get
-                                                      // confirmation code, then it must be the same as that.     
+                                                      // Mutually exclusive with emailAddress - only one may be
+                                                      // present.  Phone number of the user.
   "mobileCarrierId"         : "<mobile_carrier_id>",  // If phone number not used for confirmation code and phone
                                                       // number is being provided now, then this field is required. 
                                                       // User's mobile carrier ID (must use ID
@@ -62,8 +62,12 @@ Currently open to all users.
 ### apiStatus Values
 ```
 100  SUCCESS
+206  USER_NOT_SENT_EMAIL_ADDRESS_CONFIRMATION
+207  USER_NOT_SENT_PHONE_NUMBER_CONFIRMATION
 309  CONFIRMATION_CODE_IS_REQUIRED
+310  EMAIL_ADDRESS_OR_PHONE_NUMBER_IS_REQUIRED
 403  INVALID_EMAIL_ADDRESS_PARAMETER
 404  INVALID_MOBILE_CARRIER_PARAMETER
+700  EMAIL_ADDRESS_PHONE_NUMBER_MUTUALLY_EXCLUSIVE
 ```
 
