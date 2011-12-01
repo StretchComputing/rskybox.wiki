@@ -1,5 +1,5 @@
 ### Description
-Request confirmation code for specified user. Used during user registration, the confirmation code can be requested either for specified email address or a specified phone number.
+Request confirmation code for specified user. Used during user registration, the confirmation code can be requested either for specified email address or a specified phone number. If both an email and phone number are provided, then email confirmation code will be sent.
 
 ### Resource URI
 ```
