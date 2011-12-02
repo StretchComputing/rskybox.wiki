@@ -11,4 +11,4 @@
 
 ## Key Artifacts
 * [Use Cases](use-cases)
-* [APIs](rest-apis)
+* [APIs](wiki/rest-apis)
