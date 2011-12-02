@@ -33,6 +33,7 @@ Currently open to all users.
   "phoneNumber"             : "<phone_number>",       // Required if confirmation code sent via SMS message.
                                                       // Mutually exclusive with emailAddress - only one may be
                                                       // present.  Phone number of the user.
+  "password"                : "<password>",           // Required. Password for user. Must be at least 6 characters.
   "mobileCarrierId"         : "<mobile_carrier_id>",  // If phone number not used for confirmation code and phone
                                                       // number is being provided now, then this field is required. 
                                                       // User's mobile carrier ID (must use ID
@@ -66,9 +67,11 @@ Currently open to all users.
 207  USER_NOT_SENT_PHONE_NUMBER_CONFIRMATION
 309  CONFIRMATION_CODE_IS_REQUIRED
 310  EMAIL_ADDRESS_OR_PHONE_NUMBER_IS_REQUIRED
+311  PASSWORD_IS_REQUIRED
 403  INVALID_EMAIL_ADDRESS_PARAMETER
 404  INVALID_MOBILE_CARRIER_PARAMETER
 411  INVALID_CONFIRMATION_CODE
+412  PASSWORD_TOO_SHORT
 700  EMAIL_ADDRESS_PHONE_NUMBER_MUTUALLY_EXCLUSIVE
 ```
 
