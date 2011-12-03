@@ -32,14 +32,11 @@ Example: /rest/v1/users?emailAddress=<email_address>&password=<password>
 ### JSON Returned
 ```
 {
-  "apiStatus"    : "<status message of request>", // contains success indication or error message if API
-                                                  // request fails
-  "id"           : "<app_member_id>",             // exact same app member ID that was passed in via the URL
-  "emailAddress" : "<email_address>",             // summary message about the crash
-  "date"         : "<created_date>",              // date crash detect was detected. Returns format
-                                                  // MM/dd/yyyy 'at' HH:mm a (e.g. 7/4/2011 at 7:45 PM)
-  "role"         : "<role>",                      // role of member specified. Options: [owner, manager, member]
-  "status"       : "<status>",                    // Status of crash detect. Options: [new, archived]
+  "apiStatus"  : "<status message of request>",  // contains success indication or error message if API request fails
+  "token"      : "<authentication_token>",       // authentication token used to authenticate most API requests
+  "authHeader" : "<authorization_header>",       // Pre-built HTTP authorization header with format:
+                                                 // Basic rSkyboxLogin:<token_value>
+                                                 // "rSkyboxLogin:<token_value>" portion is already Base64 encoded
 }
 // Fields only returned if they have been set. So if a field has never been set, neither the 'label' nor
 // 'value' are returned in the JSON object.
