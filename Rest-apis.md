@@ -35,6 +35,7 @@
 ### User API
 * [Create](api-user-create)
 * [Request Confirmation Code](api-request-confirmation-code)
+* [Get Token](api-user-get-token)
 * [List](api-user-list)
 * [Get](api-user-get)
 * [Update](api-user-update)
