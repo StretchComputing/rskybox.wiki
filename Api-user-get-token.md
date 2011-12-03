@@ -1,5 +1,5 @@
 ### Description
-Returns the user authentication token both in JSON return and as a cookie.
+Returns the user authentication token both in JSON and as a cookie.
 
 ### Resource URI
 ```
@@ -13,14 +13,14 @@ HTTPS GET
 No
 
 ### Authorization
-Anyone with the right email address and password can access the token, though typically only done by the user.
+Anyone with the right username and password can access the token, though typically only done by the user.
 
 ### Parameters
 ```
-email address: user's email address. Required
+userName: user's username. Can be either a confirmed email address or confirmed phone number. Required
 password: user's password. Required  
 
-Example: /rest/v1/users?emailAddress=<email_address>&password=<password>
+Example: /rest/v1/users?userName=<user_name>&password=<password>
 ```
 
 ### Returns
@@ -45,10 +45,9 @@ Example: /rest/v1/users?emailAddress=<email_address>&password=<password>
 ### apiStatus Values
 ```
 100  SUCCESS
-203  USER_NOT_AUTHORIZED_FOR_APPLICATION
-305  APPLICATION_ID_REQUIRED
-307  APP_MEMBER_ID_REQUIRED
-409  APP_MEMBER_ALREADY_ACTIVE
-605  APPLICATION_NOT_FOUND
-606  APP_MEMBER_NOT_FOUND
+311  PASSWORD_IS_REQUIRED
+312  USER_NAME_IS_REQUIRED
+
+
+
 ```
