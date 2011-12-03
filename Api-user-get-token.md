@@ -45,6 +45,7 @@ Example: /rest/v1/users?userName=<user_name>&password=<password>
 ### apiStatus Values
 ```
 100  SUCCESS
+200  INVALID_USER_CREDENTIALS
 311  PASSWORD_IS_REQUIRED
 312  USER_NAME_IS_REQUIRED
 
