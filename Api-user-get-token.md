@@ -3,7 +3,7 @@ Returns the user authentication token both in JSON and as a cookie.
 
 ### Resource URI
 ```
-/rest/v1/users
+/rest/v1/users/token
 ```
 
 ### Method
@@ -20,7 +20,7 @@ Anyone with the right username and password can access the token, though typical
 userName: user's username. Can be either a confirmed email address or confirmed phone number. Required
 password: user's password. Required  
 
-Example: /rest/v1/users?userName=<user_name>&password=<password>
+Example: /rest/v1/users/token?userName=<user_name>&password=<password>
 ```
 
 ### Returns
