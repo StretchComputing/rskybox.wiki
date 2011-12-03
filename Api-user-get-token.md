@@ -17,10 +17,8 @@ Anyone with the right email address and password can access the token, though ty
 
 ### Parameters
 ```
-email address:
-  Required
-password:
-  Required  
+email address: user's email address. Required
+password: user's password. Required  
 
 Example: /rest/v1/users?emailAddress=<email_address>&password=<password>
 ```
