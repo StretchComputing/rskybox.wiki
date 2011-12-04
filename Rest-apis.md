@@ -40,6 +40,7 @@
 * [List](api-user-list)
 * [Get](api-user-get)
 * [Update](api-user-update)
+* [Clear Cookie](api-user-clear-cookie)
 * [Delete](api-user-delete)
 
 ### Beta Tester API
