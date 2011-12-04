@@ -3,7 +3,7 @@ Confirm either the user's email address or phone number.
 
 ### Resource URI
 ```
-/rest/v1/users/<userId>/confirm
+/rest/v1/users/confirm
 ```
 
 ### Method
@@ -13,7 +13,7 @@ HTTPS PUT
 No.  
 
 ### Authorization
-Confirmation done via embedded link in email or SMS. Confirmation cod in embedded link 'authorizes' this confirmation.
+Specified confirmation code 'authorizes' this request.
 
 ### Returns
 ```
