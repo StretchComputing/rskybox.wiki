@@ -25,7 +25,7 @@ Any user can clear their own cookie.
 ### JSON Input
 ```
 {
-  <<<<< not used for this API >>>>>>
+  <<<<< no JSON input for this API >>>>>>
 }
 ```
 
