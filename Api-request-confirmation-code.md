@@ -37,7 +37,11 @@ Currently open to all users.
 ### JSON Returned
 ```
 {
-  "apiStatus"  : "<status message of request>",  // contains success indication or error message if API request fails
+  "apiStatus"    : "<status message of request>",  // success indication or error message if API request fails
+  "emailAddress" : "<email_address>",              // Only returned if confirmation code sent via email. Exact
+                                                   // same emailAddress as in the JSON input
+  "phoneNumber"  : "<phone_number>",               // ONly returned if confirmation code sent via phone number.
+                                                   // Exact same phoneNumber as in the JSON input
 }
 ```
 
