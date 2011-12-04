@@ -24,19 +24,13 @@ Confirmation done via embedded link in email or SMS. Confirmation cod in embedde
 ### JSON Input
 ```
 {
-  "firstName"               : "<first_name>",           // User's first name.
-  "lastName"                : "<last_name>",            // User's last name.
-  "emailAddress"            : "<email_address>",        // User's email address. Must be the same as the Google
-                                                        // account used to access this app. Cannot be used by
-                                                        // another user.
-  "phoneNumber"             : "<phone_number>",         // User's phone number.
-  "mobileCarrierId"         : "<mobile_carrier_id>",    // User's mobile carrier ID. 
-  "sendEmailNotifications"  : <boolean>,           // Used to turn email notifications on and off. If true, email
-                                                   // notifications turned on; if false, email notifications are
-                                                   // turned off.
-  "sendSmsNotifications"    : <boolean>,           // Used to turn SMS notifications on and off. If true, SMS
-                                                   // notifications turned on; if false, SMS notifications are turned
-                                                   // off.
+  "confirmationCode" : "<confirmation_code>",      // Confirmation code. Exact same code that was sent to user. It is
+                                                   // associated wither with an emailAddress or phoneNumber - see following
+                                                   // fields.
+  "emailAddress"     : "<email_address>",          // Email address that is being confirmed. Either emailAddress or
+                                                   // phoneNumber must be specified, but not both.
+  "phoneNumber"      : "<phone_number>",           // Phone Number that is being confirmed. Either emailAddress or
+                                                   // phoneNumber must be specified, but not both.
 }
 ```
 
@@ -51,7 +45,13 @@ Confirmation done via embedded link in email or SMS. Confirmation cod in embedde
 ### apiStatus Values
 ```
 100  SUCCESS
+204  USER_ALREADY_HAS_CONFIRMED_EMAIL_ADDRESS
+205  USER_ALREADY_HAS_CONFIRMED_PHONE_NUMBER
+206  USER_EMAIL_ADDRESS_NOT_PENDING_CONFIRMATION
+207  USER_PHONE_NUMBER_NOT_PENDING_CONFIRMATION
 303  USER_ID_REQUIRED
+308  EITHER_EMAIL_ADDRESS_OR_PHONE_NUMBER_IS_REQUIRED
 405  EMAIL_ADDRESS_ALREADY_USED
 600  USER_NOT_FOUND
+700  EMAIL_ADDRESS_PHONE_NUMBER_MUTUALLY_EXCLUSIVE
 ```
