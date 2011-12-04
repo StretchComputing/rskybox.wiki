@@ -18,6 +18,7 @@ Any user can clear their own cookie.
 ### Returns
 ```
 200  Success
+401  Unauthorized
 500  Internal Server Error
 ```
 
