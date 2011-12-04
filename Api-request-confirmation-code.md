@@ -4,14 +4,14 @@ Request confirmation code for specified user. The confirmation code can be reque
 Can be used prior to and as part of user registration process or it can be called after registration if email address or phone number still has not been confirmed.
 
 Email Confirmation Sent contains an embedded link containing the following URL parameters:
-* emailAddress=<email_address_for_which_confirmation_was_requested>
-* confirmationCode=<confirmation_code_sent>
-* preregistration=<boolean>  // true if user is not yet registered, false if the user is already registered
+  * emailAddress=<email_address_for_which_confirmation_was_requested>
+  * confirmationCode=<confirmation_code_sent>
+  * preregistration=<boolean>  // true if user is not yet registered, false if the user is already registered
 
 Phone Number Confirmation Sent contains an embedded link containing the following URL parameters:
-* phoneNumber=<phone_number_for_which_confirmation_was_requested>
-* confirmationCode=<confirmation_code_sent>
-* preregistration=<boolean>  // true if user is not yet registered, false if the user is already registered
+  * phoneNumber=<phone_number_for_which_confirmation_was_requested>
+  * confirmationCode=<confirmation_code_sent>
+  * preregistration=<boolean>  // true if user is not yet registered, false if the user is already registered
 
 
 ### Resource URI
