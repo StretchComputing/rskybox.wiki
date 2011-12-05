@@ -26,11 +26,13 @@ Currently open to all users.
 {
   "firstName"               : "<first_name>",           // User's first name.
   "lastName"                : "<last_name>",            // User's last name.
-  "emailAddress"            : "<email_address>",        // User's email address. Must be the same as the Google
-                                                        // account used to access this app. Cannot be used by
-                                                        // another user.
-  "phoneNumber"             : "<phone_number>",         // User's phone number.
-  "mobileCarrierId"         : "<mobile_carrier_id>",    // User's mobile carrier ID. 
+  "emailAddress"            : "<email_address>",        // User's email address. Can only be updated if user does not
+                                                        // already have a confirmed email address.
+  "phoneNumber"             : "<phone_number>",         // User's phone number. Can only be updated if user does not 
+                                                        // already have a confirmed phone number. Carrier ID must also be
+                                                        // specified or User entity must already have a non-null Carrier ID.
+  "mobileCarrierId"         : "<mobile_carrier_id>",    // User's mobile carrier ID. Phone number must also be specified or
+                                                        // user entity must already have a non-null phone number.
   "sendEmailNotifications"  : <boolean>,           // Used to turn email notifications on and off. If true, email
                                                    // notifications turned on; if false, email notifications are
                                                    // turned off.
@@ -53,6 +55,7 @@ Currently open to all users.
 100  SUCCESS
 303  USER_ID_REQUIRED
 405  EMAIL_ADDRESS_ALREADY_USED
+501  NO_PHONE_NUMBER_TO_ASSOCIATE_WITH_CARRIER_ID
 600  USER_NOT_FOUND
 ```
 
