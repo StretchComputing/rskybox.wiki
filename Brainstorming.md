@@ -13,7 +13,7 @@
   * gives users a choice
   * might be more convenient for some users
 
-3. Severity Overlay
+3. **Severity Overlay**
 
   * implement a "leaky bucket" algorithm to determine severity of problem
   * each user on options page could use a slider control to determine what severity level results in a notification
