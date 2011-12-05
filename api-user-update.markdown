@@ -30,12 +30,13 @@ A user can only update their own info.
                                                         // already have a confirmed email address. If email address is
                                                         // being modified, it cannot be used by another user.
   "phoneNumber"             : "<phone_number>",         // User's phone number. Can only be updated if user does not 
-                                                        // already have a confirmed phone number. Carrier ID must also be
-                                                        // specified or User entity must already have a non-null Carrier ID.
-                                                        // If phone number is being changed, the new phone number cannot
-                                                        // be used by another user.
-  "mobileCarrierId"         : "<mobile_carrier_id>",    // User's mobile carrier ID. Phone number must also be specified or
-                                                        // user entity must already have a non-null phone number.
+                                                        // already have a confirmed phone number. Carrier ID must also
+                                                        // be specified or User entity must already have a non-null 
+                                                        // Carrier ID. If phone number is being changed, the new phone 
+                                                        // number cannot be used by another user.
+  "mobileCarrierId"         : "<mobile_carrier_id>",    // User's mobile carrier ID. Phone number must also be 
+                                                        // specified or user entity must already have a non-null
+                                                        // phone number.
   "sendEmailNotifications"  : <boolean>,           // Used to turn email notifications on and off. If true, email
                                                    // notifications turned on; if false, email notifications are
                                                    // turned off.
