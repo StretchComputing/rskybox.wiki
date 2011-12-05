@@ -1,4 +1,9 @@
 ### Description
+
+???
+Should Update API allow email address and phone number to be modified if unconfirmed or should that happen in Request
+Confirmation Code API ???
+
 Update specified user. If a modifiable field is not specified in the JSON Input, then its value is not modified. If a non-modifiable field is specified, it is silently ignored. 
 
 ### Resource URI
