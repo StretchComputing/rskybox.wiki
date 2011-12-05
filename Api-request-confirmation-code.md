@@ -41,9 +41,11 @@ Currently open to all users.
 ```
 {
   "emailAddress"            : "<email_address>",      // Either emailAddress or phoneNumber is required.
-                                                      // Email address of registering user.
+                                                      // Email address of registering user. (ok to request confirmation of
+                                                      // an existing email address as long as it has not yet been confirmed.)
   "phoneNumber"             : "<phone_number>",       // Either emailAddress or phoneNumber is required.
-                                                      // Phone number of registering user.
+                                                      // Phone number of registering user. (ok to request confirmation of
+                                                      // an existing phone number as long as it has not yet been confirmed.)
   "mobileCarrierId"         : "<mobile_carrier_id>",  // Required if phoneNumber specified.
                                                       // User's mobile carrier ID (must use ID
                                                       // obtained from mobileCarriers API).
