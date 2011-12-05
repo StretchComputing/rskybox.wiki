@@ -22,6 +22,7 @@
 4. **Clients Monitoring Server**
 
   * rSkybox uses the server to monitor clients. But when an app uses cloud infrastructure, immediate access to how the servers is performing may not be available.
+  * in this feature, each client the app runs on monitors the server interface. The combined view of all the clients creates a good indicator on how the server is functioning.
   * a key indicator could be success or failure of server calls and server call latency
   * iOS has indicator (I think) to know if wifi is working or not - so wifi problems could be filtered out)
   * a report could be generated weekly to show how the cloud infrastructure is performing
