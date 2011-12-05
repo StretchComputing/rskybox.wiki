@@ -1,13 +1,13 @@
 ## Possible Features
 
-1. Billboard. Like advertising, dedicate a portion of the page so the company who owns the app can communicate with their users.  Like ads, this space would not necessarily be dedicated, but could be used only occasionally. Examples include:
+1. **Billboard**. Like advertising, dedicate a portion of the page so the company who owns the app can communicate with their users.  Like ads, this space would not necessarily be dedicated, but could be used only occasionally. Examples include:
 
   * message of the day
   * promotions
   * known bugs/major bug fixes
   * etc
 
-2. Allow signup using an email address OR a phone number.
+2. **Flexible Signup** using an email address OR a phone number.
 
   * allows receipt of a text message for confirmation
   * gives users a choice
@@ -19,20 +19,20 @@
   * each user on options page could use a slider control to determine what severity level results in a notification
   * severity a function of: #user experiencing the problem, the total number of occurrences, wide spread, etc
 
-4. Clients Monitoring Server
+4. **Clients Monitoring Server**
 
   * rSkybox uses the server to monitor clients. But when an app uses cloud infrastructure, immediate access to how the servers is performing may not be available.
   * a key indicator could be success or failure of server calls and server call latency
   * iOS has indicator (I think) to know if wifi is working or not - so wifi problems could be filtered out)
   * a report could be generated weekly to show how the cloud infrastructure is performing
 
-5. iPad Log Viewer
+5. **iPad Log Viewer**
 
   * use Rails log viewer as starting point. This provides compelling access to log files.
   * leverage "touch" interface to further enhance log viewer.
   * implement via HTML5 or iOS?
 
-6. Poor Man Screen Sharing
+6. **Poor Man Screen Sharing**
   * a user having a problem could contact tech support in realtime (from the options screen)
   * perhaps Twilio could be used to set up a phone conversation
   * once activated by the user, the support person could see exactly what the user sees (screen mirroring)
