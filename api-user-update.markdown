@@ -10,10 +10,10 @@ Update specified user. If a modifiable field is not specified in the JSON Input,
 HTTPS PUT
 
 ### Authentication Required
-No
+Yes.
 
 ### Authorization
-Currently open to all users.
+A user can only update their own info.
 
 ### Returns
 ```
@@ -45,8 +45,7 @@ Currently open to all users.
 ### JSON Returned
 ```
 {
-  "apiStatus" : "<status message of request>",  // contains success indication or error message if API
-                                                // request fails
+  "apiStatus" : "<status message of request>",  // contains success indication or error message if API request fails
 }
 ```
 
