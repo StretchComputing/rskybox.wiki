@@ -28,12 +28,12 @@ A user can only update their own info.
   "lastName"                : "<last_name>",            // User's last name.
   "emailAddress"            : "<email_address>",        // User's email address. Can only be updated if user does not
                                                         // already have a confirmed email address. If email address is
-                                                        // being modified, it cannot be used and confirmed by another user.
+                                                        // being modified, it cannot be used by another user.
   "phoneNumber"             : "<phone_number>",         // User's phone number. Can only be updated if user does not 
                                                         // already have a confirmed phone number. Carrier ID must also be
                                                         // specified or User entity must already have a non-null Carrier ID.
                                                         // If phone number is being changed, the new phone number cannot
-                                                        // be used and confirmed by another user.
+                                                        // be used by another user.
   "mobileCarrierId"         : "<mobile_carrier_id>",    // User's mobile carrier ID. Phone number must also be specified or
                                                         // user entity must already have a non-null phone number.
   "sendEmailNotifications"  : <boolean>,           // Used to turn email notifications on and off. If true, email
