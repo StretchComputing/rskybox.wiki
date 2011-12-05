@@ -66,6 +66,9 @@ A user can only update their own info.
 
 ### TODO  Free up "locked" email addresses
 ```
-User A requests a confirmation code for an email address but fat fingers it and enters the wrong address. That email address is effectively locked out since the system will not allow anyone to use that email address for a new registration or to modify their email address (if there email has yet to be confirmed.  Need a CRON job that frees up this locked email address after a certain amount of time.
+User A requests a confirmation code for an email address but fat fingers it and enters the wrong address.
+That email address is effectively locked out since the system will not allow anyone to use that email address
+for a new registration or to modify their email address (if there email has yet to be confirmed.  Need a CRON
+job that frees up this locked email address after a certain amount of time.
 ```
 
