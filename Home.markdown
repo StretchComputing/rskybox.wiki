@@ -3,7 +3,7 @@
 
 ## Design
 * [rSkybox Notes](Notes)
-* [Brainstorming](brainstorming)
+* [Brainstorming](wiki/brainstorming)
 
 ## Business Plan
 * [Minimum Viable Product](Minimum-Viable-Product)
