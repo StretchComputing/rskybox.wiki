@@ -8,6 +8,7 @@
 ## Business Plan
 * [Minimum Viable Product](Minimum-Viable-Product)
 * [Neighborhood of Competition](neighborhood-of-competition)
+* [[Tag Lines]]
 
 ## Key Artifacts
 * [Use Cases](use-cases)
