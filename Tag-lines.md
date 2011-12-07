@@ -1,5 +1,5 @@
 1. Watch you app from the best seat in the house -- rSkybox
-2. You have the abilities -- rSkybox just makes them easier:
+2. You have the abilities -- rSkybox just helps enable them:
    * supportability
    * observability
    * reliability
