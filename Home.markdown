@@ -3,13 +3,13 @@
 
 ## Design
 * [[Notes]]
-* [Brainstorming](wiki/brainstorming)
+* [[Brainstorming]]
 
 ## Business Plan
-* [Minimum Viable Product](Minimum-Viable-Product)
-* [Neighborhood of Competition](neighborhood-of-competition)
+* [[Minimum Viable Product]]
+* [[Neighborhood of Competition]]
 * [[Tag Lines]]
 
 ## Key Artifacts
-* [Use Cases](use-cases)
-* [APIs](wiki/rest-apis)
+* [[Use Cases]]
+* [[APIs]]
