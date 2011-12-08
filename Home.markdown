@@ -2,7 +2,7 @@
 * [Project Setup](project-setup)
 
 ## Design
-* [rSkybox Notes](Notes)
+* [[Notes]]
 * [Brainstorming](wiki/brainstorming)
 
 ## Business Plan
