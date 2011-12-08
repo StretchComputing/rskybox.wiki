@@ -5,7 +5,7 @@
   * message of the day
   * promotions
   * known bugs/major bug fixes
-  * etc
+  * simplified release notes
 
 2. **Flexible Signup** using an email address OR a phone number.
 
@@ -40,3 +40,11 @@
   * mirroring would be done via simple events, not real screen sharing
   * if nothing else, during the debugging session, client phone would go into detailed logging to the server via rSkybox.
   * the detailed logging would impact performance but only during the debugging session.
+
+7. **Live Debugging**
+  * admin could turn on debugging/logging right inside of the application itself via some backdoor
+
+8. **Issue Triage**
+  * when viewing issues, manager could create a (stackoverflow) issue using the context provided in the issue. Manager to edit context before submitting.
+  * attempt to "match" against existing issues to see if anything like this has happened before
+
