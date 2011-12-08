@@ -12,4 +12,4 @@
 
 ## Key Artifacts
 * [[Use Cases]]
-* [[APIs]]
+* [[REST APIs]]
