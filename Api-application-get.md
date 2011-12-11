@@ -9,14 +9,15 @@ Get detailed information on the specified application.
 HTTPS GET
 
 ### Authentication Required
-No
+Yes
 
 ### Authorization
-Currently open to all users.
+Must be a member of the application.
 
 ### Returns
 ```
 200  Success
+401  Unauthorized
 500  Internal Server Error
 ```
 
