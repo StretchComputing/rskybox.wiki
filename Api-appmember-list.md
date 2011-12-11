@@ -10,14 +10,15 @@ Get a list application members, pending and active.
 HTTPS GET
 
 ### Authentication Required
-No
+Yes
 
 ### Authorization
-Currently open to all users.
+Must be a member of the application.
 
 ### Returns
 ```
 200  Success
+401  Authorization Error
 500  Internal Server Error
 ```
 
@@ -46,4 +47,9 @@ Currently open to all users.
 203  USER_NOT_AUTHORIZED_FOR_APPLICATION
 305  APPLICATION_ID_REQUIRED
 605  APPLICATION_NOT_FOUND
+```
+
+### TODO
+```
+* Checking that application ID provided, but not yet checking if application ID is valid - seems like expensive check
 ```
