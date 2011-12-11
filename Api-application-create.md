@@ -49,4 +49,6 @@ Currently open to all users.
 ### TODO
 ```
 1. Support Billing
+2. Any restrictions on the name - example, no spaces.
+3. Currently 'match for existing name' is case sensitive
 ```
