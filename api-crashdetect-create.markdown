@@ -48,7 +48,3 @@ Can be called by any user with applicationID (which should be kept secret)
 605  APPLICATION_NOT_FOUND
 ```
 
-### TODO
-```
-Add a 'secret key' URL parameter.  This would allow the secret key to be changed if necessary for security reasons yet the application would stay the same.
-```
