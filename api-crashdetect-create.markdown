@@ -14,7 +14,7 @@ HTTPS POST
 Yes
 
 ### Authorization
-Can be called by any application.
+No restrictions.
 
 ### Returns
 ```
