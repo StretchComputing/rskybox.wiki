@@ -10,10 +10,10 @@ Get crash stack data stream for specified crash detect.
 HTTPS GET
 
 ### Authentication Required
-No
+Yes
 
 ### Authorization
-Currently open to all users.
+Must be a member of the application.
 
 ### Returns
 ```
