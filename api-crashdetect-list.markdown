@@ -10,10 +10,10 @@ Get a list of crash detects.
 HTTPS GET
 
 ### Authentication Required
-No
+Yes
 
 ### Authorization
-Currently open to all users.
+Must be a member of the application.
 
 ### Parameters
 ```
@@ -28,6 +28,7 @@ Example: https://tr-sandbox.appspot.com/rest/crashDetects?status#archived
 ### Returns
 ```
 200  Success
+401  Authorization Error
 500  Internal Server Error
 ```
 
@@ -58,6 +59,5 @@ Example: https://tr-sandbox.appspot.com/rest/crashDetects?status#archived
 100  SUCCESS
 203  USER_NOT_AUTHORIZED_FOR_APPLICATION
 305  APPLICATION_ID_REQUIRED
-400  INVALID_STATUS_PARAMETER
 605  APPLICATION_NOT_FOUND
 ```
