@@ -44,3 +44,8 @@ Must be a member of the application.
 305  APPLICATION_ID_REQUIRED
 605  APPLICATION_NOT_FOUND
 ```
+
+### TODO
+```
+Allow the token to be changed.
+```
