@@ -27,8 +27,8 @@ Yes
 ### JSON Input
 ```
 {
-"emailAddress" : "<email_address>", // Email Address of member being added to application.
-"role"         : "<role>",          // Member's role in application. Options: [manager, member]. An owner
+"emailAddress" : "<email_address>", // Required. Email Address of member being added to application.
+"role"         : "<role>",          // Required. Member's role in application. Options: [manager, member]. An owner
                                     // cannot be created.
 }
 ```
@@ -47,6 +47,8 @@ Yes
 210  USER_NOT_AUTHORIZED_TO_CREATE_MEMBER
 211  USER_NOT_AUTHORIZED_TO_CREATE_MEMBER_WITH_SPECIFIED_ROLE
 305  APPLICATION_ID_REQUIRED
+313  EMAIL_ADDRESS_IS_REQUIRED
+314  ROLE_IS_REQUIRED
 407  USER_ALREADY_MEMBER
 605  APPLICATION_NOT_FOUND
 ```
