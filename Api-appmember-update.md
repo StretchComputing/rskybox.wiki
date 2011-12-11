@@ -10,21 +10,25 @@ Update specified application member. Only fields that currently can be updated a
 HTTPS PUT
 
 ### Authentication Required
-No
+Yes
 
 ### Authorization
-Currently open to all users.
+```
+* User must be owner of the application to update a manager.
+* User must be a manager of the application to update a member.
+```
 
 ### Returns
 ```
 200  Success
+401  Authorization Error
 500  Internal Server Error
 ```
 
 ### JSON Input
 ```
 {
-  "role"   : "<role>",    // Role of member. Options: [owner, manager, member]
+  "role"   : "<role>",    // Role of member. Options: [manager, member]. Member cannot be made an owner.
   "status" : "<status>",  // Status of membership. Options: [pending, active]
 }
 ```
@@ -41,6 +45,8 @@ Currently open to all users.
 ```
 100  SUCCESS
 201  INVALID_STATUS
+212  USER_NOT_AUTHORIZED_TO_UPDATE_MEMBER
+213  USER_NOT_AUTHORIZED_TO_UPDATE_MEMBER_WITH_SPECIFIED_ROLE
 307  APP_MEMBER_ID_REQUIRED
 408  INVALID_ROLE
 606  APP_MEMBER_NOT_FOUND
