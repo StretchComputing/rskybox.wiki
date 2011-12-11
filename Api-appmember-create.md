@@ -10,10 +10,13 @@ Create a new application member. Email verification will be sent to specified em
 HTTPS POST
 
 ### Authentication Required
-No
+Yes
 
 ### Authorization
-Currently open to all users.
+```
+* User must be owner of the application to create a manager.
+* User must be a manager of the application to create a member.
+```
 
 ### Returns
 ```
@@ -25,7 +28,8 @@ Currently open to all users.
 ```
 {
 "emailAddress" : "<email_address>", // Email Address of member being added to application.
-"role"         : "<role>",          // Member's role in application. Options: [owner, manager, member]
+"role"         : "<role>",          // Member's role in application. Options: [manager, member]. An owner
+                                    // cannot be created.
 }
 ```
 
@@ -40,6 +44,8 @@ Currently open to all users.
 ```
 100  SUCCESS
 203  USER_NOT_AUTHORIZED_FOR_APPLICATION
+210  USER_NOT_AUTHORIZED_TO_CREATE_MEMBER
+211  USER_NOT_AUTHORIZED_TO_CREATE_MEMBER_WITH_SPECIFIED_ROLE
 305  APPLICATION_ID_REQUIRED
 407  USER_ALREADY_MEMBER
 605  APPLICATION_NOT_FOUND
