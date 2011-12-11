@@ -45,7 +45,7 @@ Currently open to all users.
 406  APPLICATION_NAME_ALREADY_USED
 ```
 
-### TODOD
+### TODO
 ```
 1. Support Billing
 ```
