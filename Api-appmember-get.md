@@ -13,7 +13,7 @@ HTTPS GET
 Yes
 
 ### Authorization
-Currently open to all users.
+Must be member of application.
 
 ### Returns
 ```
