@@ -14,7 +14,7 @@ Yes
 
 ### Authorization
 ```
-* User must be owner of the application to update a manager.
+* User must be owner of the application to update a member with original role of manager or a new role of manager.
 * User must be a manager of the application to update a member.
 ```
 
