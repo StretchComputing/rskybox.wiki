@@ -33,7 +33,8 @@ Currently open to all users.
 ### JSON Returned
 ```
 {
-"apiStatus" : "<status message of request>"  // Contains success indication or error message if API request fails.
+"apiStatus"     : "<status message of request>",  // Contains success indication or error message if API request fails.
+"applicationId" : "<application_id>",             // Unique application ID.  Used by the application to make REST calls.
 }
 ```
 
@@ -42,4 +43,9 @@ Currently open to all users.
 100  SUCCESS
 306  APPLICATION_NAME_REQUIRED
 406  APPLICATION_NAME_ALREADY_USED
+```
+
+### TODOD
+```
+1. Support Billing
 ```
