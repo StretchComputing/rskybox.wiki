@@ -10,7 +10,7 @@ Get detailed information on the specified crash detect.
 HTTPS GET
 
 ### Authentication Required
-No
+Yes
 
 ### Authorization
 Currently open to all users.
@@ -18,6 +18,7 @@ Currently open to all users.
 ### Returns
 ```
 200  Success
+401  Authorization Error
 500  Internal Server Error
 ```
 
