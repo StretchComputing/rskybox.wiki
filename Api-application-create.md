@@ -36,6 +36,8 @@ Currently open to all users.
 {
 "apiStatus"     : "<status message of request>",  // Contains success indication or error message if API request fails.
 "applicationId" : "<application_id>",             // Unique application ID.  Used by the application to make REST calls.
+"token"         : "<token>",                      // Authentication token for the application to be used by application
+                                                  // REST API calls.
 }
 ```
 
