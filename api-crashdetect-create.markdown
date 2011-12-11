@@ -14,7 +14,7 @@ HTTPS POST
 No
 
 ### Authorization
-Currently open to all users.
+Can be called by any user with applicationID (which should be kept secret)
 
 ### Returns
 ```
@@ -43,8 +43,12 @@ Currently open to all users.
 ### apiStatus Values
 ```
 100  SUCCESS
-203  USER_NOT_AUTHORIZED_FOR_APPLICATION
 305  APPLICATION_ID_REQUIRED
 402  INVALID_DETECTED_DATE_PARAMETER
 605  APPLICATION_NOT_FOUND
+```
+
+### TODO
+```
+Add a 'secret key' URL parameter.  This would allow the secret key to be changed if necessary for security reasons yet the application would stay the same.
 ```
