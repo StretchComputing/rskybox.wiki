@@ -10,21 +10,22 @@ Update specified application. Only field that currently can be updated is 'versi
 HTTPS PUT
 
 ### Authentication Required
-No
+Yes
 
 ### Authorization
-Currently open to all users.
+Must be a member of the application.
 
 ### Returns
 ```
 200  Success
+401  Unauthorized
 500  Internal Server Error
 ```
 
 ### JSON Input
 ```
 {
-  "version" : "<version>",  // Current version of application.
+  "version" : "<version>",  // New version of application.
 }
 ```
 
@@ -39,6 +40,7 @@ Currently open to all users.
 ### apiStatus Values
 ```
 100  SUCCESS
+203  USER_NOT_AUTHORIZED_FOR_APPLICATION
 305  APPLICATION_ID_REQUIRED
 605  APPLICATION_NOT_FOUND
 ```
