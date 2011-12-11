@@ -10,10 +10,10 @@ Resends email verification to the specified member.
 HTTPS GET
 
 ### Authentication Required
-No
+Yes
 
 ### Authorization
-Currently open to all users.
+Must be a manager of the application.
 
 ### Parameters
 ```
@@ -27,6 +27,7 @@ Example: https://mobile-pulse.appspot.com/rest/v1/applications/<applicationId>/a
 ### Returns
 ```
 200  Success
+401  Authorization Error
 500  Internal Server Error
 ```
 
