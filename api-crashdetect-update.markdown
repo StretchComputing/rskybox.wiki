@@ -10,14 +10,15 @@ Update specified crash detect. Only field that currently can be updated is 'stat
 HTTPS PUT
 
 ### Authentication Required
-No
+Yes
 
 ### Authorization
-Currently open to all users.
+Must be a member of the application.
 
 ### Returns
 ```
 200  Success
+401  Authorization Error
 500  Internal Server Error
 ```
 
@@ -40,6 +41,7 @@ Currently open to all users.
 ```
 100  SUCCESS
 201  INVALID_STATUS
+203  USER_NOT_AUTHORIZED_FOR_APPLICATION
 301  CRASH_DETECT_ID_REQUIRED
 602  CRASH_DETECT_NOT_FOUND
 ```
