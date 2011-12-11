@@ -11,7 +11,7 @@ Create a new application.
 HTTPS POST
 
 ### Authentication Required
-No
+Yes
 
 ### Authorization
 Currently open to all users.
@@ -19,6 +19,7 @@ Currently open to all users.
 ### Returns
 ```
 201  URI of this new resource is in the response message, in the "Location" header field
+401  Unauthorized
 500  Internal Server Error
 ```
 
