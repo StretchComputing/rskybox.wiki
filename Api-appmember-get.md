@@ -47,3 +47,8 @@ Must be member of application.
 605  APPLICATION_NOT_FOUND
 606  APP_MEMBER_NOT_FOUND
 ```
+
+### TODO
+```
+* Checking that application ID provided, but not yet checking if application ID is valid - seems like expensive check
+```
