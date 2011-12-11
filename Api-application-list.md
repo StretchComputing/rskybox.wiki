@@ -1,5 +1,5 @@
 ### Description
-Get a list of applications for the current user.
+Get a list of applications where the current user is a member or a pending member.
 
 ### Resource URI
 ```
@@ -10,10 +10,10 @@ Get a list of applications for the current user.
 HTTPS GET
 
 ### Authentication Required
-No
+Yes
 
 ### Authorization
-Currently open to all users.
+Any user can list their applications.
 
 ### Parameters
 ```
@@ -23,6 +23,7 @@ TODO: add a created date range
 ### Returns
 ```
 200  Success
+401  Unauthorized
 500  Internal Server Error
 ```
 
