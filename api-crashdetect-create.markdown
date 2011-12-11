@@ -11,14 +11,15 @@ Create a crash detect log record.
 HTTPS POST
 
 ### Authentication Required
-No
+Yes
 
 ### Authorization
-Can be called by any user with applicationID (which should be kept secret)
+Can be called by any application.
 
 ### Returns
 ```
 201  URI of this new resource is in the response message, in the "Location" header field
+401  Authorization Error
 500  Internal Server Error
 ```
 
