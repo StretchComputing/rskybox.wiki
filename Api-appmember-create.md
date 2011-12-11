@@ -21,6 +21,7 @@ Yes
 ### Returns
 ```
 201  URI of this new resource is in the response message, in the "Location" header field
+401  Unauthorized
 500  Internal Server Error
 ```
 
