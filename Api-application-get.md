@@ -33,6 +33,7 @@ Must be a member of the application.
                                                   // MM/dd/yyyy 'at' HH:mm a (e.g. 7/4/2011 at 7:45 PM)
   "role"        : "<current_user_role>",          // possible values: ['owner', 'manager', 'member']. If current user is not
                                                   // a member of the application, role is not returned
+  "token"       : "<token>"                       // application token
 }
 // Fields only returned if they have been set. So if a field has never been set, neither the 'label' nor
 // 'value' are returned in the JSON object.
