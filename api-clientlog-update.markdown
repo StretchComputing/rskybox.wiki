@@ -3,21 +3,22 @@ Update specified client log. Only field that currently can be updated is 'status
 
 ### Resource URI
 ```
-/rest/v1/clientLogs/<clientLogId>
+/rest/v1/applications/<applicationId>/clientLogs/<clientLogId>
 ```
 
 ### Method
 HTTPS PUT
 
 ### Authentication Required
-No
+Yes
 
 ### Authorization
-Currently open to all users.
+Must be a member of the application.
 
 ### Returns
 ```
 200  Success
+401  Authorization Error
 500  Internal Server Error
 ```
 
@@ -40,7 +41,10 @@ Currently open to all users.
 ```
 100  SUCCESS
 201  INVALID_STATUS
+203  USER_NOT_AUTHORIZED_FOR_APPLICATION
 302  CLIENT_LOG_ID_REQUIRED
+305  APPLICATION_ID_REQUIRED
 603  CLIENT_LOG_NOT_FOUND
+605  APPLICATION_NOT_FOUND
 ```
 
