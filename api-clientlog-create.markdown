@@ -3,21 +3,22 @@ Create a client log.
 
 ### Resource URI
 ```
-/rest/v1/clientLogs
+/rest/v1/applications/<applicationId>/clientLogs
 ```
 
 ### Method
 HTTPS POST
 
 ### Authentication Required
-No
+Yes
 
 ### Authorization
-Currently open to all users.
+No restrictions.
 
 ### Returns
 ```
 201  URI of this new resource is in the response message, in the "Location" header field
+401  Authorization Error
 500  Internal Server Error
 ```
 
@@ -47,5 +48,7 @@ Currently open to all users.
 ```
 100  SUCCESS
 202  INVALID_LOG_LEVEL
+305  APPLICATION_ID_REQUIRED
+605  APPLICATION_NOT_FOUND
 ```
 
