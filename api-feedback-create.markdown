@@ -3,7 +3,7 @@ Create a feedback.
 
 ### Resource URI
 ```
-/rest/v1/feedback
+/rest/v1/applications/<applicationId>/feedback
 ```
 
 ### Method
@@ -45,6 +45,8 @@ No restrictions.
 ### apiStatus Values
 ```
 100  SUCCESS
+305  APPLICATION_ID_REQUIRED
 401  INVALID_RECORDED_DATE_PARAMETER
+605  APPLICATION_NOT_FOUND
 ```
 
