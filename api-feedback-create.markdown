@@ -10,14 +10,15 @@ Create a feedback.
 HTTPS POST
 
 ### Authentication Required
-No
+Yes
 
 ### Authorization
-Currently open to all users.
+No restrictions.
 
 ### Returns
 ```
 201  URI of this new resource is in the response message, in the "Location" header field
+401  Authorization Error
 500  Internal Server Error
 ```
 
