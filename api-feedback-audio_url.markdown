@@ -3,17 +3,17 @@ Get audio stream for specified feedback.
 
 ### Resource URI
 ```
-/audio/<feedbackId>
+/audio/<applicationId>/<feedbackId>
 ```
 
 ### Method
 HTTPS GET
 
 ### Authentication Required
-No
+Yes
 
 ### Authorization
-Currently open to all users.
+Must be a member of the application.
 
 ### Returns
 ```
