@@ -3,7 +3,7 @@ Get crash stack data stream for specified crash detect.
 
 ### Resource URI
 ```
-/crashStackData/<crashDetectId>.plcrash
+/crashStackData/<applicationId>/<crashDetectId>.plcrash
 ```
 
 ### Method
