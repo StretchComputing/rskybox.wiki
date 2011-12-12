@@ -3,17 +3,17 @@ Get a list of client logs.
 
 ### Resource URI
 ```
-/rest/v1/clientLogs
+/rest/v1/applications/<applicationId>/clientLogs
 ```
 
 ### Method
 HTTPS GET
 
 ### Authentication Required
-No
+Yes
 
 ### Authorization
-Currently open to all users.
+Must be a member of the application.
 
 ### Parameters
 status:
@@ -26,6 +26,7 @@ Example: https://rskybox-stretchcom.appspot.com/rest/v1/clientLogs?status=archiv
 ### Returns
 ```
 200  Success
+401  Authorization Error
 500  Internal Server Error
 ```
 
@@ -55,5 +56,8 @@ Example: https://rskybox-stretchcom.appspot.com/rest/v1/clientLogs?status=archiv
 ### apiStatus Values
 ```
 100  SUCCESS
+203  USER_NOT_AUTHORIZED_FOR_APPLICATION
+305  APPLICATION_ID_REQUIRED
 400  INVALID_STATUS_PARAMETER
+605  APPLICATION_NOT_FOUND
 ```
