@@ -3,21 +3,22 @@ Get detailed information on the specified client log.
 
 ### Resource URI
 ```
-/rest/v1/clientLogs/<clientLogId>
+/rest/v1/applications/<applicationId>/clientLogs/<clientLogId>
 ```
 
 ### Method
 HTTPS GET
 
 ### Authentication Required
-No
+Yes
 
 ### Authorization
-Currently open to all users.
+Must be a member of the application.
 
 ### Returns
 ```
 200  Success
+401  Authorization Error
 500  Internal Server Error
 ```
 
@@ -47,6 +48,9 @@ Currently open to all users.
 ### apiStatus Values
 ```
 100  SUCCESS
+203  USER_NOT_AUTHORIZED_FOR_APPLICATION
+305  APPLICATION_ID_REQUIRED
 603  CLIENT_LOG_NOT_FOUND
+605  APPLICATION_NOT_FOUND
 ```
 
