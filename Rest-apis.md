@@ -46,7 +46,7 @@
 ### End User API
 * [Create](api-end-user-create)
 * [List](api-end-user-list)
-* [Get](api-betatester-get)
+* [Get](api-end-user-get)
 * [Update](api-betatester-update)
 
 ### Mobile Carrier API
