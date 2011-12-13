@@ -3,14 +3,14 @@ Create a new end user.
 
 ### Resource URI
 ```
-/rest/v1/endUsers
+/rest/v1/applications/<applicationId>/endUsers
 ```
 
 ### Method
 HTTPS POST
 
 ### Authentication Required
-No
+Yes
 
 ### Authorization
 No restriction.
@@ -18,6 +18,7 @@ No restriction.
 ### Returns
 ```
 201  URI of this new resource is in the response message, in the “Location” header field
+401  Authorization Error
 500  Internal Server Error
 ```
 
@@ -43,5 +44,7 @@ No restriction.
 ### apiStatus Values
 ```
 100  SUCCESS
+305  APPLICATION_ID_REQUIRED
+605  APPLICATION_NOT_FOUND
 ```
 
