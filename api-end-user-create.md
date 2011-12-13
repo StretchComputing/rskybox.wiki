@@ -1,9 +1,9 @@
 ### Description
-Create a new beta tester.
+Create a new end user.
 
 ### Resource URI
 ```
-/rest/v1/betaTesters
+/rest/v1/endUsers
 ```
 
 ### Method
@@ -13,7 +13,7 @@ HTTPS POST
 No
 
 ### Authorization
-Currently open to all users.
+No restriction.
 
 ### Returns
 ```
@@ -24,10 +24,10 @@ Currently open to all users.
 ### JSON Input
 ```
 {
-  "userName"    : "<user_name>",      // Required. User name of beta tester. Could be email address, etc.
-  "application" : "<application>",    // Required. The application name that is being beta tested.
+  "userName"    : "<user_name>",      // Required. User name of end user. Could be email address, etc.
+  "application" : "<application>",    // Required. The application name that is being by the end user.
   "version"     : "<version>",        // Required. Application version number that is currently being used by
-                                      // the beta tester.
+                                      // the end user.
   "instanceUrl" : "<instance_url>",   // Optional. URL of service being accessed by application, if any.
 }
 ```
