@@ -45,7 +45,7 @@
 
 ### End User API
 * [Create](api-end-user-create)
-* [List](api-betatester-list)
+* [List](api-end-user-list)
 * [Get](api-betatester-get)
 * [Update](api-betatester-update)
 
