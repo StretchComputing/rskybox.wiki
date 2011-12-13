@@ -44,7 +44,7 @@
 * [Delete](api-user-delete)
 
 ### Beta Tester API
-* [Create](api-betatester-create)
+* [Create](api-end-user-create)
 * [List](api-betatester-list)
 * [Get](api-betatester-get)
 * [Update](api-betatester-update)
