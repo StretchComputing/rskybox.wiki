@@ -43,7 +43,7 @@
 * [Clear Cookie](api-user-clear-cookie)
 * [Delete](api-user-delete)
 
-### Beta Tester API
+### End User API
 * [Create](api-end-user-create)
 * [List](api-betatester-list)
 * [Get](api-betatester-get)
