@@ -49,6 +49,8 @@ Currently open to all users.
   "mobileCarrierId"         : "<mobile_carrier_id>",  // Required if phoneNumber specified.
                                                       // User's mobile carrier ID (must use ID
                                                       // obtained from mobileCarriers API).
+  "testApp"                 : <boolean>               // true - if called from the test app
+                                                      // false or omitted - if not called from the test app
 }
 ```
 
@@ -60,6 +62,7 @@ Currently open to all users.
                                                    // same emailAddress as in the JSON input
   "phoneNumber"  : "<phone_number>",               // ONly returned if confirmation code sent via phone number.
                                                    // Exact same phoneNumber as in the JSON input
+  "confirmationCode" : "<confirmation_code>"       // only returned if call was made with testApp == true
 }
 ```
 
