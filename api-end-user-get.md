@@ -1,23 +1,24 @@
 ### Description
-Get detailed information on the specified beta tester.
+Get detailed information on the specified end user.
 
 ### Resource URI
 ```
-/rest/v1/betaTesters/<betaTesterId>
+/rest/v1/applications/<applicationId>/endUsers/<endUserId>
 ```
 
 ### Method
 HTTPS GET
 
 ### Authentication Required
-No
+Yes
 
 ### Authorization
-Currently open to all users.
+Must be a member of the application.
 
 ### Returns
 ```
 200  Success
+401  Authorization Error
 500  Internal Server Error
 ```
 
@@ -26,11 +27,11 @@ Currently open to all users.
 {
   "apiStatus"   : "<status message of request>",  // contains success indication or error message if API
                                                   // request fails
-  "id"          : "<beta_tester_id>",             // exact same beta tester ID that was passed in via the URL
-  "userName"    : "<user_name>",                  // User name of beta tester. Could be email address, etc.
-  "application" : "<application>",                // The application name that is being beta tested.
+  "id"          : "<end_user_id>",                // exact same end user ID that was passed in via the URL
+  "userName"    : "<user_name>",                  // User name of end user for this app. Could be email address, etc.
+  "application" : "<application>",                // The application name that end user is using.
   "version"     : "<version>",                    // Application version number that is currently being used
-                                                  // by the beta tester.
+                                                  // by the end user.
   "instanceUrl" : "<instance_url>",               // URL of service being accessed by application, if any.
 }
 
@@ -41,7 +42,10 @@ Currently open to all users.
 ### apiStatus Values
 ```
 100  SUCCESS
-304  BETA_TESTER_ID_REQUIRED
-604  BETA_TESTER_NOT_FOUND
+203  USER_NOT_AUTHORIZED_FOR_APPLICATION
+304  END_USER_ID_REQUIRED
+305  APPLICATION_ID_REQUIRED
+604  END_USER_NOT_FOUND
+605  APPLICATION_NOT_FOUND
 ```
 
