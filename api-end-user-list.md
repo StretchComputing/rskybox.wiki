@@ -1,23 +1,24 @@
 ### Description
-Get a list of beta testers.
+Get a list of end users for this application.
 
 ### Resource URI
 ```
-/rest/v1/betaTesters
+/rest/v1/applications/<applicationId>/endUsers
 ```
 
 ### Method
 HTTPS GET
 
 ### Authentication Required
-No
+Yes
 
 ### Authorization
-Currently open to all users.
+Must be a member of the application.
 
 ### Returns
 ```
 200  Success
+401  Authorization Error
 500  Internal Server Error
 ```
 
@@ -26,8 +27,8 @@ Currently open to all users.
 {
   "apiStatus" : "<status message of request>",  // contains success indication or error message if API
                                                 // request fails
-  "betaTesters" : [ {
-    "id"          : "<beta_tester_id>",
+  "endUsers" : [ {
+    "id"          : "<end_user_id>",
     "userName"    : "<user_name>",
     "application" : "<application>",
     "version"     : "<version>",
@@ -41,6 +42,9 @@ Currently open to all users.
 
 ### apiStatus Values
 ```
-* 100   SUCCESS
+100  SUCCESS
+203  USER_NOT_AUTHORIZED_FOR_APPLICATION
+305  APPLICATION_ID_REQUIRED
+605  APPLICATION_NOT_FOUND
 ```
 
