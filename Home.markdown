@@ -4,6 +4,7 @@
 ## Design
 * [[Notes]]
 * [[Brainstorming]]
+* [[Architecture]]
 
 ## Business Plan
 * [[Minimum Viable Product]]
