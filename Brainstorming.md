@@ -58,7 +58,7 @@
   * issue screen could have a "match" button. user could select bits and pieces of text in an issue asking rSkybox to match on these pieces of text -- a human will be much better at matching than an algorithm
   * notification messages sent summarize threaded issues
 
-10. **Notification Throttling"
+10. **Notification Throttling**
   * User needs to be able to control how many notifications messages are sent
   * options might include: instant notification, max one notification every 5 mins, max one notification every hour, etc
 
