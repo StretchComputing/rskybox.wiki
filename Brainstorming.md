@@ -18,19 +18,21 @@
   * implement a "leaky bucket" algorithm to determine severity of problem
   * each user on options page could use a slider control to determine what severity level results in a notification
   * severity a function of: #user experiencing the problem, the total number of occurrences, wide spread, etc
+  * User voting. Similar to like/unlike buttons, developers give their input on severity - so instead of one person deciding the priority of an issue, the team decides.
 
 4. **Clients Monitoring Server**
 
   * rSkybox uses the server to monitor clients. But when an app uses cloud infrastructure, immediate access to how the servers is performing may not be available.
   * in this feature, each client the app runs on monitors the server interface. The combined view of all the clients creates a good indicator on how the server is functioning.
   * a key indicator could be success or failure of server calls and server call latency
-  * iOS has indicator (I think) to know if wifi is working or not - so wifi problems could be filtered out)
-  * a report could be generated weekly to show how the cloud infrastructure is performing
+  * iOS has indicator (I think) to know if wifi is working or not - so wifi problems could be filtered out
+  * a report could be generated daily/weekly/monthly to show how the cloud infrastructure is performing
 
 5. **iPad Log Viewer**
 
   * use Rails log viewer as starting point. This provides compelling access to log files.
   * leverage "touch" interface to further enhance log viewer.
+  * best on iPad form factor
   * implement via HTML5 or iOS?
 
 6. **Poor Man Screen Sharing**
@@ -38,13 +40,25 @@
   * perhaps Twilio could be used to set up a phone conversation
   * once activated by the user, the support person could see exactly what the user sees (screen mirroring)
   * mirroring would be done via simple events, not real screen sharing
-  * if nothing else, during the debugging session, client phone would go into detailed logging to the server via rSkybox.
+  * if nothing else, during the debugging session, client phone would send detailed logs to the server via rSkybox.
   * the detailed logging would impact performance but only during the debugging session.
+  * debugging session could be automated so support person not needed. User would be asked to reproduce the problem in debug mode -- need incentive for users to dod this.
 
 7. **Live Debugging**
   * admin could turn on debugging/logging right inside of the application itself via some backdoor
+  * overlaps with Poor Man Screen Sharing above. Both leverage a debug mode. Maybe two debug modes: user and expert.
 
 8. **Issue Triage**
   * when viewing issues, manager could create a (stackoverflow) issue using the context provided in the issue. Manager to edit context before submitting.
   * attempt to "match" against existing issues to see if anything like this has happened before
+
+9. **Issue Threading**
+  * Like Gmail, rSkybox would group like messages into a single thread.
+  * hard part is auto grouping these messages
+  * issue screen could have a "match" button. user could select bits and pieces of text in an issue asking rSkybox to match on these pieces of text -- a human will be much better at matching than an algorithm
+  * notification messages sent summarize threaded issues
+
+10. **Notification Throttling"
+  * User needs to be able to control how many notifications messages are sent
+  * options might include: instant notification, max one notification every 5 mins, max one notification every hour, etc
 
