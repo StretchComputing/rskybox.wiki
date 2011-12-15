@@ -8,8 +8,9 @@
   * known bugs/major bug fixes
   * simplified release notes
 
-2. **Flexible Signup** using an email address OR a phone number.
+2. **Flexible Signup**
 
+  * rSkybox members can register using an email address OR a phone number
   * allows receipt of a text message for confirmation
   * gives members a choice
   * might be more convenient for some members
