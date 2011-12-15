@@ -62,3 +62,13 @@
   * User needs to be able to control how many notifications messages are sent
   * options might include: instant notification, max one notification every 5 mins, max one notification every hour, etc
 
+11. **Social Media**
+  * integrate with twitter
+  * integrate with Google Groups (@ app could have a google group for discussion)
+  * integrate with stackoverflow
+
+12. **How We Doing Screen**
+  * in a transparent way, a user -- probably from the options page -- could bring up a "How we doing" screen.
+  * screen in a dashboard sort of format would report on performance of this user's app instance, app performance overall, service availability, etc.
+  * could be activated from a Billboard notice
+  * could be activated from a error popup (if app is using error popups)
