@@ -24,8 +24,8 @@ No restrictions
 ### JSON Input
 ```
 {
-  "emailAddress"     : "<email_address>",      // email address of pending member
-  "confirmationCode" : "<confirmation_code>",  // confirmationCode of pending member
+  "emailAddress"     : "<email_address>",      // Email address of pending member. Required.
+  "confirmationCode" : "<confirmation_code>",  // Confirmation code of pending member. Required.
 }
 ```
 
