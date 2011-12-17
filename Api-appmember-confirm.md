@@ -42,5 +42,6 @@ No restrictions
 ### apiStatus Values
 ```
 100  SUCCESS
-
+309  CONFIRMATION_CODE_IS_REQUIRED
+313  EMAIL_ADDRESS_IS_REQUIRED
 ```
