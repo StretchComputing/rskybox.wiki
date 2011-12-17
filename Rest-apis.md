@@ -7,6 +7,7 @@
 
 ### App Member API
 * [Create](api-appmember-create)
+* [Confirm Member](api-appmember-confirm)
 * [List](api-appmember-list)
 * [Get](api-appmember-get)
 * [Update](api-appmember-update)
