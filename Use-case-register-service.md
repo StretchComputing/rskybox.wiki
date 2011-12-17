@@ -1,16 +1,15 @@
 ## Main Success Scenario
-1. User requests rskybox.com
-2. System displays homepage including a "login" link
-3. User clicks on the login link
-4. System displays the login screen with:
+1. New user goes to rskybox.com
+4. System displays new user registration fields including:
   * first name input field
   * last name input field
-  * username/email input field
+  * username input field (either email address or phone number)
+  * mobile carrier (if phone number entered)
   * password input field
   * link for alternate registration with google account.
 5. User enters first name, last name, username and password and clicks the register button.
 6. System
-  * verifies email address is unique
+  * verifies email address/phone number is unique
   * creates a new user in the 'pending' status and stores user data
   * sends a verification email to user
   * displays a confirmation page indicating email verification has been sent
