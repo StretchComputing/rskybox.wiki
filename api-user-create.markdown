@@ -57,6 +57,8 @@ Currently open to all users.
   "authHeader" : "<authorization_header>",       // Pre-built HTTP authorization header with format:
                                                  // Basic rSkyboxLogin:<token_value>
                                                  // "rSkyboxLogin:<token_value>" portion is already Base64 encoded
+  "memberConfirmed" : <boolean>,                 // 'true' if creating this user also confirmed a pending user's
+                                                 // membership. 'false' otherwise.
 }
 ```
 
