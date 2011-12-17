@@ -1,0 +1,46 @@
+### Description
+Confirm pending member.
+
+### Resource URI
+```
+/rest/v1/applications/<applicationId>/appMembers/confirmation
+```
+
+### Method
+HTTPS PUT
+
+### Authentication Required
+No
+
+### Authorization
+No restrictions
+
+### Returns
+```
+200  Success
+500  Internal Server Error
+```
+
+### JSON Input
+```
+{
+  "emailAddress"     : "<email_address>",      // email address of pending member
+  "confirmationCode" : "<confirmation_code>",  // confirmationCode of pending member
+}
+```
+
+### JSON Returned
+```
+{
+  "apiStatus"        : "<status message of request>",  // contains success indication or error message
+                                                       // if API request fails
+  "emailAddress"     : "<email_address>",              // email address of pending member
+  "confirmationCode" : "<confirmation_code>",          // confirmationCode of pending member
+}
+```
+
+### apiStatus Values
+```
+100  SUCCESS
+
+```
