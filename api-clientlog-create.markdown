@@ -1,6 +1,10 @@
 ### Description
 Create a client log.
 
+**TODO**
+
+  * support time zone passed in from client
+
 ### Resource URI
 ```
 /rest/v1/applications/<applicationId>/clientLogs
