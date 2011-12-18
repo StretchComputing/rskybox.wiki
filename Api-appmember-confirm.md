@@ -1,6 +1,12 @@
 ### Description
 Confirm pending member.
 
+Context:
+  * when a new application member is created, a confirmation email is sent.
+  * that email contains a link of the form: 
+  * https://rskybox-stretchcom.appspot.com/?emailAddress=terryroe%40gmail.com&confirmationCode=379&memberConfirmation=true
+  * the page that is displayed when that link is clicked is where this API is typically called from
+
 ### Resource URI
 ```
 /rest/v1/applications/<applicationId>/appMembers/confirmation
