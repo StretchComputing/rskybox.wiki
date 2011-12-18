@@ -7,7 +7,7 @@
 
 ### App Member API
 * [Create](api-appmember-create)
-* [Confirm Member](api-appmember-confirm)
+* [Confirm Member](api-appmember-confirm) (called from page linked to by App Member confirmation email)
 * [List](api-appmember-list)
 * [Get](api-appmember-get)
 * [Update](api-appmember-update)
