@@ -32,9 +32,9 @@ No restrictions.
   "userName"        : "<user_name>",        // User name of user providing feedback.
   "instanceUrl"     : "<instance_url>",     // ServiceNow instance URL that user was logged into when they
                                             // provided feedback.
-  "recentActions"  : [ {                    // FIFO queue of recent user actions with the most recent on the top
+  "userActions"  : [ {                      // FIFO queue of user actions with the most recent on the top
     "description" : "<app_member_id>",
-    "timestamp"   : "<timestamp>",
+    "createdDate" : "<created_date>",
   }, ...]
 
 }
