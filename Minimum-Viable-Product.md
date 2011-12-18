@@ -1,14 +1,11 @@
 1. User sign up/password reset/email verifications
-1. Billing
+1. 
 1. 30 day free trial
 1. Create/admin application(s)
 1. Website
     * homepage/login
     * feature documentation
-1. Client mini-framework
-    * iOS
-    * Android
-    * HTML5
+1. iOS Client mini-framework
 1. examples (iOS code snippets, instructions)
 1. URL forwarding
 1. HTTPS for app access
@@ -26,3 +23,7 @@
 2. stackoverflow integration
 3. A/B testing
 4. Send screenshots from iPhone
+5. Billing
+6. Client mini-framework
+    * Android
+    * HTML5
