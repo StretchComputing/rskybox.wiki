@@ -75,3 +75,6 @@
   * screen in a dashboard sort of format would report on performance of this user's app instance, app performance overall, service availability, etc.
   * could be activated from a Billboard notice
   * could be activated from a error popup (if app is using error popups)
+  * this is a report card on how the app is doing
+  * this data is "verified correct" by rSkybox - and independent third party.
+  * with network effect, this because a app ranking mechanism that is based on "real" data
