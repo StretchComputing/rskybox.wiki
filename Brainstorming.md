@@ -53,6 +53,7 @@
 8. **Issue Triage**
   * when viewing issues, manager could create a (stackoverflow) issue using the context provided in the issue. Manager to edit context before submitting.
   * attempt to "match" against existing issues to see if anything like this has happened before
+  * Decoupled architecture. rSkybox could implement a REST API that calls a generic "Issue Tracking Inteface" service.  The calls into this generic service would support creating new issues, updating status, etc.  We could implement the "seed" of a GAE generic service and make it available for download.  Someone using rSkybox could download this partial GAE project, create a GAE application and "finish" the service by calling into whatever issue tracking software they want.
 
 9. **Issue Threading**
   * Like Gmail, rSkybox would group like messages into a single thread.
