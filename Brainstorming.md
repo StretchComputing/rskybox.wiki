@@ -78,3 +78,6 @@
   * this is a report card on how the app is doing
   * this data is "verified correct" by rSkybox - and independent third party.
   * with network effect, this because a app ranking mechanism that is based on "real" data
+  * candidate for HTML5 
+  * have a check-in capability so that becomes an indicator of how many users are aware of a current problem
+
