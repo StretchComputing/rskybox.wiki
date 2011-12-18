@@ -1,7 +1,8 @@
 ### Description
 Confirm pending member.
 
-Context:
+**Context**
+
   * when a new application member is created, a confirmation email is sent.
   * that email contains a link of the form: 
   * https://rskybox-stretchcom.appspot.com/?emailAddress=terryroe%40gmail.com&confirmationCode=379&memberConfirmation=true
