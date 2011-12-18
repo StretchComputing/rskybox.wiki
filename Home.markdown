@@ -1,6 +1,6 @@
 ## Getting Started
 * [Project Setup](project-setup)
-* [[TODO]]
+* [[TODO List]]
 
 ## Design
 * [[Notes]]
