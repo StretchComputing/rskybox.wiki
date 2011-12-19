@@ -38,8 +38,8 @@ No restrictions.
                                             // provided feedback.
   "appActions"  : [ {                       // FIFO queue of application actions with the most recent on the top
     "description" : "<app_member_id>",
-    "timestamp"   : "<timestamp>",
-    "duration"    : "<duration>",
+    "timestamp"   : "<timestamp>",          // timestamp when action taken. Format: YYYY-MM-DD hh:mm.
+    "duration"    : "<duration>",           // milli-seconds since last action. If first action, then -1.
   }, ...]
 
 }
