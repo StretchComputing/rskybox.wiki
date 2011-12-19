@@ -39,6 +39,7 @@ No restrictions.
   "appActions"  : [ {                       // FIFO queue of application actions with the most recent on the top
     "description" : "<app_member_id>",
     "timestamp"   : "<timestamp>",
+    "duration"    : "<duration>",
   }, ...]
 
 }
@@ -59,6 +60,7 @@ No restrictions.
 202  INVALID_LOG_LEVEL
 305  APPLICATION_ID_REQUIRED
 414  INVALID_TIMESTAMP_PARAMETER
+415  INVALID_DURATION_PARAMETER
 605  APPLICATION_NOT_FOUND
 ```
 
