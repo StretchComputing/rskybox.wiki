@@ -5,7 +5,7 @@ Confirm pending member.
 
   * when a new application member is created, a confirmation email is sent.
   * that email contains a link of the form: 
-  * https://rskybox-stretchcom.appspot.com/index.html#confirm?applicationID=<appId>&emailAddress=terryroe%40gmail.com&confirmationCode=379&memberConfirmation=true
+  * https://rskybox-stretchcom.appspot.com/index.html#confirm?applicationID=&lt;appId&gt;&emailAddress=terryroe%40gmail.com&confirmationCode=379&memberConfirmation=true
   * the page that is displayed when that link is clicked is where this API is typically called from
 
 ### Resource URI
