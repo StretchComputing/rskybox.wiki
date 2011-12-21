@@ -39,6 +39,10 @@ Must be a member of the application.
   "stackBackTrace"  : "<stack_back_trace>",           // stack back trace (present only if this was an
                                                       // exception)
   "status"          : "<status>",                     // Status of client log. Options: [new, archived]
+  "appActions"  : [ {                       // FIFO queue of application actions with the most recent on the top
+    "description" : "<app_member_id>",
+    "timestamp"   : "<timestamp>",          // timestamp when action taken. Format: YYYY-MM-DD hh:mm:ss.SSS
+    "duration"    : "<duration>",           // milli-seconds since last action. If first action, then -1.
 }
 
 // Fields only returned if they have been set. So if a field has never been set, neither the 'label' nor
