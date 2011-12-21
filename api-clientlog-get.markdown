@@ -40,7 +40,7 @@ Must be a member of the application.
                                                       // exception)
   "status"          : "<status>",                     // Status of client log. Options: [new, archived]
   "appActions"  : [ {                       // FIFO queue of application actions with the most recent on the top
-    "description" : "<app_member_id>",
+    "description" : "<description>",        // description of the action.
     "timestamp"   : "<timestamp>",          // timestamp when action taken. Format: YYYY-MM-DD hh:mm:ss.SSS
     "duration"    : "<duration>",           // milli-seconds since last action. If first action, then -1.
 }
