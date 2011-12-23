@@ -13,7 +13,7 @@ HTTPS GET
 Yes
 
 ### Authorization
-Must be a superAdmin.
+Must be a super Admin.
 
 ### Returns
 ```
