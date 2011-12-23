@@ -2,7 +2,7 @@
 Get detailed information on the specified user. 
 
 ```
-Special Case: {userId} = 'current' : If the user currently logged into their associated Google account and they
+Special Case: {userId} = 'current' : If the user currently logged into their rSkybox account and they
 are authorized to use the application, user information is returned for the currently logged in user.
 ```
 
@@ -16,7 +16,7 @@ are authorized to use the application, user information is returned for the curr
 HTTPS GET
 
 ### Authentication Required
-No
+Yes
 
 ### Authorization
 Currently open to all users.
