@@ -4,7 +4,7 @@ Delete an application member.
 
 ### Resource URI
 ```
-/rest/v1/applications/<applicationId>/appMembers
+/rest/v1/applications/<applicationId>/appMembers/<appMemberId>
 ```
 ### Method
 HTTPS DELETE
