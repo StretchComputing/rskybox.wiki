@@ -1,7 +1,10 @@
 ### Description
 Update specified user. If a modifiable field is not specified in the JSON Input, then its value is not modified. If a non-modifiable field is specified, it is silently ignored. 
 
-
+```
+Special Case: {userId} = 'current' : If the user currently logged into their rSkybox account and they
+are authorized to use the application, current user information is updated as requested.
+```
 
 ### Resource URI
 ```
@@ -16,7 +19,7 @@ Yes.
 
 ### Authorization
 ```
- * A user can update their own info.
+ * A user can update their own info with userId of 'current'
  * Super Admin can update any user's info.
 ```
 
