@@ -18,6 +18,7 @@ Must be a superAdmin.
 ### Returns
 ```
 200  Success
+401  Unauthorized
 500  Internal Server Error
 ```
 
