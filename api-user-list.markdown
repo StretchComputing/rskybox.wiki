@@ -10,10 +10,10 @@ Get a list of users.
 HTTPS GET
 
 ### Authentication Required
-No
+Yes
 
 ### Authorization
-Currently open to all users.
+Must be a superAdmin.
 
 ### Returns
 ```
