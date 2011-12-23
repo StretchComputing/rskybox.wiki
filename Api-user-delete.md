@@ -10,10 +10,13 @@ Delete specified user.
 HTTPS DELETE
 
 ### Authentication Required
-No
+Yes
 
 ### Authorization
-Currently open to all users.
+```
+  * A user can delete their own account.
+  * Super Admin can delete any account.
+```
 
 ### Returns
 ```
