@@ -12,6 +12,7 @@
 * [Get](api-appmember-get)
 * [Update](api-appmember-update)
 * [Resend Member Email Verification](api-appmember-resend-member-email-verification)
+* [Delete](api-appmember-delete)
 
 ### Crash Detect API
 * [Create](api-crashdetect-create)
