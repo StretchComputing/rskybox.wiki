@@ -19,7 +19,7 @@ Yes
 
 ### Authorization
 ```
-  * A user can delete their own account.
+  * A user can delete their own account with a userId of 'current'.
   * Super Admin can delete any account.
 ```
 
