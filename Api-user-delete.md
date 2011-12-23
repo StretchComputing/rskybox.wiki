@@ -21,6 +21,7 @@ Yes
 ### Returns
 ```
 200  Success
+401  Unauthorized
 500  Internal Server Error
 ```
 
