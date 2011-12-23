@@ -19,7 +19,10 @@ HTTPS GET
 Yes
 
 ### Authorization
-Currently open to all users.
+```
+  * Any user can set UserId to 'current' and get their own info.
+  * Super Admin can get any user's info.
+```
 
 ### Returns
 ```
@@ -65,6 +68,7 @@ Currently open to all users.
 ### apiStatus Values
 ```
 100  SUCCESS
+218  USER_NOT_AUTHORIZED
 303  USER_ID_REQUIRED
 600  USER_NOT_FOUND
 ```
