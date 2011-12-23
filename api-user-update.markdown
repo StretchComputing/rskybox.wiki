@@ -18,11 +18,15 @@ HTTPS PUT
 Yes.
 
 ### Authorization
-A user can only update their own info.
+```
+ * A user can update their own info.
+ * Super Admin can update any user's info.
+```
 
 ### Returns
 ```
 200  Success
+401  Unauthorized
 500  Internal Server Error
 ```
 
