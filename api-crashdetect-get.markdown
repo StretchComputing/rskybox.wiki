@@ -35,6 +35,10 @@ Must be a member of the application.
   "instanceUrl" : "<instance_url>",               // Monitored app instance URL the user was connected to when they
                                                   // provided the feedback
   "status"      : "<status>",                     // Status of crash detect. Options: [new, archived]
+  "appActions"  : [ {                       // FIFO queue of application actions with the most recent on the top
+    "description" : "<description>",        // description of the action.
+    "timestamp"   : "<timestamp>",          // timestamp when action taken. Format: YYYY-MM-DD hh:mm:ss.SSS
+    "duration"    : "<duration>",           // milli-seconds since last action. If first action, then -1.
 }
 // Fields only returned if they have been set. So if a field has never been set, neither the 'label' nor
 // 'value' are returned in the JSON object.
