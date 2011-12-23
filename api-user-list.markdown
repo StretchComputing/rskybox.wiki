@@ -46,5 +46,6 @@ Must be a superAdmin.
 ### apiStatus Values
 ```
 100  SUCCESS
+218  USER_NOT_AUTHORIZED
 ```
 
