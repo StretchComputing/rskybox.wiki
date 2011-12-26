@@ -14,7 +14,7 @@ Yes
 
 ### Authorization
 ```
-* An app owner can never be deleted.
+* The app owner of the applications can never be deleted.
 * User must be owner of the application to delete a manager.
 * User must be a manager of the application to delete a member.
 ```
