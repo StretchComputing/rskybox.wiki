@@ -28,7 +28,8 @@ Must be member of application.
   "apiStatus"    : "<status message of request>", // contains success indication or error message if API
                                                   // request fails
   "id"           : "<app_member_id>",             // exact same app member ID that was passed in via the URL
-  "emailAddress" : "<email_address>",             // summary message about the crash
+  "emailAddress" : "<email_address>",             // email address of app member
+  "phoneNumber"  : "<phone_number>",              // phone number of app member. Only returned if specified.
   "date"         : "<created_date>",              // date crash detect was detected. Returns format
                                                   // MM/dd/yyyy 'at' HH:mm a (e.g. 7/4/2011 at 7:45 PM)
   "role"         : "<role>",                      // Role of member. Options: [owner, manager, member]
