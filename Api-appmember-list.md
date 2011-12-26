@@ -30,6 +30,7 @@ Must be a member of the application.
   "appMembers"  : [ {
     "id"           : "<app_member_id>",
     "emailAddress" : "<email_address>",
+    "phoneNumber"  : "<phone_number>",
     "role"         : "<role>",
     "status"       : "<status>",
   }, ...]
