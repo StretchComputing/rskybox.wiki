@@ -81,7 +81,7 @@
   * candidate for HTML5 
   * have a check-in capability so that becomes an indicator of how many users are aware of a current problem
 
-13. Log Remote Control
+13. **Log Remote Control**
 
   * any rSkybox member can completely control client logging
   * all client log insertion points are "visible" to the server (reported by client, not entered by app developer)
