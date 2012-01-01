@@ -5,6 +5,7 @@
 ## Design
 * [[Notes]]
 * [[Brainstorming]]
+* [[Wish List]]
 * [[Architecture]]
 
 ## Business Plan
