@@ -33,6 +33,7 @@
 * [List](api-clientlog-list)
 * [Get](api-clientlog-get)
 * [Update](api-clientlog-update)
+* [Remote Control](api-clientlog-remote-control)
 
 ### User API
 * [Create](api-user-create)
