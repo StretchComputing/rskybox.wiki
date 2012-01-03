@@ -31,8 +31,8 @@ No restrictions.
 {
   "logLevel"        : "<log_level>",        // Log level. Possible values: [debug, info, error, exception].
                                             // Default is 'error'.
-  "logId"           : "<log_id>",           // Unique identifier for the log insertion point. Used to thread log
-                                            // messages together and enable/disable log entry points.
+  "logId"           : "<log_id>",           // Required. Unique identifier for the log insertion point. Used to
+                                            // thread log messages together and enable/disable log entry points.
   "message"         : "<message>",          // log message
   "stackBackTrace"  : "<stack_back_trace>", // stack back trace. Only applicable to exceptions.
   "userName"        : "<user_name>",        // User name of user providing feedback.
@@ -64,6 +64,7 @@ No restrictions.
 100  SUCCESS
 202  INVALID_LOG_LEVEL
 305  APPLICATION_ID_REQUIRED
+315  LOG_ID_IS_REQUIRED
 414  INVALID_TIMESTAMP_PARAMETER
 415  INVALID_DURATION_PARAMETER
 605  APPLICATION_NOT_FOUND
