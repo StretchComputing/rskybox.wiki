@@ -25,7 +25,8 @@ No restriction.
 ### JSON Input
 ```
 {
-  "userName"    : "<user_name>",      // Required. User name of end user. Could be email address, etc.
+  "userName"    : "<user_name>",      // Required. User name of end user. Can be any field unique tot he user 
+                                      // like authentication token, email address, etc.
   "application" : "<application>",    // Required. The application name that is being by the end user.
   "version"     : "<version>",        // Required. Application version number that is currently being used by
                                       // the end user.
