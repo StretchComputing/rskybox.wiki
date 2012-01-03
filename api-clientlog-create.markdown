@@ -31,6 +31,8 @@ No restrictions.
 {
   "logLevel"        : "<log_level>",        // Log level. Possible values: [debug, info, error, exception].
                                             // Default is 'error'.
+  "logId"           : "<log_id>",           // Unique identifier for the log insertion point. Used to thread log
+                                            // messages together and enable/disable log entry points.
   "message"         : "<message>",          // log message
   "stackBackTrace"  : "<stack_back_trace>", // stack back trace. Only applicable to exceptions.
   "userName"        : "<user_name>",        // User name of user providing feedback.
@@ -51,6 +53,9 @@ No restrictions.
 {
   "apiStatus" : "<status message of request>",  // contains success indication or error message if API
                                                 // request fails
+  "logStatus" : "<log_status>",                 // Indicates the new status of the log entry point. Options 
+                                                // include [active, inactive]. If 'inactive', this log message
+                                                // should no longer be sent to the server
 }
 ```
 
