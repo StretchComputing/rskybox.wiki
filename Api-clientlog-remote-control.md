@@ -1,5 +1,5 @@
 ### Description
-Remote control the mode of the client log with specified name. 
+Remote control the mode of the client log with the specified name. 
 
 ### Resource URI
 ```
