@@ -25,7 +25,7 @@ Must be a member of the application.
 ### JSON Input
 ```
 {
-  "mode" : "<mode>",  // New mode of the client log. Options: [active, inactive]
+  "mode" : "<mode>",  // Required. New mode of the client log. Options: [active, inactive]
 }
 ```
 
@@ -43,6 +43,7 @@ Must be a member of the application.
 203  USER_NOT_AUTHORIZED_FOR_APPLICATION
 305  APPLICATION_ID_REQUIRED
 315  LOG_NAME_IS_REQUIRED
+316  MODE_IS_REQUIRED
 416  INVALID_MODE
 605  APPLICATION_NOT_FOUND
 ```
