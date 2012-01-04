@@ -30,6 +30,8 @@ Must be a member of the application.
   "id"              : "<client_log_id>",              // exact same client log ID that was passed in via the
                                                       // URL
   "logName"         : "<log_name>",                   // unique log name assigned by the client application code
+  "logMode"         : "<log_mode>",                   // Mode of the log identified by the logName. Options
+                                                      // include [active, inactive]
   "date"            : "<created_date>",               // date client log was created. Returns format
                                                       // MM/dd/yyyy 'at' HH:mm a (e.g. 7/4/2011 at 7:45 PM)
   "userName"        : "<user_name>",                  // SNC user_name/login ID that provided the client log
