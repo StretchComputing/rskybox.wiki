@@ -89,6 +89,7 @@
   * logs can be configured for all users, or one end user at a time
   * for efficiency, client log configuration can be modified via a single client/server interaction (for efficiency reasons)
   * single end user detailed logging
+
       ** one
       ** two
 
