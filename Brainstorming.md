@@ -66,6 +66,7 @@
   * options might include: instant notification, max one notification every 5 mins, max one notification every hour, etc
 
 11. **Social Media**
+  * integrated Activity stream. Auto posting of member activity: viewing logs, inactivating logs, archiving, etc. Activity stream should display member's thumbnail
   * integrate with twitter. This includes both support a separate twitter account were all applications notifications go as well as allowing a user to have notifications sent directly to their own twitter account.
   * integrate with Google Groups (@ app could have a google group for discussion)
   * integrate with stackoverflow
