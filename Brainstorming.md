@@ -66,7 +66,6 @@
   * options might include: instant notification, max one notification every 5 mins, max one notification every hour, etc
 
 11. **Social Media**
-  * integrated Activity stream. Auto posting of member activity: viewing logs, inactivating logs, archiving, etc. Activity stream should display member's thumbnail
   * integrate with twitter. This includes both support a separate twitter account were all applications notifications go as well as allowing a user to have notifications sent directly to their own twitter account.
   * integrate with Google Groups (@ app could have a google group for discussion)
   * integrate with stackoverflow
@@ -89,4 +88,11 @@
   * member can turn any log "on" or "off" or put the log into "count only" mode (client reports counts upon request)
   * logs can be configured for all users, or one end user at a time
   * for efficiency, client log configuration can be modified via a single client/server interaction (for efficiency reasons)
+
+14. **Activity Feed**
+  * integrated directly into rSkybox -- similar to rTeam's activity feed
+  * contains auto-postings (e.g. "Joe: viewed client logs",  "Terry: inactivated log xyz")
+  * supports manual postings by members
+  * displays thumbnail of poster right in posting
+  * eventually supports special click actions (e.g. click on 'log inactivated' posting and it displays that log thread)
 
