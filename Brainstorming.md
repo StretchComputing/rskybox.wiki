@@ -88,6 +88,9 @@
   * member can turn any log "on" or "off" or put the log into "count only" mode (client reports counts upon request)
   * logs can be configured for all users, or one end user at a time
   * for efficiency, client log configuration can be modified via a single client/server interaction (for efficiency reasons)
+  * single end user detailed logging
+      ** one
+      ** two
 
 14. **Activity Feed**
   * integrated directly into rSkybox -- similar to rTeam's activity feed
