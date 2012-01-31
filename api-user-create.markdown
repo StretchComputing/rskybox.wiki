@@ -24,21 +24,26 @@ Currently open to all users.
 ### JSON Input
 ```
 {
-  "firstName"               : "<first_name>",         // Optional. First name of user.
-  "lastName"                : "<last_name>",          // Optional. Last name of user.
-  "confirmationCode"        : "<conf_code>",          // Required. Confirmation code requested previously.
+// Required
+  "confirmationCode"        : "<conf_code>",          // Confirmation code requested previously.
+  "password"                : "<password>",           // Password for user. Must be at least 6 characters.
+
+// Required, with conditions
   "emailAddress"            : "<email_address>",      // Required if confirmation code sent via email. Mutually
                                                       // exclusive with phoneNumber - only one may be present.
                                                       // Email address of user.
   "phoneNumber"             : "<phone_number>",       // Required if confirmation code sent via SMS message.
                                                       // Mutually exclusive with emailAddress - only one may be
                                                       // present.  Phone number of the user.
-  "password"                : "<password>",           // Required. Password for user. Must be at least 6 characters.
   "mobileCarrierId"         : "<mobile_carrier_id>",  // If phone number not used for confirmation code and phone
                                                       // number is being provided now, then this field is required. 
                                                       // User's mobile carrier ID (must use ID
                                                       // obtained from mobileCarriers API). Only applicable
                                                       // if phone number provided too.
+
+// Optional
+  "firstName"               : "<first_name>",         // First name of user.
+  "lastName"                : "<last_name>",          // Last name of user.
   "sendEmailNotifications"  : <boolean>,              // Send email notifications. Options: [true, false].
                                                       // Default is false. Note: value is boolean, not a
                                                       // string.
@@ -48,6 +53,7 @@ Currently open to all users.
                                                       // otherwise. Note: value is boolean, not a string.
 }
 ```
++ For the current HTML5 client implementation, we are only requiring the email address or phone number, the confirmation code, and a password. 
 
 ### JSON Returned
 ```
