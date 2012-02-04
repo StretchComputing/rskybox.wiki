@@ -88,12 +88,7 @@
   * member can turn any log "on" or "off" or put the log into "count only" mode (client reports counts upon request)
   * logs can be configured for all users, or one end user at a time
   * for efficiency, client log configuration can be modified via a single client/server interaction (for efficiency reasons)
-  * End User detailed logging
-      * activated and displayed on end user screen -- not on main Client Log screen
-      * for efficiency, client may send X logs at a time to the server with an eventual timed flush
-      * when member navigates off the end user detailed log page, detailed logging instantly disabled. Need ways to make sure this type of logging is not inadvertently left on.
      
-
 14. **Activity Feed**
   * integrated directly into rSkybox -- similar to rTeam's activity feed
   * contains auto-postings (e.g. "Joe: viewed client logs",  "Terry: inactivated log xyz")
@@ -101,3 +96,8 @@
   * displays thumbnail of poster right in posting
   * eventually supports special click actions (e.g. click on 'log inactivated' posting and it displays that log thread)
 
+15. **Remote Debug Session**
+  * remote debug session can be activated for a specific end user
+  * activated and displayed on end user screen -- not on main Client Log screen
+  * implemented as a sort of "stream". End user phone would send "chunks" of logs to app engine which would store the logs in memcache, not the datastore. rSkybox client would poll app engine periodically to get log chunks
+  * when member navigates off the end user detailed log page, detailed logging instantly disabled. Need ways to make sure this type of logging is not inadvertently left on.
