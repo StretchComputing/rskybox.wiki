@@ -44,8 +44,8 @@ Example: https://rskybox-stretchcom.appspot.com/rest/v1/clientLogs?status=archiv
     "logLevel"        : "<log_level>",
     "message"         : "<message>",
     "stackBackTrace"  : "<stack_back_trace>",
-    "status"          : "<status>"
-    "appId"           : "<application_id>",  
+    "status"          : "<status>",
+    "appId"           : "<application_id>", // will always be the same as the application_id specified in URL
   }, ...]
 }
 
