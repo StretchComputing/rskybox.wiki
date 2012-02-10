@@ -46,6 +46,8 @@ Must be a member of the application.
     "description" : "<description>",        // description of the action.
     "timestamp"   : "<timestamp>",          // timestamp when action taken. Format: YYYY-MM-DD hh:mm:ss.SSS
     "duration"    : "<duration>",           // milli-seconds since last action. If first action, then -1.
+   }, ...]
+  "appId"           : "<application_id>",   // will always be the same as the application_id specified in URL
 }
 
 // Fields only returned if they have been set. So if a field has never been set, neither the 'label' nor
