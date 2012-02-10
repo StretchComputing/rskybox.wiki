@@ -42,7 +42,8 @@ Example: https://mobile-pulse.appspot.com/rest/feedback?status=archived
     "date"        : "<recorded_date>",
     "userName"    : "<user_name>",
     "instanceUrl" : "<instance_url>",
-    "status"      : "<status>"
+    "status"      : "<status>",
+    "appId"       : "<application_id>",        // will always be the same as the application_id specified in URL
   }, ...]
 }
 
