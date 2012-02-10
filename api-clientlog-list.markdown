@@ -45,6 +45,7 @@ Example: https://rskybox-stretchcom.appspot.com/rest/v1/clientLogs?status=archiv
     "message"         : "<message>",
     "stackBackTrace"  : "<stack_back_trace>",
     "status"          : "<status>"
+    "appId"           : "<application_id>",  
   }, ...]
 }
 
