@@ -33,6 +33,7 @@ Must be a member of the application.
     "phoneNumber"  : "<phone_number>",
     "role"         : "<role>",
     "status"       : "<status>",
+    "appId"        : "<application_id>",           // will always be the same as the application_id specified in URL
   }, ...]
 }
 
