@@ -34,6 +34,7 @@ Must be member of application.
                                                   // MM/dd/yyyy 'at' HH:mm a (e.g. 7/4/2011 at 7:45 PM)
   "role"         : "<role>",                      // Role of member. Options: [owner, manager, member]
   "status"       : "<status>",                    // Status of crash detect. Options: [new, archived]
+  "appId"        : "<application_id>",            // will always be the same as the application_id specified in URL
 }
 // Fields only returned if they have been set. So if a field has never been set, neither the 'label' nor
 // 'value' are returned in the JSON object.
