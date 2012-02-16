@@ -32,7 +32,8 @@ Must be a member of the application.
     "userName"    : "<user_name>",
     "application" : "<application>",
     "version"     : "<version>",
-    "instanceUrl" : "<instance_url>"
+    "instanceUrl" : "<instance_url>",
+    "appId"       : "<application_id>",        // will always be the same as the application_id specified in URL
   }, ...]
 }
 
