@@ -101,3 +101,8 @@
   * activated and displayed on end user screen -- not on main Client Log screen
   * implemented as a sort of "stream". End user phone would send "chunks" of logs to app engine which would store the logs in memcache, not the datastore. rSkybox client would poll app engine periodically to get log chunks
   * when member navigates off the end user detailed log page, detailed logging instantly disabled. Need ways to make sure this type of logging is not inadvertently left on.
+
+16. **Custom Notifications to End Users**
+  * notify users when issues they encountered have been resolved
+  * meaningful release notes that highlight issues you, as an end user, experienced and are now fixed
+  * these will occur automatically as the server associates which errors a users experiences and which bugs are fixed
