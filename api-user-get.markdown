@@ -49,9 +49,9 @@ Yes
                                                               // 'false' otherwise.
   "sendSmsNotifications"    : <boolean>,                      // 'true' if sms notifications are active:
                                                               // 'false' otherwise.
-  "isEmailConfirmed"        " <boolean>,                      // 'true' if email address is confirmed:
+  "isEmailConfirmed"        : <boolean>,                      // 'true' if email address is confirmed:
                                                               // 'false' otherwise.
-  "isSmsConfirmed"          " <boolean>,                      // 'true' if phone number is confirmed:
+  "isSmsConfirmed"          : <boolean>,                      // 'true' if phone number is confirmed:
                                                               // 'false' otherwise.
   "isSuperAdmin"            : <boolean>,                      // 'true' if user is app engine admin; false otherwise.
                                                               // NOTE: only returned if {userId} = {current}
