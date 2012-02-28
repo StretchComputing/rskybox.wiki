@@ -26,7 +26,7 @@ Currently open to all users.
 ### JSON Input
 ```
 {
-"name"     : "<name>",     // Required. A unique application name.
+"name"     : "<name>",     // Required. The application name. Does not have to be unique.
 "version"  : "<version>",  // Optional. Current version of the application.
 }
 ```
@@ -45,12 +45,10 @@ Currently open to all users.
 ```
 100  SUCCESS
 306  APPLICATION_NAME_REQUIRED
-406  APPLICATION_NAME_ALREADY_USED
 ```
 
 ### TODO
 ```
 1. Support Billing
 2. Any restrictions on the name - example, no spaces.
-3. Currently 'match for existing name' is case sensitive
 ```
