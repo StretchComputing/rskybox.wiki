@@ -39,7 +39,7 @@
 * [Create](api-user-create)
 * [Request Confirmation Code](api-request-confirmation-code)
 * [Get Token](api-user-get-token)
-* [Confirm](api-user-confirm)
+* [Confirm](api-user-confirm) (deprecated?)
 * [List](api-user-list)
 * [Get](api-user-get)
 * [Update](api-user-update)
