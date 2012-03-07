@@ -10,3 +10,5 @@
 7. rSkybox -- for a higher level view of things ...
 8. QA, the mobile way
 9. We're not your mother, we're you're big brother.
+10. QA -- minutes not days -- now that pays!
+
