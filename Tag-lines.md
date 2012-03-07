@@ -9,3 +9,4 @@
 6. Accelerate your ability to fix you app (takes 3 days to redeploy - you want to know ASAP if there is an issue so it's not more than 3 days)
 7. rSkybox -- for a higher level view of things ...
 8. QA, the mobile way
+9. We're not your mother, we're you're big brother.
