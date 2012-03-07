@@ -11,5 +11,5 @@
 8. QA, the mobile way
 9. We're not your mother, we're you're big brother.
 10. QA -- minutes not days -- now that pays!
-11 Remove the shroud -- move to the cloud.
+11. Remove the shroud -- move to the cloud.
 
