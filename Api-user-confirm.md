@@ -1,5 +1,3 @@
-## Deprecated?
-
 ### Description
 Confirm either the user's email address or phone number.
 
