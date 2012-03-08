@@ -43,6 +43,7 @@ Yes.
                                                         // be specified or User entity must already have a non-null 
                                                         // Carrier ID. If phone number is being changed, the new phone 
                                                         // number cannot be used by another user.
+  "password"                : "<password>",             // User's password. Must be as least 6 chars long.
   "mobileCarrierId"         : "<mobile_carrier_id>",    // User's mobile carrier ID. Phone number must also be 
                                                         // specified or user entity must already have a non-null
                                                         // phone number.
@@ -70,6 +71,7 @@ Yes.
 218  USER_NOT_AUTHORIZED
 303  USER_ID_REQUIRED
 405  EMAIL_ADDRESS_ALREADY_USED
+412  PASSWORD_TOO_SHORT
 413  PHONE_NUMBER_ALREADY_USED
 501  NO_PHONE_NUMBER_TO_ASSOCIATE_WITH_CARRIER_ID
 600  USER_NOT_FOUND
