@@ -1,5 +1,5 @@
 ### Description
-Request confirmation code for specified user. The confirmation code can be requested either for specified email address or a specified phone number. If both an email and phone number are provided, then email confirmation code will be sent.
+Request confirmation code for specified user. The confirmation code can be requested for specified email address, phone number or both.
 
 Can be used prior to and as part of user registration process or it can be called after registration if email address or phone number still has not been confirmed.
 
@@ -40,17 +40,15 @@ Currently open to all users.
 ### JSON Input
 ```
 {
-  "emailAddress"            : "<email_address>",      // Either emailAddress or phoneNumber is required.
-                                                      // Email address of registering user. (ok to request confirmation of
-                                                      // an existing email address as long as it has not yet been confirmed.)
-  "phoneNumber"             : "<phone_number>",       // Either emailAddress or phoneNumber is required.
-                                                      // Phone number of registering user. (ok to request confirmation of
-                                                      // an existing phone number as long as it has not yet been confirmed.)
-  "mobileCarrierId"         : "<mobile_carrier_id>",  // Required if phoneNumber specified.
-                                                      // User's mobile carrier ID (must use ID
-                                                      // obtained from mobileCarriers API).
-  "testApp"                 : <boolean>               // true - if called from the test app
-                                                      // false or omitted - if not called from the test app
+  "emailAddress"       : "<email_address>",      // Either emailAddress or phoneNumber is required.
+                                                 // Email address of registering user. (ok to request confirmation of
+                                                 // an existing email address as long as it has not yet been confirmed.)
+  "phoneNumber"        : "<phone_number>",       // Either emailAddress or phoneNumber is required.
+                                                 // Phone number of registering user. (ok to request confirmation of
+                                                 // an existing phone number as long as it has not yet been confirmed.)
+  "mobileCarrierId"    : "<mobile_carrier_id>",  // Required if phoneNumber specified.
+                                                 // User's mobile carrier ID (must use ID
+                                                 // obtained from mobileCarriers API).
 }
 ```
 
@@ -60,9 +58,8 @@ Currently open to all users.
   "apiStatus"    : "<status message of request>",  // success indication or error message if API request fails
   "emailAddress" : "<email_address>",              // Only returned if confirmation code sent via email. Exact
                                                    // same emailAddress as in the JSON input
-  "phoneNumber"  : "<phone_number>",               // ONly returned if confirmation code sent via phone number.
+  "phoneNumber"  : "<phone_number>",               // Only returned if confirmation code sent via phone number.
                                                    // Exact same phoneNumber as in the JSON input
-  "confirmationCode" : "<confirmation_code>"       // only returned if call was made with testApp == true
 }
 ```
 
