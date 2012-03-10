@@ -25,16 +25,19 @@ Currently open to all users.
 ```
 {
 // Required
-  "confirmationCode"        : "<conf_code>",          // Confirmation code requested previously.
   "password"                : "<password>",           // Password for user. Must be at least 6 characters.
 
 // Required, with conditions
-  "emailAddress"            : "<email_address>",      // Required if confirmation code sent via email. Mutually
-                                                      // exclusive with phoneNumber - only one may be present.
-                                                      // Email address of user.
-  "phoneNumber"             : "<phone_number>",       // Required if confirmation code sent via SMS message.
-                                                      // Mutually exclusive with emailAddress - only one may be
-                                                      // present.  Phone number of the user.
+  "emailAddress"            : "<email_address>",      // Either email address or phone number is required. Email
+                                                      // address of user. If email address is not pending
+                                                      // confirmation, an error is returned.
+  "emailConfirmationCode"   : "<email_conf_code>",    // Email Address confirmation code requested previously. Required
+                                                      // if email address specified.
+  "phoneNumber"             : "<phone_number>",       // Either phone number or email address is required. Phone 
+                                                      // number of the user. If phone number is not pending
+                                                      // confirmation, an error is returned.
+  "phoneConfirmationCode"   : "<phone_conf_code>",    // Phone Number confirmation code requested previously. Required
+                                                      // if phone number specified.
   "mobileCarrierId"         : "<mobile_carrier_id>",  // If phone number not used for confirmation code and phone
                                                       // number is being provided now, then this field is required. 
                                                       // User's mobile carrier ID (must use ID
