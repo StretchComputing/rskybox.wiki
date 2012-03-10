@@ -32,12 +32,12 @@ Currently open to all users.
                                                       // address of user. If email address is not pending
                                                       // confirmation, an error is returned.
   "emailConfirmationCode"   : "<email_conf_code>",    // Email Address confirmation code requested previously. 
-                                                      // Required if email address specified.
+                                                      // Required if email address specified; ignored otherwise.
   "phoneNumber"             : "<phone_number>",       // Either phone number or email address is required. Phone 
                                                       // number of the user. If phone number is not pending
                                                       // confirmation, an error is returned.
   "phoneConfirmationCode"   : "<phone_conf_code>",    // Phone Number confirmation code requested previously. 
-                                                      // Required if phone number specified.
+                                                      // Required if phone number specified; ignored otherwise.
   "mobileCarrierId"         : "<mobile_carrier_id>",  // If phone number not used for confirmation code and phone
                                                       // number is being provided now, then this field is required. 
                                                       // User's mobile carrier ID (must use ID
