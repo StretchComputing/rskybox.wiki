@@ -1,5 +1,5 @@
 ### Description
-Confirm either the user's email address or phone number.
+Confirm either the user's email address, phone number or both.
 
 ### Resource URI
 ```
@@ -24,13 +24,14 @@ Specified confirmation code 'authorizes' this request.
 ### JSON Input
 ```
 {
-  "confirmationCode" : "<confirmation_code>",      // Confirmation code. Exact same code that was sent to user. It is
-                                                   // associated wither with an emailAddress or phoneNumber - see following
-                                                   // fields.
-  "emailAddress"     : "<email_address>",          // Email address that is being confirmed. Either emailAddress or
-                                                   // phoneNumber must be specified, but not both.
-  "phoneNumber"      : "<phone_number>",           // Phone Number that is being confirmed. Either emailAddress or
-                                                   // phoneNumber must be specified, but not both.
+  "emailAddress"          : "<email_address>",      // Email address that is being confirmed. Either emailAddress or
+                                                    // phoneNumber must be specified, but not both.
+  "emailConfirmationCode" : "<confirmation_code>",  // Email address confirmation code. Exact same code that was (last)
+                                                    // emailed to user.
+  "phoneNumber"           : "<phone_number>",       // Phone Number that is being confirmed. Either emailAddress or
+                                                    // phoneNumber must be specified, but not both.
+  "phoneConfirmationCode" : "<confirmation_code>",  // Phone number confirmation code. Exact same code that was (last)
+                                                    // sent to user via SMS message.
 }
 ```
 
@@ -50,9 +51,10 @@ Specified confirmation code 'authorizes' this request.
 206  USER_EMAIL_ADDRESS_NOT_PENDING_CONFIRMATION
 207  USER_PHONE_NUMBER_NOT_PENDING_CONFIRMATION
 308  EITHER_EMAIL_ADDRESS_OR_PHONE_NUMBER_IS_REQUIRED
-309  CONFIRMATION_CODE_IS_REQUIRED
-411  INVALID_CONFIRMATION_CODE
+317  EMAIL_ADDRESS_CONFIRMATION_CODE_IS_REQUIRED
+318  PHONE_NUMBER_CONFIRMATION_CODE_IS_REQUIRED
+417  INVALID_EMAIL_ADDRESS_CONFIRMATION_CODE
+418  INVALID_PHONE_NUMBER_CONFIRMATION_CODE
 607  EMAIL_ADDRESS_NOT_FOUND
 608  PHONE_NUMBER_NOT_FOUND
-700  EMAIL_ADDRESS_PHONE_NUMBER_MUTUALLY_EXCLUSIVE
 ```
