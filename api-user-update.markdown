@@ -77,12 +77,3 @@ Yes.
 502  NO_CARRIER_ID_TO_ASSOCIATE_WITH_PHONE_NUMBER
 600  USER_NOT_FOUND
 ```
-
-### TODO  Free up "locked" email addresses
-```
-User A requests a confirmation code for an email address but fat fingers it and enters the wrong address.
-That email address is effectively locked out since the system will not allow anyone to use that email address
-for a new registration or to modify their email address (if their email has yet to be confirmed).  Need a CRON
-job that frees up this locked email address after a certain amount of time.
-```
-
