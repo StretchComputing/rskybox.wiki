@@ -38,11 +38,15 @@ Yes.
   "emailAddress"            : "<email_address>",        // User's email address. Can only be updated if user does not
                                                         // already have a confirmed email address. If email address is
                                                         // being modified, it cannot be used by another user.
-  "phoneNumber"             : "<phone_number>",         // User's phone number. Can only be updated if user does not 
+ "emailConfirmationCode"    : "<email_conf_code>",      // Email Address confirmation code requested previously. 
+                                                        // Required if email address specified; ignored otherwise.
+ "phoneNumber"              : "<phone_number>",         // User's phone number. Can only be updated if user does not 
                                                         // already have a confirmed phone number. Carrier ID must also
                                                         // be specified or User entity must already have a non-null 
                                                         // Carrier ID. If phone number is being changed, the new phone 
                                                         // number cannot be used by another user.
+ "phoneConfirmationCode"    : "<phone_conf_code>",      // Phone Number confirmation code requested previously. 
+                                                        // Required if phone number specified; ignored otherwise.
   "password"                : "<password>",             // User's password. Must be as least 6 chars long.
   "mobileCarrierId"         : "<mobile_carrier_id>",    // User's mobile carrier ID. Phone number must also be 
                                                         // specified or user entity must already have a non-null
