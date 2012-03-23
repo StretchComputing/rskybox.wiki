@@ -1,4 +1,5 @@
-# rSkybox: watch your app from the best seat in the house
+# rSkybox
+Watch your app from the best seat in the house ...
 
 # What is rSkybox?
 * rSkybox is a quality assurance/user experience tool for mobile application developers
