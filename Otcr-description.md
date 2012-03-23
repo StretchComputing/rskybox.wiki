@@ -35,6 +35,7 @@ So are we saying developers should abandon all their best practices?  No, these 
 Confused?  Sorry, that's not the intention.  But we've finally have enough background info to explain where rSkybox fits in.
 
 rSkybox recognizes your application will encounter problems -- in fact, it is inevitable.  Given that, here's what rSkybox strives to do:
+
 * inform you at the early signs of a problem
 * Help you identify the cause of the problem
 * Know with total confidence that you have fixed the problem correctly and completely
