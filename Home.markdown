@@ -12,6 +12,7 @@
 * [[Minimum Viable Product]]
 * [[Neighborhood of Competition]]
 * [[Tag Lines]]
+* [[OTCR Description]]
 
 ## Key Artifacts
 * [[Use Cases]]
