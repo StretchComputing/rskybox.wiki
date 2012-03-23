@@ -25,7 +25,7 @@ We believe conventional wisdom falls short.
 
 So are we saying developers should abandon all their best practices?  No, these approaches are still the key strategies for building quality software. But these approaches fall short because they are based soley on the premise that in order to deliver a quality experience to the user, quality must be ensured before the application is put into the user's hands. Our contention is this 'quality goes in before the name goes on' approach was never really possible and with advent of mobile and cloud technologies, it is even less so.
 
-Here's why ...
+## Here's why ...
 * Agile processes are powerful, but the language, diagrams and scenarios are models that describe the application well, but they can never emulate it perfectly. Clarity achived, yes -- perfect emulation, no.
 * Iterating on the application before releasing it will uncover many unexpected issues, but releasing it just another iteration in a series of iterations. And like all the iterations before it, expect to find problems.
 * Automated tests are a powerful way to run and verify every single line of code, but the context the code runs in during testing may be effect for many aspects of the code but will almost certainly be lacking in others.
