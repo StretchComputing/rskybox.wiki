@@ -38,7 +38,7 @@ rSkybox recognizes your application will encounter problems -- in fact, it is in
 * Help you identify the cause of the problem
 * Know with total confidence that you have fixed the problem correctly and completely
 
-So the rSkybox philosophy is this:
+# So the rSkybox philosophy is this:
 * develop using best practices with the goal of creating an application with zero defects
 * release your application as frequently as the rate of innovation demands
 * problems will occur so expect them and be prepared when they happen
