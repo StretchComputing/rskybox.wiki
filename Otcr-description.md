@@ -7,7 +7,7 @@ rSkybox is a quality assurance for mobile application developers that strives to
 ## Current Challenges
 The software industry is constantly advancing. Today, it is possible to deploy a mobile application to the cloud thereby making it available to users around the globe. Sounds cool and it is, but with new technologies come the following new challenges:
 
-* high levels of innovation dictate that applications be released early and often
+* high levels of innovation dictate that applications be released as soon as possible and as often as possible
 * the client side code runs in a variety of smart phones that are widely distributed 
 * server side code is deployed to the cloud, not your own servers
 * applications are built on top of existing web services like analytics, geolocation, facebook, search, etc
