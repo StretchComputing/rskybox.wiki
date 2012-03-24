@@ -2,14 +2,10 @@
 Watch your app from the best seat in the house ...
 
 ## What is rSkybox?
-* rSkybox is a quality assurance/user experience tool for mobile application developers
-* rSkybox is a cloud based mobile service that is used to enhance cloud based mobile services
-* rSkybox is a pay per usage service that runs on any mobile phone
-* rSkybox is philosophy that recognizes application problems cannot be prevented, therefore they need to be dealt with quickly, intelligently and competely!
+rSkybox is a quality assurance for mobile application developers that strives to enhance the experience for all end users. Implemented as a cloud-based service that is 100% accessible from any type of mobile phone, rSkybox is available as a subscription service where users only pay for what they use. Prepaid units rollover from month-to-month.
 
-## Problem
-The software industry is constantly advancing. Today, it is possible to deploy a mobile application to the cloud and instantly make it available to users around the globe. Sounds cool and it is, but with new technologies come new challenges. Here's the 30,000 ft view:
-
+## Current Challenges
+The software industry is constantly advancing. Today, it is possible to deploy a mobile application to the cloud thereby making it available to users around the globe. Sounds cool and it is, but with new technologies come the following new challenges:
 * high levels of innovation dictate that applications be released early and often
 * the client side code runs in a variety of smart phones that are widely distributed 
 * server side code is deployed to the cloud, not your own servers
@@ -23,6 +19,11 @@ Translation --  mobile applications are composed of many interconnected pieces t
 * Leverage automated testing.  Manual testing is too difficult and time consuming to repeat every time a new version of the application is released.
 
 We believe conventional wisdom falls short.
+
+
+## Philosophy
+We acknowledge and even emphasize that application problems cannot be prevented, therefore they need to be dealt with quickly, intelligently and completely. Most of the conventional wisdom in the software industry has focused on eliminating defects 
+
 
 So are we saying developers should abandon all their best practices?  No, these approaches are still the key strategies for building quality software. But these approaches fall short because they are based soley on the premise that in order to deliver a quality experience to the user, quality must be ensured before the application is put into the user's hands. Our contention is this 'quality goes in before the name goes on' approach was never really possible and with advent of mobile and cloud technologies, it is even less so.
 
