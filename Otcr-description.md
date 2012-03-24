@@ -39,6 +39,8 @@ Confused?  Sorry, that's not the intention.  But we've finally have enough backg
 * Help you identify the cause of the problem
 * Know with total confidence that you have fixed the problem correctly and completely
 
+## How we do it
+
 ## So the rSkybox philosophy is this:
 * develop using best practices with the goal of creating an application with zero defects
 * release your application as frequently as the rate of innovation demands
