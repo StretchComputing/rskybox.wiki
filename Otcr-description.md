@@ -2,7 +2,7 @@
 Watch your app from the best seat in the house ...
 
 ## What is rSkybox?
-rSkybox is a new generation application support tool for mobile developers. Implemented as a cloud-based service that is 100% accessible from any type of mobile phone, rSkybox is available as a subscription service where users only pay for what they use.
+rSkybox is a new kind of quality assurance/application support tool for mobile developers. Implemented as a cloud-based service that is 100% accessible from any type of mobile phone, rSkybox is available as a subscription service where users only pay for what they use.
 
 ## Current Challenges
 The software industry is constantly advancing. Today, it is possible to deploy a mobile application to the cloud thereby making it available to users around the globe. Sounds cool and it is, but with new technologies come the following new challenges:
@@ -12,15 +12,16 @@ The software industry is constantly advancing. Today, it is possible to deploy a
 * server side code is deployed to the cloud, not your own servers
 * applications are built on top of existing web services like analytics, geolocation, facebook, search, etc
 
-Translation --  mobile applications are composed of many interconnected pieces that run in many different places where the pieces are constantly evolving. 
+Translation -- mobile applications are composed of many interconnected pieces that run in many different places where the pieces are constantly evolving. 
 
 ## Conventional Wisdom
-In software development, the majority of conventional wisdom focuses on eliminating defects.
-* Use agile development processes that enhance the development team's understanding of the application requirements that are by naturing constantly changing.
+In software development, the majority of conventional wisdom focuses on eliminating defects. This is achieved using the following strategies:
+
+* Agile development processes that enhance the development team's understanding of the application requirements that are by nature constantly changing.
 * Build the applications as a series of interations.  The argument is complex entities in software or any other industry are never built in a single step but rather evolve in a series of steps over time.
 * Leverage automated testing.  Manual testing is too difficult and time consuming to repeat every time a new version of the application is released.
 
-At rSkybox, We believe conventional wisdom falls short.
+At rSkybox, we believe conventional wisdom falls short.
 
 ## Philosophy
 We acknowledge and even emphasize that application problems cannot be prevented, therefore they need to be dealt with quickly, intelligently and completely. Are we saying developers should abandon the best practices described above?  No, these approaches are still the key strategies for building a quality product. But these approaches fall short because they are based soley on the premise that in order to deliver a quality experience to the user, quality must be ensured before the application is put into the user's hands. Our contention is this _quality goes in before the name goes on_ approach was never really possible and with advent of mobile and cloud technologies, it is even less so.
