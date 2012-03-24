@@ -26,7 +26,7 @@ At rSkybox, we believe conventional wisdom falls short.
 ## "r" Philosophy
 We acknowledge and even emphasize that application problems cannot be prevented, therefore they need to be dealt with quickly, intelligently and completely. Are we saying developers should abandon the best practices described above?  No, these approaches are still the key strategies for building a quality product. But these approaches fall short because they are based soley on the premise that in order to deliver a quality experience to the user, quality must be ensured before the application is put into the user's hands. Our contention is this _quality goes in before the name goes on_ approach was never really possible and with advent of mobile and cloud technologies, it is even less so.
 
-## Here's why ...
+### Here's why ...
 * Agile processes are powerful way for a development team to bring clarity and understanding to application requirements and issues, but the team is always on a learning curve meaning defects will be introduced.
 * Iterating on the application before releasing it will uncover many unexpected issues, but releasing it just another iteration in a series of iterations. And like all the iterations before it, expect to find problems.
 * Automated tests are a powerful way to run and verify every single line of code, but the test environment can never perfectly emulate the real environment. So code that works during testing will still encounter problems once it goes live.
