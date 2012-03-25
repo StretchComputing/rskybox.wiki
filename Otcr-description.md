@@ -12,7 +12,7 @@ The software industry is constantly advancing. Today, it is possible for any siz
 * server side code is deployed to the cloud, not your own servers
 * applications are built on top of existing web services like analytics, geolocation, facebook, search, etc
 
-Translation -- mobile applications are composed of many interconnected pieces that run in many different places where the pieces are constantly evolving. 
+Translation -- mobile applications are composed of many interconnected pieces that run in many different places where the pieces are constantly evolving. So how do you deal with that?
 
 ## Conventional Wisdom
 In software development, the much of the current conventional wisdom focuses on eliminating defects. This is achieved using the following strategies
