@@ -59,9 +59,9 @@ rSkybox is not revolutionary. Rather it applies emphasis and innovation to a key
 
 * develop using best practices with the goal of creating an application with zero defects
 * release your application as frequently as the rate of innovation demands
-* problems will occur so expect them and be prepared when they happen
-* don't rely on your users to inform you when they encounter problems because most won't
+* expect problems to occur and be prepared when they happen
+* rely on 'intelligence', not users to report problems because even users that can often won't
 * when a problem occurs, resolve it quickly and completely
-* and then, rest in the confidence that your users are enjoying the experience that you had invisioned
+* and then, rest continually in the confidence that your users are enjoying the experience that you had invisioned
 
 Isn't that what it is all about?
