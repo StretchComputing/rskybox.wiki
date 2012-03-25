@@ -39,7 +39,7 @@ Confused?  Sorry, that's not the intention.  But we've finally have enough backg
 * help you identify the cause of the problem
 * know with confidence that you have fixed the problem correctly and completely
 
-Sounds simple, and conceptually it is. rSkybox strives to make it that simple in practice.
+Sounds simple, and conceptually it is. rSkybox strives to make it as simple in practice as it sounds in theory.
 
 ## How we do it
 ### Active Participation
@@ -51,7 +51,7 @@ As stated, a key goal of rSkybox is simplicity which is achieved by letting the 
 ### Leveraging Technology
 In a sort of 'fight fire with fire' strategy, rSkybox is built using the same mobile/cloud infrastructure that has resulted in some of the challenges it was designed to mitigate. rSkybox is 100% mobile and runs on any type of smart phone. It is deployed to the cloud and provides convenient notification options.
 
-## So the rSkybox philosophy is this:
+## So may we suggest ...
 * develop using best practices with the goal of creating an application with zero defects
 * release your application as frequently as the rate of innovation demands
 * problems will occur so expect them and be prepared when they happen
