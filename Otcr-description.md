@@ -6,6 +6,7 @@ rSkybox is a new kind of quality assurance/application support tool for mobile d
 
 ## Current Challenges
 The software industry is constantly advancing. Today, it is possible to deploy a mobile application to the cloud thereby making it available to users literally across the globe. Sounds cool and it is, but with new technologies come the following new challenges:
+
 * high levels of innovation dictate that applications be released as soon as possible and as often as possible
 * the client side code runs in a variety of smart phones that are widely distributed 
 * server side code is deployed to the cloud, not your own servers
@@ -14,8 +15,7 @@ The software industry is constantly advancing. Today, it is possible to deploy a
 Translation -- mobile applications are composed of many interconnected pieces that run in many different places where the pieces are constantly evolving. 
 
 ## Conventional Wisdom
-In software development, the majority of conventional wisdom focuses on eliminating defects. This is achieved using the following strategies:
-
+In software development, the much of the current conventional wisdom focuses on eliminating defects. This is achieved using the following strategies
 * Agile development processes that enhance the development team's understanding of the application requirements that are by nature constantly changing.
 * Build the applications as a series of interations.  The argument is complex entities in software or any other industry are never built in a single step but rather evolve in a series of steps over time.
 * Leverage automated testing.  Manual testing is too difficult and time consuming to repeat every time a new version of the application is released.
@@ -37,6 +37,8 @@ Confused?  Sorry, that's not the intention.  But we've finally have enough backg
 * inform you at the early signs of a problem
 * Help you identify the cause of the problem
 * Know with total confidence that you have fixed the problem correctly and completely
+
+Sounds simple, and conceptually it is. rSkybox strives to make it simple in practice.
 
 ## How we do it
 
