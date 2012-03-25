@@ -62,4 +62,6 @@ rSkybox is not revolutionary. Rather it applies emphasis and innovation to a key
 * problems will occur so expect them and be prepared when they happen
 * don't rely on your users to inform you when they encounter problems because most won't
 * when a problem occurs, resolve it quickly and completely
-* rest in the confidence that your users are enjoying the experience that you had invisioned
+* and then, rest in the confidence that your users are enjoying the experience that you had invisioned
+
+Isn't that what it is all about?
