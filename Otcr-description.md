@@ -55,7 +55,7 @@ As stated, a key goal of rSkybox is simplicity which is achieved by letting the 
 In a sort of 'fight fire with fire' strategy, rSkybox is built using the same mobile/cloud infrastructure that has resulted in some of the challenges it was designed to mitigate. rSkybox is 100% mobile and runs on any type of smart phone. It is deployed to the cloud and provides convenient notification options.
 
 ## So may we suggest ...
-rSkybox is not revolutionary. Rather it applies emphasis and innovation to a key aspect of application development that is finally getting the attention is deserves. That is knowing your application is providing the value to users it was intended to provide. Here is what we suggest:
+rSkybox is not revolutionary. Rather it applies emphasis and innovation to a key aspect of application development that is finally getting the attention it deserves. That is knowing your application is providing the value to users it was intended to provide. Here is what we suggest:
 
 * develop using best practices with the goal of creating an application with zero defects
 * release your application as frequently as the rate of innovation demands
