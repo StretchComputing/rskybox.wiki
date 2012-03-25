@@ -42,7 +42,7 @@ A bit confusing?  We agree.  That's why we built rSkybox.
 * help you identify the cause of the problem
 * assist with verification so you can know with confidence that the problem is resolved correctly and completely
 
-Wow, that sounds simple. It is. rSkybox strives to make it as simple in practice as it sounds in theory.
+Wow, that sounds simple. It is. rSkybox strives to make it as simple to do as it is to say.
 
 ## How we do it
 ### Active Participation
