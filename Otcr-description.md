@@ -15,7 +15,7 @@ The software industry is constantly advancing. Today, it is possible for any siz
 Translation -- mobile applications are composed of many interconnected pieces that run in many different places where the pieces are constantly evolving. So how do you deal with that?
 
 ## Conventional Wisdom
-In software development, much of the current conventional wisdom focuses on eliminating defects. This is achieved using strategies like the following:
+In software development, much of the conventional wisdom focuses on eliminating defects. This is achieved using strategies like the following:
 
 * Agile development processes that enhance the development team's understanding of the application requirements that are by nature constantly changing.
 * Build the applications as a series of iterations.  The argument is complex entities in software or any other industry are never built in a single step but rather evolve in a series of steps over time.
