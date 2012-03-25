@@ -5,7 +5,7 @@ Watch your app from the best seat in the house ...
 rSkybox is a new kind of quality assurance/application support tool for mobile developers. Implemented as a cloud-based service that is 100% accessible from any type of mobile phone, rSkybox is available as a subscription service where you only pay for what you use.
 
 ## Current Challenges
-The software industry is constantly advancing. Today, it is possible to deploy a mobile application to the cloud thereby making it available to users literally across the globe. Sounds cool and it is, but with new technologies come new challenges. For example:
+The software industry is constantly advancing. Today, it is possible for any size company to deploy a mobile application to the cloud thereby making it available to users literally across the globe. Sounds cool and it is, but with new technologies come new challenges. For example:
 
 * high levels of innovation dictate that applications be released as soon as possible and as often as possible
 * the client side code runs in a variety of smart phones that are widely distributed 
