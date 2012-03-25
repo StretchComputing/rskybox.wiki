@@ -16,9 +16,9 @@ Translation -- mobile applications are composed of many interconnected pieces th
 
 ## Conventional Wisdom
 In software development, the much of the current conventional wisdom focuses on eliminating defects. This is achieved using the following strategies
-* Agile development processes that enhance the development team's understanding of the application requirements that are by nature constantly changing.
-* Build the applications as a series of interations.  The argument is complex entities in software or any other industry are never built in a single step but rather evolve in a series of steps over time.
-* Leverage automated testing.  Manual testing is too difficult and time consuming to repeat every time a new version of the application is released.
+ * Agile development processes that enhance the development team's understanding of the application requirements that are by nature constantly changing.
+ * Build the applications as a series of interations.  The argument is complex entities in software or any other industry are never built in a single step but rather evolve in a series of steps over time.
+ * Leverage automated testing.  Manual testing is too difficult and time consuming to repeat every time a new version of the application is released.
 
 At rSkybox, we believe conventional wisdom falls short.
 
