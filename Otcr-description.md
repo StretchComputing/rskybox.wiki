@@ -49,7 +49,7 @@ Wow, that sounds simple. It is. rSkybox strives to make it as simple in practice
 A key to rSkybox's innovation is the techniques used to solicit the participation both from the mobile devices and from the mobile users themselves when appropriate.  In addition to the traditional monitoring, there is an ongoing interaction between the application development team, rSkybox's centralized processes as well as rSkybox's mobile 'agents' embedded in the mobile devices being monitored.
 
 ### Automation
-As stated, a key goal of rSkybox is simplicity which is achieved by letting the rSkybox service do a lot of heaving lifting. Developers who have spent hours analyzing log files have often thought "there must be a better way". Our approach is to automatically analyze the details, leverage the embedded agents for supporting information and present a clean conceptual view consisting of incidents, severity and notification filtering.
+As stated, a key goal of rSkybox is simplicity which is achieved by letting the rSkybox service do a lot of the heaving lifting. Developers who have spent hours analyzing log files have often thought "_there must be a better way_". Our approach is to automatically analyze the details, leverage the embedded agents for supporting information and present a clean conceptual view consisting of incidents, severity and notification filtering.
 
 ### Leveraging Technology
 In a sort of 'fight fire with fire' strategy, rSkybox is built using the same mobile/cloud infrastructure that has resulted in some of the challenges it was designed to mitigate. rSkybox is 100% mobile and runs on any type of smart phone. It is deployed to the cloud and provides convenient notification options.
