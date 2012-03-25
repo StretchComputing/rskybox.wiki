@@ -40,7 +40,7 @@ A bit confusing?  We agree.  That's why we built rSkybox.
 ## What rSkybox does
 * inform you at the early signs of a problem
 * help you identify the cause of the problem
-* know with confidence that you have fixed the problem correctly and completely
+* assist with verification so you can know with confidence that the problem is resolved correctly and completely
 
 Sounds simple, and conceptually it is. rSkybox strives to make it as simple in practice as it sounds in theory.
 
