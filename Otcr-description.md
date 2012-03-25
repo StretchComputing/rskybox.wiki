@@ -46,7 +46,7 @@ Wow, that sounds simple. It is. rSkybox strives to make it as simple to do as it
 
 ## How we do it
 ### Active Participation
-A key to rSkybox's innovation is the techniques used to solicit the participation both from the mobile devices and from the mobile users themselves when appropriate.  In addition to the traditional monitoring, there is an ongoing interaction between the application development team, rSkybox's centralized processes as well as rSkybox's mobile 'agent' embedded in the mobile devices being monitored.
+A key to rSkybox's innovation is the technique used to solicit the participation both from the mobile devices and from the mobile users themselves when appropriate.  In addition to the traditional monitoring, there is an ongoing interaction between the application development team, rSkybox's centralized processes as well as rSkybox's mobile 'agent' embedded in the mobile devices being monitored.
 
 ### Automation
 As stated, a key goal of rSkybox is simplicity which is achieved by letting the rSkybox service do a lot of the heaving lifting. Developers who have spent hours analyzing log files have often thought "_there must be a better way_". Our approach is to automatically analyze the details, leverage the embedded agents for supporting information and present a clean conceptual view consisting of incidents, severity and appropriate notification.
