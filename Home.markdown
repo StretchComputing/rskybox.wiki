@@ -13,7 +13,6 @@
 * [[Neighborhood of Competition]]
 * [[Tag Lines]]
 * [[Description]] (used for OTCR project)
-* [[OTCR Description]]
 
 ## Key Artifacts
 * [[Use Cases]]
