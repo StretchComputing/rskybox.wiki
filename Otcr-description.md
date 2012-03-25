@@ -16,9 +16,10 @@ Translation -- mobile applications are composed of many interconnected pieces th
 
 ## Conventional Wisdom
 In software development, the much of the current conventional wisdom focuses on eliminating defects. This is achieved using the following strategies
-  * Agile development processes that enhance the development team's understanding of the application requirements that are by nature constantly changing.
-  * Build the applications as a series of interations.  The argument is complex entities in software or any other industry are never built in a single step but rather evolve in a series of steps over time.
-  * Leverage automated testing.  Manual testing is too difficult and time consuming to repeat every time a new version of the application is released.
+
+* Agile development processes that enhance the development team's understanding of the application requirements that are by nature constantly changing.
+* Build the applications as a series of iterations.  The argument is complex entities in software or any other industry are never built in a single step but rather evolve in a series of steps over time.
+* Leverage automated testing.  Manual testing is too difficult and time consuming to repeat every time a new version of the application is released.
 
 At rSkybox, we believe conventional wisdom falls short.
 
@@ -35,12 +36,20 @@ Confused?  Sorry, that's not the intention.  But we've finally have enough backg
 
 ## What rSkybox does
 * inform you at the early signs of a problem
-* Help you identify the cause of the problem
-* Know with total confidence that you have fixed the problem correctly and completely
+* help you identify the cause of the problem
+* know with confidence that you have fixed the problem correctly and completely
 
-Sounds simple, and conceptually it is. rSkybox strives to make it simple in practice.
+Sounds simple, and conceptually it is. rSkybox strives to make it that simple in practice.
 
 ## How we do it
+### Active Participation
+A key to rSkybox's innovation is the techniques used to solicit the participation both from the mobile devices and from the mobile users themselves when appropriate.  In addition to the traditional monitoring, there is an ongoing interaction between the application development team, rSkybox's centralized processes as well as rSkybox's mobile 'agents' embedded in the mobile devices being monitored.
+
+### Automation
+As stated, a key goal of rSkybox is simplicity which is achieved by letting the rSkybox service do a lot of heaving lifting. Developers who have spent hours analyzing log files have often thought "there must be a better way". Our approach is to automatically analyze the details, leverage the embedded agents for supporting information and present a clean conceptual view consisting of incidents, severity and notification filtering.
+
+### Leveraging Technology
+In a sort of 'fight fire with fire' strategy, rSkybox is built using the same mobile/cloud infrastructure that has resulted in some of the challenges it was designed to mitigate. rSkybox is 100% mobile and runs on any type of smart phone. It is deployed to the cloud and provides convenient notification options.
 
 ## So the rSkybox philosophy is this:
 * develop using best practices with the goal of creating an application with zero defects
@@ -49,5 +58,3 @@ Sounds simple, and conceptually it is. rSkybox strives to make it simple in prac
 * don't rely on your users to inform you when they encounter problems because most won't
 * when a problem occurs, resolve it quickly and completely
 * rest in the confidence that your users are enjoying the experience that you had invisioned
-
-Finally, in a sort of 'fight fire with fire' strategy, rSkybox is built using the same mobile/cloud infrastructure that has resulted in the challenges it was designed to mitigate.
