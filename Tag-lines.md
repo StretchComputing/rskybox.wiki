@@ -1,5 +1,6 @@
 1. Watch your app from the best seat in the house -- rSkybox
 2. User Intelligence: actively ensuring the user experience.
+2.5 Improved user experience through better intelligence.
 3. With rSkybox, every user is a member of your QA team
 4. You have the abilities -- rSkybox just enhances them:
    * supportability
