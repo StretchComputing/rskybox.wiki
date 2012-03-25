@@ -35,7 +35,7 @@ We acknowledge and even emphasize that application problems cannot be prevented,
     * The Facebook service you are using was upgraded and they (not you) introduced a bug that is preventing some (not all) of your users from logging in.
     * The new iPhone feature that your app calls doesn't work on older iPhones and your app is crashing every time a user invokes that feature.  There are many permutations and combinations of iPhone software and hardware.  It is difficult and expensive to test your app on all of them.  And on the Android platform, it's an order of magnitude worse.
 
-Confused?  Sorry, that's not the intention.  But we've finally have enough background info to explain where rSkybox fits in.
+A bit confusing?  We agree.  That's why we built rSkybox.
 
 ## What rSkybox does
 * inform you at the early signs of a problem
