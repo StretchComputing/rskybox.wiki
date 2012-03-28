@@ -35,6 +35,7 @@ TODO: add a created date range
   "isAdmin"        : <boolean>,                     // 'true' if the current user is an admin, 'false' otherwise
   "applications"  : [ {
     "id"            : "<application_id>",
+    "token"         : "<application_token>",
     "name"          : "<unique_application_name>",
     "version"       : "<current_application_version>",
     "date"          : "<created_date>",
