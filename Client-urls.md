@@ -9,7 +9,7 @@ Login:  /#login
 Confirm:  /#confirm?
     emailAddress=<emailAddress>
     phoneNumber=<phoneNumber>
-    preregistration=<true|false>
+    preregistration=<true | false>
     memberConfirmation=true
 ```
 
@@ -26,4 +26,9 @@ Applications:  '' or /
 Application:  #application?id=<applicationId>
 
 Logs:  #logs?id=<applicationId>
+    status=<archived | active>
+
+Log: #log#?id=<logId>&appId=<applicationId>
+
+
 ```
