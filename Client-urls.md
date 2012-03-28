@@ -16,37 +16,35 @@ Confirm:  /#confirm?
 ### Main Client Application
 All urls that follow are prefaced with "/html5".
 
-(The 'id' parameter where it is used to specify the applicationId is likely to change to 'appId' for consistency.)
-
 ```
 Settings:  #settings
 
 Applications:  '' or /
 
-Application:  #application?id=<applicationId>
+Application:  #application?appId=<applicationId>
 
-Logs:  #logs?id=<applicationId>
+Logs:  #logs?appId=<applicationId>
     status=<archived | new>
 
 Log:  #log?id=<logId>&appId=<applicationId>
 
-Crashes:  #crashes?id=<applicationId>
+Crashes:  #crashes?appId=<applicationId>
     status=<archived | new>
 
 Crash:  #crash?id=<crashId>&appId=<applicationId>
 
-Feedback List:  #feedbackList?id=<applicationId>
+Feedback List:  #feedbackList?appId=<applicationId>
     status=<archived | new>
 
 Feedback:  #feedback?id=<feedbackId>&appId=<applicationId>
 
-Members:  #members?id=<applicationId>
+Members:  #members?appId=<applicationId>
 
 Member:  #member?id=<memberId>&appId=<applicationId>
 
-New Member:  #newMember?id=<applicationId>
+New Member:  #newMember?appId=<applicationId>
 
-End Users:  #endusers?id=<applicationId>
+End Users:  #endusers?appId=<applicationId>
 
 End User:  #enduser?id=<enduserId>&appId=<applicationId>
 ```
