@@ -26,9 +26,27 @@ Applications:  '' or /
 Application:  #application?id=<applicationId>
 
 Logs:  #logs?id=<applicationId>
-    status=<archived | active>
+    status=<archived | new>
 
-Log: #log#?id=<logId>&appId=<applicationId>
+Log:  #log?id=<logId>&appId=<applicationId>
 
+Crashes:  #crashes?id=<applicationId>
+    status=<archived | new>
 
+Crash:  #crash?id=<crashId>&appId=<applicationId>
+
+Feedback List:  #feedbackList?id=<applicationId>
+    status=<archived | new>
+
+Feedback:  #feedback?id=<feedbackId>&appId=<applicationId>
+
+Members:  #members?id=<applicationId>
+
+Member:  #member?id=<memberId>&appId=<applicationId>
+
+New Member:  #newMember?id=<applicationId>
+
+End Users:  #endusers?id=<applicationId>
+
+End User:  #enduser?id=<enduserId>&appId=<applicationId>
 ```
