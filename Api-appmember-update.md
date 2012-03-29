@@ -1,5 +1,5 @@
 ### Description
-Update specified application member. Only fields that currently can be updated are: 'role' and 'status'. If role changes from 'pending' to 'active', userId will be initialized.
+Update specified application member. Only field that currently can be updated is 'role'.
 
 ### Resource URI
 ```
@@ -29,7 +29,6 @@ Yes
 ```
 {
   "role"   : "<role>",    // Role of member. Options: [manager, member]. Member cannot be made an owner.
-  "status" : "<status>",  // Status of membership. Options: [pending, active]
 }
 ```
 
@@ -44,7 +43,6 @@ Yes
 ### apiStatus Values
 ```
 100  SUCCESS
-201  INVALID_STATUS
 212  USER_NOT_AUTHORIZED_TO_UPDATE_MEMBER
 213  USER_NOT_AUTHORIZED_TO_UPDATE_MEMBER_WITH_SPECIFIED_ROLE
 307  APP_MEMBER_ID_REQUIRED
