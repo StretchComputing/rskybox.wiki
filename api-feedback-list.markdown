@@ -1,5 +1,5 @@
 ### Description
-Get a list of feedback.
+Get a list of feedback sorted in 'date' descending order.
 
 ### Resource URI
 ```
