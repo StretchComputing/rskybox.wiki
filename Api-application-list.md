@@ -45,8 +45,7 @@ TODO: add a created date range
 
 // Fields only returned if they have been set. So if a field has never been set, neither the 'label' nor
 // 'value' are returned in the JSON object.
-//
-// date: returns format MM/dd/yy kk:mm  (e.g. 7/4/11 14:45)
+// 'date' is in ISO 8601 format YYYY-MM-DDThh:mm:ss.fffZ
 // role: options [owner, manager, member]
 ```
 
