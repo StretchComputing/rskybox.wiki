@@ -1,5 +1,5 @@
 ### Description
-Get a list of crash detects.
+Get a list of crash detects sorted in 'date' descending order.
 
 ### Resource URI
 ```
