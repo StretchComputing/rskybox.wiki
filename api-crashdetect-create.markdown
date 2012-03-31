@@ -30,10 +30,12 @@ No restrictions.
 "userName"  : "<user_name>",       // Optional. User name of user running the application when the crash occurred.
 "stackData" : "<stack_data>",      // Optional. Base64 encoded stack backtrace data.
 "date"      : "<detected_date>"    // Optional. Date crash was detected. Crash is detected next time user runs app
-                                   // after crash. Must be in format: YYYY-MM-DD kk:mm (24 hr clock).
+                                   // after crash. Must be in ISO 8601 format YYYY-MM-DDThh:mm:ss.fffZ
+                                   // For backward compatibility, also support  YYYY-MM-DD kk:mm (24 hr clock).
 "appActions"  : [ {                         // FIFO queue of application actions with the most recent on the top
     "description" : "<description>",        // description of action.
-    "timestamp"   : "<timestamp>",          // timestamp when action taken. Format: YYYY-MM-DD hh:mm:ss.SSS
+    "timestamp"   : "<timestamp>",          // timestamp when action taken. Format: YYYY-MM-DDThh:mm:ss.fffZ
+                                            // For backward compatibility, also support YYYY-MM-DD hh:mm:ss.SSS
     "duration"    : "<duration>",           // milli-seconds since last action. If first action, then -1.}
 ```
 
@@ -51,4 +53,3 @@ No restrictions.
 402  INVALID_DETECTED_DATE_PARAMETER
 605  APPLICATION_NOT_FOUND
 ```
-
