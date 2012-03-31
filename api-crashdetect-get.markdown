@@ -29,8 +29,8 @@ Must be a member of the application.
                                                   // request fails
   "id"          : "<crash_detect_id>",            // exact same crash detect ID that was passed in via the URL
   "summary"     : "<summary_message>",            // summary message about the crash
-  "date"        : "<detected_date>",              // date crash detect was detected. Returns format
-                                                  // MM/dd/yyyy 'at' HH:mm a (e.g. 7/4/2011 at 7:45 PM)
+  "date"        : "<detected_date>",              // date crash detect was detected. Returns ISO 8601
+                                                  // format YYYY-MM-DDThh:mm:ss.fffZ
   "userName"    : "<user_name>",                  // Monitored app user_name/login ID that provided the feedback
   "instanceUrl" : "<instance_url>",               // Monitored app instance URL the user was connected to when they
                                                   // provided the feedback
@@ -54,4 +54,3 @@ Must be a member of the application.
 602  CRASH_DETECT_NOT_FOUND
 605  APPLICATION_NOT_FOUND
 ```
-
