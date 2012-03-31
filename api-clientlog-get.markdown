@@ -32,8 +32,8 @@ Must be a member of the application.
   "logName"         : "<log_name>",                   // unique log name assigned by the client application code
   "logMode"         : "<log_mode>",                   // Mode of the log identified by the logName. Options
                                                       // include [active, inactive]
-  "date"            : "<created_date>",               // date client log was created. Returns format
-                                                      // MM/dd/yyyy 'at' HH:mm a (e.g. 7/4/2011 at 7:45 PM)
+  "date"            : "<created_date>",               // date client log was created. Returns ISO 8601 format
+                                                      // YYYY-MM-DDThh:mm:ss.fffZ
   "userName"        : "<user_name>",                  // SNC user_name/login ID that provided the client log
   "instanceUrl"     : "<instance_url>",               // SNC instance URL the user was connected to when they
                                                       // provided the client log
@@ -44,7 +44,7 @@ Must be a member of the application.
   "status"          : "<status>",                     // Status of client log. Options: [new, archived]
   "appActions"  : [ {                       // FIFO queue of application actions with the most recent on the top
     "description" : "<description>",        // description of the action.
-    "timestamp"   : "<timestamp>",          // timestamp when action taken. Format: YYYY-MM-DD hh:mm:ss.SSS
+    "timestamp"   : "<timestamp>",          // timestamp when action taken. Format: YYYY-MM-DDThh:mm:ss.fffZ
     "duration"    : "<duration>",           // milli-seconds since last action. If first action, then -1.
    }, ...]
   "appId"           : "<application_id>",   // will always be the same as the application_id specified in URL
@@ -62,4 +62,3 @@ Must be a member of the application.
 603  CLIENT_LOG_NOT_FOUND
 605  APPLICATION_NOT_FOUND
 ```
-
