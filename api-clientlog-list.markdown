@@ -1,5 +1,5 @@
 ### Description
-Get a list of client logs.
+Get a list of client logs sorted in 'date' descending order.
 
 ### Resource URI
 ```
