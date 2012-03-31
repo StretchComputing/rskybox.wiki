@@ -30,8 +30,8 @@ Must be member of application.
   "id"           : "<app_member_id>",             // exact same app member ID that was passed in via the URL
   "emailAddress" : "<email_address>",             // email address of app member
   "phoneNumber"  : "<phone_number>",              // phone number of app member. Only returned if specified.
-  "date"         : "<created_date>",              // date crash detect was detected. Returns format
-                                                  // MM/dd/yyyy 'at' HH:mm a (e.g. 7/4/2011 at 7:45 PM)
+  "date"         : "<created_date>",              // date crash detect was detected. Returns ISO 8601 format
+                                                  // YYYY-MM-DDThh:mm:ss.fffZ
   "role"         : "<role>",                      // Role of member. Options: [owner, manager, member]
   "status"       : "<status>",                    // Status of crash detect. Options: [new, archived]
   "appId"        : "<application_id>",            // will always be the same as the application_id specified in URL
