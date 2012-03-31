@@ -37,7 +37,7 @@ Must be a member of the application.
   "status"      : "<status>",                     // Status of crash detect. Options: [new, archived]
   "appActions"  : [ {                       // FIFO queue of application actions with the most recent on the top
     "description" : "<description>",        // description of the action.
-    "timestamp"   : "<timestamp>",          // timestamp when action taken. Format: YYYY-MM-DD hh:mm:ss.SSS
+    "timestamp"   : "<timestamp>",          // timestamp when action taken. Format: YYYY-MM-DDThh:mm:ss.fffZ
     "duration"    : "<duration>",           // milli-seconds since last action. If first action, then -1.
     }, ...]
   "appId"       : "<application_id>",            // will always be the same as the application_id specified in URL
