@@ -38,7 +38,7 @@ No restrictions.
   "userName"        : "<user_name>",        // User name of user providing feedback.
   "instanceUrl"     : "<instance_url>",     // ServiceNow instance URL that user was logged into when they
                                             // provided feedback.
-  "createdDate"     : "<created_date>",     // Optional.  If provided, use ISO 8601 format YYYY-MM-DDThh:mm:ss.fffZ
+  "date"            : "<created_date>",     // Optional.  If provided, use ISO 8601 format YYYY-MM-DDThh:mm:ss.fffZ
                                             // If not provided, server will set createdDate to time this API request
                                             // is received.
   "appActions"  : [ {                       // FIFO queue of application actions with the most recent on the top
