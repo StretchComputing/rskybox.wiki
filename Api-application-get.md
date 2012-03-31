@@ -29,8 +29,8 @@ Must be a member of the application.
   "id"          : "<application_id>",             // exact same application ID that was passed in via the URL
   "name"        : "<unique_application_name>",    // summary message about the crash
   "version"     : "<version>",                    // current application version
-  "date"        : "<created_date>",               // date and time application was created. Returns format
-                                                  // MM/dd/yyyy 'at' HH:mm a (e.g. 7/4/2011 at 7:45 PM)
+  "date"        : "<created_date>",               // date and time application was created. Returns ISO 8601
+                                                  // format YYYY-MM-DDThh:mm:ss.fffZ
   "role"        : "<current_user_role>",          // possible values: ['owner', 'manager', 'member']
   "token"       : "<token>"                       // application token
 }
