@@ -38,9 +38,13 @@ No restrictions.
   "userName"        : "<user_name>",        // User name of user providing feedback.
   "instanceUrl"     : "<instance_url>",     // ServiceNow instance URL that user was logged into when they
                                             // provided feedback.
+  "createdDate"     : "<created_date>",     // Optional.  If provided, use ISO 8601 format YYYY-MM-DDThh:mm:ss.fffZ
+                                            // If not provided, server will set createdDate to time this API request
+                                            // received.
   "appActions"  : [ {                       // FIFO queue of application actions with the most recent on the top
     "description" : "<description>",        // description of action.
-    "timestamp"   : "<timestamp>",          // timestamp when action taken. Format: YYYY-MM-DD hh:mm:ss.SSS
+    "timestamp"   : "<timestamp>",          // timestamp when action taken. Format: YYYY-MM-DDThh:mm:ss.fffZ
+                                            // for backward compatibility, also support YYYY-MM-DD hh:mm:ss.SSS
     "duration"    : "<duration>",           // milli-seconds since last action. If first action, then -1.
   }, ...]
 
@@ -69,4 +73,3 @@ No restrictions.
 415  INVALID_DURATION_PARAMETER
 605  APPLICATION_NOT_FOUND
 ```
-
