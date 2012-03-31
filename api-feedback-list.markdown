@@ -50,7 +50,7 @@ Example: https://mobile-pulse.appspot.com/rest/feedback?status=archived
 // Fields only returned if they have been set. So if a field has never been set, neither the 'label' nor
 // 'value' are returned in the JSON object.
 // status options: [new, archived]
-// date: returns format MM/dd/yy kk:mm  (e.g. 7/4/11 14:45)
+// date: returns ISO 8601 format YYYY-MM-DDThh:mm:ss.fffZ
 ```
 
 ### apiStatus Values
@@ -61,4 +61,3 @@ Example: https://mobile-pulse.appspot.com/rest/feedback?status=archived
 400  INVALID_STATUS_PARAMETER
 605  APPLICATION_NOT_FOUND
 ```
-
