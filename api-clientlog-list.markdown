@@ -17,11 +17,13 @@ Must be a member of the application.
 
 ### Parameters
 status:
+```
   Optional
   Default: 'new'
   Possible values: [new, archived, all]
 
 Example: https://rskybox-stretchcom.appspot.com/rest/v1/clientLogs?status=archived
+```
 
 ### Returns
 ```
