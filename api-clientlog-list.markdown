@@ -16,8 +16,8 @@ Yes
 Must be a member of the application.
 
 ### Parameters
-status:
 ```
+status:
   Optional
   Default: 'new'
   Possible values: [new, archived, all]
