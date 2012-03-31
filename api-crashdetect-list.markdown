@@ -52,7 +52,7 @@ Example: https://tr-sandbox.appspot.com/rest/crashDetects?status#archived
 // 'value' are returned in the JSON object.
 //
 // status options: [new, archived]
-// date: returns format MM/dd/yy kk:mm  (e.g. 7/4/11 14:45)
+// date: returns ISO 8601 format YYYY-MM-DDThh:mm:ss.fffZ
 ```
 
 ### apiStatus Values
