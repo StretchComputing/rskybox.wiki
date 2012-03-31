@@ -32,6 +32,7 @@ No restrictions.
 "date"      : "<detected_date>"    // Optional. Date crash was detected. Crash is detected next time user runs app
                                    // after crash. Must be in ISO 8601 format YYYY-MM-DDThh:mm:ss.fffZ
                                    // For backward compatibility, also support  YYYY-MM-DD kk:mm (24 hr clock).
+                                   // If not provided, server will set 'date' to time this API request is received.
 "appActions"  : [ {                         // FIFO queue of application actions with the most recent on the top
     "description" : "<description>",        // description of action.
     "timestamp"   : "<timestamp>",          // timestamp when action taken. Format: YYYY-MM-DDThh:mm:ss.fffZ
