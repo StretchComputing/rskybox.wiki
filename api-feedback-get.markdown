@@ -28,8 +28,8 @@ Must be a member of the application.
   "apiStatus"   : "<status message of request>",  // contains success indication or error message if API
                                                   // request fails
   "id"          : "<feedback_id>",                // exact same feedback ID that was passed in via the URL
-  "date"        : "<recorded_date>",              // date feedback was recorded. Returns format MM/dd/yyyy
-                                                  // 'at' HH:mm a (e.g. 7/4/2011 at 7:45 PM)
+  "date"        : "<recorded_date>",              // date feedback was recorded. Returns ISO 8601 format
+                                                  // YYYY-MM-DDThh:mm:ss.fffZ
   "userName"    : "<user_name>",                  // SNC user_name/login ID that provided the feedback
   "instanceUrl" : "<instance_url>",               // SNC instance URL the user was connected to when they
                                                   // provided the feedback
@@ -49,4 +49,3 @@ Must be a member of the application.
 601  FEEDBACK_NOT_FOUND
 605  APPLICATION_NOT_FOUND
 ```
-
