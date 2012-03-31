@@ -27,8 +27,8 @@ No restrictions.
 {
   "voice"       : "<voice_message>",  // Base64 encoded voice message.
   "userName"    : "<user_name>",      // User name of user providing feedback.
-  "date"        : "<recorded_date>",  // Date feedback was provided. Must be in format: YYYY-MM-DD kk:mm
-                                      // (24 hr clock)
+  "date"        : "<recorded_date>",  // Date feedback was provided. Must be in ISO 8601 format YYYY-MM-DDThh:mm:ss.fffZ
+                                      // For backward compatibility, also support  YYYY-MM-DD kk:mm (24 hr clock).
   "instanceUrl" : "<instance_url>",   // ServiceNow instance URL that user was logged into when they
                                       // provided feedback.
 }
@@ -49,4 +49,3 @@ No restrictions.
 401  INVALID_RECORDED_DATE_PARAMETER
 605  APPLICATION_NOT_FOUND
 ```
-
