@@ -40,6 +40,7 @@ Specified confirmation code 'authorizes' this request.
 {
   "apiStatus" : "<status message of request>",  // contains success indication or error message if API
                                                 // request fails
+  "token"     : "<authentication_token>"        // authentication token used to authenticate most API requests.
 }
 ```
 
