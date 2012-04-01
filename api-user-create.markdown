@@ -62,10 +62,12 @@ Currently open to all users.
 ```
 {
   "apiStatus"  : "<status message of request>",  // contains success indication or error message if API request fails
-  "token"      : "<authentication_token>",       // authentication token used to authenticate most API requests
+  "token"      : "<authentication_token>",       // authentication token used to authenticate most API requests. Note:
+                                                 // only returned if user is either email or SMS confirmed.
   "authHeader" : "<authorization_header>",       // Pre-built HTTP authorization header with format:
                                                  // Basic rSkyboxLogin:<token_value>
-                                                 // "rSkyboxLogin:<token_value>" portion is already Base64 encoded
+                                                 // "rSkyboxLogin:<token_value>" portion is already Base64 encoded. Note:
+                                                 // only returned if user is either email or SMS confirmed.
   "memberConfirmed" : <boolean>,                 // 'true' if creating this user also confirmed a pending user's
                                                  // membership. 'false' otherwise.
 }
