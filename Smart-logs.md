@@ -1,7 +1,7 @@
 In many ways, rSkybox is a Siri like agent that works with you to help you get your job done.  The goal is to provide an "intelligent" agent in each device/server being monitored, yet keep it simple and fast for a developer to integrate rSkybox into their code base. This is achieved using Smart Logs.
 
 ### Smart Logs
-Here are the types of logs rSkybox supports:
+Smart logs fully anticipate what the member needs to know to resolve an issue. Here are the types of logs rSkybox supports:
 
 * **traditional** logs (levels: exception, error, info and debug)
 * **threshold** logs.  Threshold logs have a built-in threshold and only report issue if threshold exceeding. Example: server latency is an excellent candidate for threshold logs.
