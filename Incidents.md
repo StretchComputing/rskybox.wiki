@@ -21,6 +21,7 @@
   * (this sort of implies that we'll have some searching capabilities so past information can be located and retrieved)
 * A member can request an incident report that will be emailed to them in a very detailed format.  For now, the member can copy-and-paste the report to create an issue in their issue tracking service.
   * (some issue tracking services allow you to create issues via email. might be interesting if we could do this for the user automatically)
+* A member can manually merge and/or connect incidents that they feel relate to each other.  Some sort of linking mechanism between incidents will be required.
 
 ### Types of Incidents
 * an specific issue (and all of its occurrences) logged by the code
