@@ -7,6 +7,7 @@
 * [[Brainstorming]]
 * [[Wish List]]
 * [[Architecture]]
+* [[Incidents]]
 
 ## Business Plan
 * [[Minimum Viable Product]]
