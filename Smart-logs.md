@@ -5,4 +5,4 @@ Here are the types of logs rSkybox supports:
 
 * **traditional** logs (levels: exception, error, info and debug)
 * **threshold** logs.  Threshold logs have a built-in threshold and only report issue if threshold exceeding. Example: server latency is an excellent candidate for threshold logs.
-* **watch ** logs. Watch logs report the first occurrence of an issue to the rSkybox server, but then monitor additional logs locally in the client. There are many types of errors you may want to know if it is happening, but you probably won't take any action unless the error happens repeatedly.
+* **watch** logs. Watch logs report the first occurrence of an issue to the rSkybox server, but then monitor additional logs locally in the client. There are many types of errors you may want to know if it is happening, but you probably won't take any action unless the error happens repeatedly.
