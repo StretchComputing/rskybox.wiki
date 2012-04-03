@@ -8,6 +8,7 @@
 * [[Wish List]]
 * [[Architecture]]
 * [[Incidents]]
+* [[Smart Logs]]
 
 ## Business Plan
 * [[Minimum Viable Product]]
