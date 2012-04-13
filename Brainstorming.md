@@ -107,3 +107,11 @@
   * notify users when issues they encountered have been resolved
   * meaningful release notes that highlight issues you, as an end user, experienced and are now fixed
   * these will occur automatically as the server associates which errors a users experiences and which bugs are fixed
+
+17. **CrowdSourcing**
+  * background: a fundamental principle of rSkybox is participation of the device based on the idea a single user device can participate at a higher level than a shared resource like a server.  CrowdSourcing extends the participation to the end user. New business models are now possible with the technologies of the web, cloud and mobile. rSkybox will allow you to put your users to work for which they will receive compensation.
+  * select users are asked to participate. UserTesting.com is intentionally random -- this approach is anything but random. You can select users based on hardware/software version or even their willingness to report problems.
+  * ways select end users can participate
+    * beta testing
+    * usability testing
+    * live debugging sessions (especially needed to address a hw/sw version you don't have in house)
