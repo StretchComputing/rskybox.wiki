@@ -119,7 +119,7 @@
 18. **Incidents are Resources**
   * resource as in uniform resource identifier (URI)
   * resource is an object with "extras".  It encapsulates many things including severity, status, versions and other contextual information.
-  * uses semantic web and RDF concepts, but not in implementation (future work)
-  * all incidents have a URL/URI which can be shared via email, sms, etc. The information in an incident can be used as a starting point for a stackoverflow issue or for any other issue tracking tool.  Part of the information in an incident can be "semi-private" and shared via an URL+token in an email.  If the receiver (who can be any non-member) clicks on the link, they can view the many parts of the incident, but not parts that need to remain private.
+  * uses semantic web and RDF concepts, but not in implementation (future work). Unlike a SQL database, RDF supports unstructured data that is loosely coupled and can be widely distributed where each piece of data only tells part of the story.
+  * all incidents have a URL/URI which can be shared via email, sms, etc. The information in an incident can be used as a starting point for a github issue or for any other issue tracking tool.  Part of the information in an incident can be "semi-private" and shared via an URL+token in an email.  If the receiver (who can be any non-member) clicks on the link, they can view the many parts of the incident, but not parts that need to remain private.
   * when a device reports an issue, the new or existing incident is returned to the the device. This provides the device with an enhanced contextual information allowing "smarter" handling of the issue going forward. This could include instantly informing the end user that "the problem you just encountered is a known issue that was reported 4 days ago and is currently being investigated" or "this problem has been resolved in the new version of the app, we recommend you download the new version".
   * 
