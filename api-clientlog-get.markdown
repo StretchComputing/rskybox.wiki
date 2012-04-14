@@ -39,8 +39,7 @@ Must be a member of the application.
                                                       // provided the client log
   "logLevel"        : "<log_level>",                  // log level
   "message"         : "<message>",                    // log message
-  "stackBackTrace"  : "<stack_back_trace>",           // stack back trace (present only if this was an
-                                                      // exception)
+  "stackBackTrace"  : ["part1", "part2", ...]         // stack back trace
   "status"          : "<status>",                     // Status of client log. Options: [new, archived]
   "appActions"  : [ {                       // FIFO queue of application actions with the most recent on the top
     "description" : "<description>",        // description of the action.
