@@ -34,7 +34,8 @@ No restrictions.
   "logName"        : "<log_name>",           // Required. Unique log name assigned by client app code. Used to
                                              // thread log messages together and enable/disable log entry points.
   "message"        : "<message>",            // log message
-  "stackBackTrace" : ["part1", "part2", ...] // stack back trace. Only applicable to exceptions.
+  "stackBackTrace" : ["part1", "part2", ...] // stack back trace where each 'part' of the stack is passed in
+                                             // as a string.
   "userName"       : "<user_name>",          // User name of user providing feedback.
   "instanceUrl"    : "<instance_url>",       // ServiceNow instance URL that user was logged into when they
                                              // provided feedback.
