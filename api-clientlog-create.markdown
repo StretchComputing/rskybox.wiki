@@ -29,23 +29,23 @@ No restrictions.
 ### JSON Input
 ```
 {
-  "logLevel"        : "<log_level>",        // Log level. Possible values: [debug, info, error, exception].
-                                            // Default is 'error'.
-  "logName"         : "<log_name>",         // Required. Unique log name assigned by client app code. Used to
-                                            // thread log messages together and enable/disable log entry points.
-  "message"         : "<message>",          // log message
-  "stackBackTrace"  : "<stack_back_trace>", // stack back trace. Only applicable to exceptions.
-  "userName"        : "<user_name>",        // User name of user providing feedback.
-  "instanceUrl"     : "<instance_url>",     // ServiceNow instance URL that user was logged into when they
-                                            // provided feedback.
-  "date"            : "<created_date>",     // Optional.  If provided, use ISO 8601 format YYYY-MM-DDThh:mm:ss.fffZ
-                                            // If not provided, server will set createdDate to time this API request
-                                            // is received.
-  "appActions"  : [ {                       // FIFO queue of application actions with the most recent on the top
-    "description" : "<description>",        // description of action.
-    "timestamp"   : "<timestamp>",          // timestamp when action taken. Format: YYYY-MM-DDThh:mm:ss.fffZ
-                                            // for backward compatibility, also support YYYY-MM-DD hh:mm:ss.SSS
-    "duration"    : "<duration>",           // milli-seconds since last action. If first action, then -1.
+  "logLevel"       : "<log_level>",          // Log level. Possible values: [debug, info, error, exception].
+                                             // Default is 'error'.
+  "logName"        : "<log_name>",           // Required. Unique log name assigned by client app code. Used to
+                                             // thread log messages together and enable/disable log entry points.
+  "message"        : "<message>",            // log message
+  "stackBackTrace" : ["part1", "part2", ...] // stack back trace. Only applicable to exceptions.
+  "userName"       : "<user_name>",          // User name of user providing feedback.
+  "instanceUrl"    : "<instance_url>",       // ServiceNow instance URL that user was logged into when they
+                                             // provided feedback.
+  "date"           : "<created_date>",       // Optional.  If provided, use ISO 8601 format YYYY-MM-DDThh:mm:ss.fffZ
+                                             // If not provided, server will set createdDate to time this API request
+                                             // is received.
+  "appActions"  : [ {                        // FIFO queue of application actions with the most recent on the top
+    "description" : "<description>",         // description of action.
+    "timestamp"   : "<timestamp>",           // timestamp when action taken. Format: YYYY-MM-DDThh:mm:ss.fffZ
+                                             // for backward compatibility, also support YYYY-MM-DD hh:mm:ss.SSS
+    "duration"    : "<duration>",            // milli-seconds since last action. If first action, then -1.
   }, ...]
 
 }
