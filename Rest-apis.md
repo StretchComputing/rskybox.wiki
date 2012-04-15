@@ -35,6 +35,12 @@
 * [Update](api-clientlog-update)
 * [Remote Control](api-clientlog-remote-control)
 
+### Incident API
+* [Create](api-incident-create)
+* [List](api-incident-list)
+* [Get](api-incident-get)
+* [Update](api-incident-update)
+
 ### User API
 * [Create](api-user-create)
 * [Request Confirmation Code](api-request-confirmation-code)
