@@ -29,6 +29,7 @@ No restrictions.
 ### JSON Input
 ```
 {
+  "summary"        : "<summary_message>",    // Optional. Summary of the crash. OS version and other context.
   "logLevel"       : "<log_level>",          // Log level. Possible values: [debug, info, error, exception].
                                              // Default is 'error'.
   "logName"        : "<log_name>",           // Required. Unique log name assigned by client app code. Used to
