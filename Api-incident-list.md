@@ -37,24 +37,23 @@ Example: /rest/v1/incidents?status=closed
 {
   "apiStatus"         : "<status message of request>",  // contains success indication or error message if API
                                                         // request fails
-  "clientLogs" : [ {
-    "id"              : "<client_log_id>",  // id assigned by app engine as a unique key
-    "logName"         : "<log_name>",       // unique name/label assigned to the log by the client application code
-    "date"            : "<created_date>",   // ISO 8601 format YYYY-MM-DDThh:mm:ss.fffZ
-    "summary"         : "<summary_message>",
-    "userName"        : "<user_name>",
-    "instanceUrl"     : "<instance_url>",
-    "logLevel"        : "<log_level>",
-    "message"         : "<message>",
-    "stackBackTrace"  : ["part1", "part2", ...],
-    "status"          : "<status>",
-    "appId"           : "<application_id>", // will always be the same as the application_id specified in URL
+  "incidents" : [ {
+    "id"             : "<incident_id>",      // unique ID of incident
+    "status"         : "<status>",           // Possible values: [open, closed]
+    "severity"       : "<severity_level>",   // Possible values: 1 - 10 with 10 being the highest. User interface
+                                             // can assign names and or colors to these levels.
+    "tags:           : ["tag1", "tag2", ..]  // at least one of the tags will be well known [crash, log, feedback]
+    "name"           : "<name>",             // unique name/label assigned to the log by the client application code
+    "date"           : "<created_date>",     // ISO 8601 format YYYY-MM-DDThh:mm:ss.fffZ
+    "eventCount"     : "<event_count>",      // count of the 'well known tag' events (e.g. log count, crash count)
+    "summary"        : "<summary_message>",
+    "message"        : "<message>",
+    "appId"          : "<application_id>",   // will always be the same as the application_id specified in URL
   }, ...]
 }
 
 // Fields only returned if they have been set. So if a field has never been set, neither the 'label' nor
 // 'value' are returned in the JSON object.
-// status options: [new, archived]
 ```
 
 ### apiStatus Values
