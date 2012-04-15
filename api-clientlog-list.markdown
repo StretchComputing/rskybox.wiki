@@ -41,6 +41,7 @@ Example: https://rskybox-stretchcom.appspot.com/rest/v1/clientLogs?status=archiv
     "id"              : "<client_log_id>",  // id assigned by app engine as a unique key
     "logName"         : "<log_name>",       // unique name/label assigned to the log by the client application code
     "date"            : "<created_date>",   // ISO 8601 format YYYY-MM-DDThh:mm:ss.fffZ
+    "summary"         : "<summary_message>",
     "userName"        : "<user_name>",
     "instanceUrl"     : "<instance_url>",
     "logLevel"        : "<log_level>",
