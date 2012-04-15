@@ -34,6 +34,7 @@ Must be a member of the application.
                                                       // include [active, inactive]
   "date"            : "<created_date>",               // date client log was created. Returns ISO 8601 format
                                                       // YYYY-MM-DDThh:mm:ss.fffZ
+  "summary"         : "<summary_message>",            // summary info like OS version, etc.
   "userName"        : "<user_name>",                  // SNC user_name/login ID that provided the client log
   "instanceUrl"     : "<instance_url>",               // SNC instance URL the user was connected to when they
                                                       // provided the client log
