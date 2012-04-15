@@ -1,0 +1,60 @@
+### Description
+Create an incident. Note: no known use case where an application would create an incident directly. Instead, an application should create a log, crash or feedback. rSkybox will create the new incident as appropriate. Eventually, we may find a use case where this API will be called directly.
+
+### Resource URI
+```
+/rest/v1/applications/<applicationId>/incidents
+```
+
+### Method
+HTTPS POST
+
+### Authentication Required
+Yes
+
+### Authorization
+No restrictions.
+
+### Returns
+```
+201  URI of this new resource is in the response message, in the "Location" header field
+401  Authorization Error
+500  Internal Server Error
+```
+
+### JSON Input
+```
+{
+  "summary"        : "<summary_message>",    // Optional. Summary of the context -- OS version, etc.
+  "tags"           : ["tag1", "tag2", ...]   // Required: well known tag. Well known tags: [crash, log, feedback]. 
+                                             // User specified tags also supported. Only one well known tag can
+                                             // can be specified.
+  "name"           : "<name>",               // Required. Name associated with well known tag event. For example, if
+                                             // well known tag is 'log', then this field must specify the 'logName'.
+  "message"        : "<message>",            // message
+                                             // as a string.
+  "date"           : "<created_date>",       // Optional.  If provided, use ISO 8601 format YYYY-MM-DDThh:mm:ss.fffZ
+                                             // If not provided, server will set createdDate to time this API request
+                                             // is received.
+}
+```
+
+
+### JSON Returned
+```
+{
+  "apiStatus" : "<status message of request>",  // contains success indication or error message if API
+                                                // request fails
+  "id"        : "<incident_id>",                // unique ID of new incident 
+}
+```
+
+### apiStatus Values
+```
+100  SUCCESS
+305  APPLICATION_ID_REQUIRED
+XXX  NAME_IS_REQUIRED
+YYY  WELL_KNOWN_TAGE_REQUIRED
+421  INVALID_CREATED_DATE_PARAMETER
+605  APPLICATION_NOT_FOUND
+```
