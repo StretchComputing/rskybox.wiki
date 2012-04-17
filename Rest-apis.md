@@ -40,6 +40,7 @@
 * [List](api-incident-list)
 * [Get](api-incident-get)
 * [Update](api-incident-update)
+* [Remote Control](api-incident-remote-control)
 
 ### User API
 * [Create](api-user-create)
