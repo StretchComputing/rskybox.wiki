@@ -29,6 +29,7 @@ Must be a member of the application.
                                                       // request fails
   "id"              : "<client_log_id>",              // exact same client log ID that was passed in via the
                                                       // URL
+  "number"          : "<number>",                     // clientLog number unique for the application
   "logName"         : "<log_name>",                   // unique log name assigned by the client application code
   "logMode"         : "<log_mode>",                   // Mode of the log identified by the logName. Options
                                                       // include [active, inactive]
