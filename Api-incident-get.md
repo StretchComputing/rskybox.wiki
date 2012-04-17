@@ -40,7 +40,7 @@ Must be a member of the application.
   "eventCount"     : "<event_count>",        // total count of the 'well known tag' events (e.g. log count, crash count)
   "summary"        : "<summary_message>",
   "message"        : "<message>",
-  "appId"           : "<application_id>",    // will always be the same as the application_id specified in URL
+  "appId"          : "<application_id>",     // will always be the same as the application_id specified in URL
 }
 
 // Fields only returned if they have been set. So if a field has never been set, neither the 'label' nor
