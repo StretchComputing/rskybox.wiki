@@ -22,7 +22,12 @@ status:
   Default: 'open'
   Possible values: [open, closed, all]
 
-Example: /rest/v1/incidents?status=closed
+tag:
+  Optional
+  Default: no default
+  Possible values: [crash, log, feedback]
+
+Example: /rest/v1/incidents?status=closed&tag=log
 ```
 
 ### Returns
