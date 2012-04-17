@@ -39,6 +39,7 @@ Example: /rest/v1/incidents?status=closed
                                                         // request fails
   "incidents" : [ {
     "id"             : "<incident_id>",      // unique ID of incident
+    "number"         : "<number>",           // incident number unique for the application
     "status"         : "<status>",           // Possible values: [open, closed]
     "severity"       : "<severity_level>",   // Possible values: 1 - 10 with 10 being the highest. User interface
                                              // can assign names and or colors to these levels.
