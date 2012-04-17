@@ -43,9 +43,9 @@ Example: /rest/v1/incidents?status=closed
     "severity"       : "<severity_level>",   // Possible values: 1 - 10 with 10 being the highest. User interface
                                              // can assign names and or colors to these levels.
     "name"           : "<name>",             // unique name/label assigned to the log by the client application code
-    "date"           : "<created_date>",     // ISO 8601 format YYYY-MM-DDThh:mm:ss.fffZ
+    "lastUpdatedDate": "<last_updated_date>",// ISO 8601 format YYYY-MM-DDThh:mm:ss.fffZ
     "tags"           : ["tag1", "tag2", ...] // at least one of the tags will be well known [crash, log, feedback]
-    "firstEvent"    : {<all_details_event1>} // all details of well defined tag event. See Log, Crash and Feedback
+    "firstEvent"     : {<all_details_event1>} // all details of well defined tag event. See Log, Crash and Feedback
                                              // List APIs for details of which fields these events return in list.
     "eventCount"     : "<event_count>",      // total count of the 'well known tag' events (e.g. log count, crash count)
     "summary"        : "<summary_message>",
@@ -64,5 +64,8 @@ Example: /rest/v1/incidents?status=closed
 203  USER_NOT_AUTHORIZED_FOR_APPLICATION
 305  APPLICATION_ID_REQUIRED
 400  INVALID_STATUS_PARAMETER
+422  INVALID_SEVERITY_PARAMETER
+423  INVALID_TAGS_PARAMETER
+424  LAST_UPDATED_DATE_PARAMETER
 605  APPLICATION_NOT_FOUND
 ```
