@@ -39,6 +39,7 @@ Example: https://tr-sandbox.appspot.com/rest/crashDetects?status#archived
                                                     // request fails
   "crashDetects"  : [ {
     "id"          : "<crash_detect_id>",
+    "number"      : "<number>",                    // crash detect number unique for the application
     "summary"     : "<summary_message>",
     "date"        : "<detected_date>",
     "userName"    : "<user_name>",
