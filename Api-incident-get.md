@@ -33,7 +33,7 @@ Must be a member of the application.
   "severity"       : "<severity_level>",     // Possible values: 1 - 10 with 10 being the highest. User interface
                                              // can assign names and or colors to these levels.
   "name"           : "<name>",               // unique name/label assigned to the log by the client application code
-  "date"           : "<created_date>",       // ISO 8601 format YYYY-MM-DDThh:mm:ss.fffZ
+  "lastUpdatedDate": "<last_updated_date>",  // ISO 8601 format YYYY-MM-DDThh:mm:ss.fffZ
   "tags"           : ["tag1", "tag2", ...]   // at least one of the tags will be well known [crash, log, feedback]
   "firstEvent"    : {<all_details_event1>}   // all details of well defined tag event. See Log, Crash and Feedback
                                              // List APIs for details of which fields these events return in list.
