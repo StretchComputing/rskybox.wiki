@@ -29,6 +29,7 @@ Must be a member of the application.
                                                       // request fails
   "id"              : "<incident_id>",                // exact same incident ID that was passed in via the
                                                       // URL
+  "number"         : "<number>",             // incident number unique for the application
   "status"         : "<status>",             // Possible values: [open, closed]
   "severity"       : "<severity_level>",     // Possible values: 1 - 10 with 10 being the highest. User interface
                                              // can assign names and or colors to these levels.
