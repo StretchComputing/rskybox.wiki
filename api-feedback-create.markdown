@@ -51,6 +51,7 @@ No restrictions.
       "tags"           : ["tag1", "tag2", ...]   // at least one of the tags will be well known [crash, log, feedback]
       "eventCount"     : "<event_count>",        // total count of the 'well known tag' events (e.g. log count, crash count)
       "message"        : "<message>",
+      "remoteControlMode" : "<remote_control_mode>", // Possible values: [active, inactive]
    }
 }
 ```
