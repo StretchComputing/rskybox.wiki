@@ -55,9 +55,21 @@ No restrictions.
 {
   "apiStatus" : "<status message of request>",  // contains success indication or error message if API
                                                 // request fails
-  "logStatus" : "<log_status>",                 // Indicates the new status of the log entry point. Options 
-                                                // include [active, inactive]. If 'inactive', this log message
-                                                // should no longer be sent to the server
+  "incident"       : {
+      "id"              : "<incident_id>",       // incident ID
+      "number"         : "<number>",             // incident number unique for the application
+      "status"         : "<status>",             // Possible values: [open, closed]
+      "severity"       : "<severity_level>",     // Possible values: 1 - 10 with 10 being the highest. User interface
+                                                 // can assign names and or colors to these levels.
+      "name"           : "<name>",               // unique name/label assigned to the log by the client application code
+      "lastUpdatedDate": "<last_updated_date>",  // ISO 8601 format YYYY-MM-DDThh:mm:ss.fffZ
+      "createdDate"    : "<created_date>"         // ISO 8601 format YYYY-MM-DDThh:mm:ss.fffZ
+      "tags"           : ["tag1", "tag2", ...]   // at least one of the tags will be well known [crash, log, feedback]
+      "eventCount"     : "<event_count>",        // total count of the 'well known tag' events (e.g. log count, crash count)
+      "message"        : "<message>",
+      "remoteControlMode" : "<remote_control_mode>", // Possible values: [active, inactive]
+   }
+
 }
 ```
 
