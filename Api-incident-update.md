@@ -28,7 +28,7 @@ Must be a member of the application.
   "status"   : "<status>",    // Status of client log. Options: [open, closed]
   "severity" : "<severity>",  // Severity Options: [1 - 10]
   "tags"     : "<tags>",      // Well defined tags: [crash, log, feedback]. Well defined tags are
-                              // mutually exclusive.  User defined tags are allowed.
+                              // not allowed.  User defined tags are allowed.
 }
 ```
 
