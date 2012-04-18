@@ -43,9 +43,10 @@ No restrictions.
 ### JSON Returned
 ```
 {
-  "apiStatus" : "<status message of request>",  // contains success indication or error message if API
-                                                // request fails
-  "id"        : "<incident_id>",                // unique ID of new incident 
+  "apiStatus"      : "<status message of request>",  // contains success indication or error message if API
+                                                     // request fails
+  "id"             : "<incident_id>",                // unique ID of new incident 
+  "incidentStatus" : "<incident_status>",            // Possible values: [active, inactive].
 }
 ```
 
