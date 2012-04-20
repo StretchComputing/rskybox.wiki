@@ -2,7 +2,7 @@
 Watch your app from the best seat in the house ...
 
 ## What is rSkybox?
-rSkybox is a 'application intelligence' tool that goes beyond analytics by ensuring your mobile application continually provides the value to end users that you intended it to provide. Implemented as a cloud-based service that is 100% accessible from any type of mobile phone, rSkybox is available as a subscription service where you only pay for what you use.
+rSkybox is a 'application intelligence' tool that goes beyond analytics by ensuring your mobile application continually provides the value to end users that you intended it to provide. Implemented as a cloud-based service that is 100% accessible from any type of mobile device, rSkybox is available as a subscription service where you only pay for what you use.
 
 To use rSkybox, a developer includes the rSkybox library inside their iOS, Android or HTML5 app and then inserts "smart logs" statements that invoke the rSkybox agent. Any issues detected are reported to the rSkybox service. Issues reported by multiple mobile clients are combined into common "incident" threads and -- based on user preferences -- are sent to members of the application team as either emails, text messages or both.   Each incident provides summary info (how many times the issue occurred, when it happened and an auto generated severity), device contextual info (platform, OS version, browser type, browser version, etc) as well as application contextual information (the last 20 actions the user performed as well as stack trace when appropriate). At any time, a user can generate a detailed incident report formatted so it can be readily used to create an ticket in any of the many issue tracking tools.
 
@@ -54,7 +54,7 @@ A key to rSkybox's innovation is the technique used to solicit participation bot
 As stated, a key goal of rSkybox is simplicity which is achieved by letting the rSkybox service do a lot of the heaving lifting. Developers who have spent hours analyzing log files have often thought "_there must be a better way_". Our approach is to automatically analyze the details, leverage the embedded agents for supporting information and then present a clean conceptual view consisting of incidents, severity and appropriate notification.
 
 ### Leveraging Technology
-In a sort of 'fight fire with fire' strategy, rSkybox is built using the same mobile/cloud infrastructure that has resulted in some of the challenges it was designed to mitigate. rSkybox is 100% mobile and runs on any type of smart phone. It is deployed to the cloud and can be leveraged from any type of application.
+In a sort of 'fight fire with fire' strategy, rSkybox is built using the same mobile/cloud infrastructure that has resulted in some of the challenges it was designed to mitigate. rSkybox is 100% mobile and runs on any type of smart phone. It is deployed to the cloud and can be leveraged from any type of application (and even from the server).
 
 ## So may we suggest ...
 rSkybox is not revolutionary. Rather it applies emphasis and innovation to a key aspect of application development that is finally getting the attention it deserves. That is, knowing your application is continually providing the value to users it was intended to provide. Here is what we suggest:
