@@ -5,3 +5,4 @@
 * loggly
 * splunk storm
 * AppDynamics
+* crashlytics
