@@ -4,6 +4,8 @@ Watch your app from the best seat in the house ...
 ## What is rSkybox?
 rSkybox is a 'application intelligence' tool that goes beyond analytics by ensuring your mobile application continually provides the value to end users that you intended it to provide. Implemented as a cloud-based service that is 100% accessible from any type of mobile phone, rSkybox is available as a subscription service where you only pay for what you use.
 
+To use rSkybox, a developer includes the rSkybox library inside their iOS, Android or HTML5 app and then inserts "smart logs" statements that invoke the rSkybox agent. Any issues detected are reported to the rSkybox service. Issues reported by multiple mobile clients are combined into common "incident" threads and -- based on user preferences -- are sent to members of the application team as either emails, text messages or both.   Each incident provides summary info (how many times the issue occurred, when it happened and an auto generated severity), device contextual info (platform, OS version, browser type, browser version, etc) as well as application contextual information (the last 20 actions the user performed as well as stack trace when appropriate). At any time, a user can generate a detailed incident report formatted so it can be readily used to create an ticket in any of the many issue tracking tools.
+
 ## Current Challenges
 The software industry is constantly advancing. Today, it is possible for any size company to deploy a mobile application to the cloud thereby making it available to users literally across the globe. Sounds cool and it is, but with new technologies come new challenges. For example:
 
