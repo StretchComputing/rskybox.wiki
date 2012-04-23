@@ -25,6 +25,8 @@ No restrictions.
 ### JSON Input
 ```
 {
+  "incidentId"     : "<incident_id>",        // Optional. Client specifies incident ID if it is already known to the
+                                             // client. Clients can track incidents associated to a logName.
   "summary"        : "<summary_message>",    // Optional. Summary of the crash. OS version and other context.
   "logLevel"       : "<log_level>",          // Log level. Possible values: [debug, info, error, exception].
                                              // Default is 'error'.
@@ -83,4 +85,5 @@ No restrictions.
 415  INVALID_DURATION_PARAMETER
 421  INVALID_CREATED_DATE_PARAMETER
 605  APPLICATION_NOT_FOUND
+609  INCIDENT_NOT_FOUND
 ```
