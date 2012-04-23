@@ -26,6 +26,7 @@ No restrictions.
 ### JSON Input
 ```
 {
+"incidentId": "<incident_id>",     // Optional. Client specifies incident ID if it is already known to the client.
 "summary"   : "<summary_message>", // Optional. Summary of the crash.
 "userName"  : "<user_name>",       // Optional. User name of user running the application when the crash occurred.
 "stackData" : "<stack_data>",      // Optional. Base64 encoded stack backtrace data.
@@ -67,4 +68,5 @@ No restrictions.
 305  APPLICATION_ID_REQUIRED
 402  INVALID_DETECTED_DATE_PARAMETER
 605  APPLICATION_NOT_FOUND
+609  INCIDENT_NOT_FOUND
 ```
