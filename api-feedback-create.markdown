@@ -25,6 +25,7 @@ No restrictions.
 ### JSON Input
 ```
 {
+  "incidentId": "<incident_id>",      // Optional. Client specifies incident ID if it is already known to the client.
   "voice"       : "<voice_message>",  // Base64 encoded voice message.
   "userName"    : "<user_name>",      // User name of user providing feedback.
   "date"        : "<recorded_date>",  // Date feedback was provided. Must be in ISO 8601 format YYYY-MM-DDThh:mm:ss.fffZ
@@ -62,4 +63,5 @@ No restrictions.
 305  APPLICATION_ID_REQUIRED
 401  INVALID_RECORDED_DATE_PARAMETER
 605  APPLICATION_NOT_FOUND
+609  INCIDENT_NOT_FOUND
 ```
