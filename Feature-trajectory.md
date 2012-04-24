@@ -31,4 +31,13 @@ Informs the Application Team When there is a Problem
 * (beta 1) Any application team member can switch an incident to "stealth mode". In stealth mode, stats continue to be kept on an error, but notifications are disabled.  When a user views an incident in rSkybox they will be able to see the current stats (total count, # of users impacted, etc)
 
 Helps Debug and Resolve the Problem
-* 
+* (beta 1) Every single issue reported by any mobile device contains a context captured at the time of the error. This includes:
+  * a stack trace if appropriate
+  * the last 20 (or more) user actions
+  * the application version
+  * the mobile device OS version
+  * etc.
+* (beta 2) When a mobile device reports a problem, the rSkybox server sends the current "incident context" to the rSkybox agent in the device.  If this is the first time a problem was reported by any user, then there would be no context.  But typically a problem would have already been reported.  The incident context contains an end user message that might say something like "this problem was first reported 2 weeks ago and has been resolved in the latest release. We recommend you download the release  2.1"  NOTE: even if a problem has been resolved from a developers perspective, it doesn't mean the user is still not encountering the problem.  An important part of resolving problems is informing the user when to upgrade.
+* (beta 2) Live Debugging.  If a user is encountering a difficult problem, the developer can coordinate with the user to activate live debugging on the mobile device.  Typically, only errors are sent to the rSkybox server.  In live debug mode, even detailed debug logs are sent.  The developer can watch the logs come in on their computer in real time. So as the user recreates the problem on their device, the developer can "see" exactly what is happening in the application.
+* (beta 2) On tough issues, developer requests "detailed analysis of an incident.  rSkybox examines the list of end users and find a representative sample of all usage scenarios. rSkybox that communicates with the rSkybox agents that are in the identified sample and is able to determine which versions of the OS, which versions of the application, etc the error is happening on.  And just as importantly, it will also report on which version the error is NOT happening on. This is possible because of rSkybox's "smart logs"
+* (beta 2) Another smart log is called "threshold logs".  They are used by the rSkybox agent to report a problem when and only when an condition has consistently exceeded some threshold value.  For example, a threshold log that monitors when the application communicates to its own cloud service can monitor that connection and report when network latencies are consistently exceeding the threshold value.
