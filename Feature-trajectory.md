@@ -12,3 +12,19 @@ rSkybox is about "value" assurance.  We feel the value of an application from a 
 
 Unnamed Concept
 Some would call this quality.  But that's not correct (in our opinion). The focus of quality assurance is before an application is released -- the focus for rSkybox is after an application is released into the wild.  Quality is about eliminating defects, but many issues that impact "how well an app performs" are not defects at all or are not best described as a "defect".
+
+What rSkybox is
+* identifies there is a problem
+* informs the application team of the problem
+* helps debug and resolve the problem
+
+Identifies the Problem
+* (beta 1) rSkybox agent in mobile device identifies crashes and ALL other types of errors. All issues are identified. This could be a defect in the application code, using a deprecated feature of the mobile OS, a problem interfacing with an external service, bad data in the datastore, low memory on the mobile device, etc.
+
+Informs the Application Team of the Problem
+* (beta 1) same problem from multiple mobile devices are summarized into a single thread or incident.
+* (beta 1) a severity is automatically assigned by rSkybox. User can adjust sensitivity via user preferences.
+* 
+
+Helps Debug and Resolve the Problem
+* 
