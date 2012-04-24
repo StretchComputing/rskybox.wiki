@@ -1,4 +1,5 @@
 What rSkybox is NOT
+Just for absolute clarity, let me emphasize what rSkybox does NOT do.
 * rSkybox is not an analytics platform for measuring and reporting on user actions.
 * rSkybox is not a performance management platform for monitoring the performance of an application and it's various components
 * rSkybox is not a testing platform for doing QA of an application
