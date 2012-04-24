@@ -5,8 +5,10 @@ What rSkybox is NOT
 
 A KEY point of rSkybox is the focus is on the User's Perspective.  Many of the tools and services that fall into one of the categories mentioned in "what rSkybox is not" take a technical or developer's perspective of the application.  There is nothing wrong with that -- it just one of the things that makes rSkybox different.  EVERYTHING it monitors and reports on is from the user's perspective.
 
-rSkybox is about "value" assurance.  The value of an application can be sliced and diced in many ways, but we categorize it  into three key aspects:
+rSkybox is about "value" assurance.  We feel the value of an application from a user's perspective can be categorized into three key aspects:
 * what the app does -- features
 * how easy it is to do it -- usability
 * how well it does it  -- we feel this is an unnamed concept in the software industry -- it is the focus of rSkybox.
 
+Unnamed Concept
+Some would call this quality.  But that's not correct (in our opinion). The focus of quality assurance is before an application is released -- the focus for rSkybox is after an application is released into the wild.  Quality is about eliminating defects, but many issues that impact "how well an app performs" are not defects at all or are not best described as a "defect".
