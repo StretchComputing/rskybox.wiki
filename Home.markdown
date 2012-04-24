@@ -15,6 +15,7 @@
 * [[Neighborhood of Competition]]
 * [[Tag Lines]]
 * [[Description]] (used for OTCR project)
+* [[Feature Trajectory]] (also sent to the OTCR)
 
 ## Key Artifacts
 * [[Use Cases]]
