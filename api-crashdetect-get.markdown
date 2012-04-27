@@ -28,7 +28,7 @@ Must be a member of the application.
   "apiStatus"   : "<status message of request>",  // contains success indication or error message if API
                                                   // request fails
   "id"          : "<crash_detect_id>",            // exact same crash detect ID that was passed in via the URL
-  "number"      : "<number>",                     // crash detect number unique for the application
+  "incidentId"  : "<incident_id>",                // ID of the 'owning' incident
   "summary"     : "<summary_message>",            // summary message about the crash
   "date"        : "<detected_date>",              // date crash detect was detected. Returns ISO 8601
                                                   // format YYYY-MM-DDThh:mm:ss.fffZ
