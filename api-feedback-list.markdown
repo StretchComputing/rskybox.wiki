@@ -24,7 +24,7 @@ status:
 
 incidentId:
   Optional
-  Description: if specified, only feedback with a mathcing incident ID are returned
+  Description: if specified, only feedback with a matching incident ID are returned
   Default: no default. If not specified, then no incident filtering is done.
   Possible values: incident ID of 'owning' incident
 
