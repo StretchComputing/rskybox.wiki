@@ -28,7 +28,7 @@ Must be a member of the application.
   "apiStatus" : "<status message of request>",  // contains success indication or error message if API
                                                 // request fails
   "endUsers" : [ {
-    "id"          : "<end_user_id>",            // Assigned by rSkybox and used internally to identify the user
+    "id"          : "<end_user_id>",            // Assigned by rSkybox and used by API calls to identify the user
     "userId"      : "<end_user_id>",            // unique ID assigned by 3rd party app and passed in to rSkybox  
     "userName"    : "<user_name>",
     "application" : "<application>",
