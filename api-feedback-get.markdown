@@ -28,7 +28,7 @@ Must be a member of the application.
   "apiStatus"   : "<status message of request>",  // contains success indication or error message if API
                                                   // request fails
   "id"          : "<feedback_id>",                // exact same feedback ID that was passed in via the URL
-  "number"      : "<number>",                     // feedback number unique for the application
+  "incidentId"  : "<incident_id>",                // ID of the 'owning' incident
   "date"        : "<recorded_date>",              // date feedback was recorded. Returns ISO 8601 format
                                                   // YYYY-MM-DDThh:mm:ss.fffZ
   "userName"    : "<user_name>",                  // SNC user_name/login ID that provided the feedback
