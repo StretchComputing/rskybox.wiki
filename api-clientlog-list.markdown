@@ -46,7 +46,7 @@ Example: https://rskybox-stretchcom.appspot.com/rest/v1/clientLogs?status=archiv
                                                         // request fails
   "clientLogs" : [ {
     "id"              : "<client_log_id>",  // id assigned by app engine as a unique key
-    "number"          : "<number>",         // clientLog number unique for the application
+    "incidentId"      : "<incident_id>",    // ID of the 'owning' incident
     "logName"         : "<log_name>",       // unique name/label assigned to the log by the client application code
     "date"            : "<created_date>",   // ISO 8601 format YYYY-MM-DDThh:mm:ss.fffZ
     "summary"         : "<summary_message>",
