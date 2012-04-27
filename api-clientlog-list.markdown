@@ -19,10 +19,15 @@ Must be a member of the application.
 ```
 status:
   Optional
+  Description: if specified, returned list is filtered using the specified status
   Default: 'new'
   Possible values: [new, archived, all]
 
-incidentId: incident ID of 'owning' incident
+incidentId:
+  Optional
+  Description: if specified, returned list is filtered using the specified incident ID
+  Default: no default. If not specified, then no incident filtering is done.
+  Possible values: incident ID of 'owning' incident
 
 Example: https://rskybox-stretchcom.appspot.com/rest/v1/clientLogs?status=archived
 ```
