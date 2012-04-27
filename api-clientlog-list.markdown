@@ -19,7 +19,7 @@ Must be a member of the application.
 ```
 status:
   Optional
-  Description: if specified, returned list is filtered using the specified status
+  Description: if specified, only client logs with a matching incident ID are returned
   Default: 'new'
   Possible values: [new, archived, all]
 
