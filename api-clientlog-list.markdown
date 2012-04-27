@@ -22,6 +22,8 @@ status:
   Default: 'new'
   Possible values: [new, archived, all]
 
+incidentId: incident ID of 'owning' incident
+
 Example: https://rskybox-stretchcom.appspot.com/rest/v1/clientLogs?status=archived
 ```
 
