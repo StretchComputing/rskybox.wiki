@@ -25,7 +25,7 @@ status:
 
 incidentId:
   Optional
-  Description: if specified, returned list is filtered using the specified incident ID
+  Description: if specified, only crash detects with a matching incident ID are returned
   Default: no default. If not specified, then no incident filtering is done.
   Possible values: incident ID of 'owning' incident
 
