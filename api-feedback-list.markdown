@@ -45,7 +45,7 @@ Example: https://mobile-pulse.appspot.com/rest/feedback?status=archived
                                                 // request fails
   "feedback" : [ {
     "id"          : "<feedback_id>",
-    "number"      : "<number>",                 // feedback number unique for the application
+    "incidentId"  : "<incident_id>",            // ID of the 'owning' incident
     "date"        : "<recorded_date>",
     "userName"    : "<user_name>",
     "instanceUrl" : "<instance_url>",
