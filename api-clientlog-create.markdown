@@ -28,14 +28,14 @@ No restrictions.
   "incidentId"     : "<incident_id>",        // Optional. Client specifies incident ID if it is already known to the
                                              // client. Clients can track incidents associated to a logName.
   "summary"        : "<summary_message>",    // Optional. Summary of the crash. OS version and other context.
-  "logLevel"       : "<log_level>",          // Log level. Possible values: [debug, info, error, exception].
+  "logLevel"       : "<log_level>",          // Log level. Possible values: [debug, info, warning, error].
                                              // Default is 'error'.
   "logName"        : "<log_name>",           // Required. Unique log name assigned by client app code. Used to
                                              // thread log messages together and enable/disable log entry points.
   "message"        : "<message>",            // log message
   "stackBackTrace" : ["part1", "part2", ...] // stack back trace where each 'part' of the stack is passed in
                                              // as a string.
-  "userName"       : "<user_name>",          // User name of user providing feedback.
+  "userName"       : "<user_name>",          // Unique identifier of the end user of the 3rd party app (e.g. rTeam user)
   "instanceUrl"    : "<instance_url>",       // ServiceNow instance URL that user was logged into when they
                                              // provided feedback.
   "date"           : "<created_date>",       // Optional.  If provided, use ISO 8601 format YYYY-MM-DDThh:mm:ss.fffZ
