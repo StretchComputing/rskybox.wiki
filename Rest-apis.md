@@ -33,7 +33,7 @@
 * [List](api-clientlog-list)
 * [Get](api-clientlog-get)
 * [Update](api-clientlog-update)
-* [Remote Control](api-clientlog-remote-control) *deprecated
+* [Remote Control](api-clientlog-remote-control) **deprecated
 
 ### Incident API
 * [Create](api-incident-create)
