@@ -15,21 +15,21 @@
 * [Delete](api-appmember-delete)
 
 ### Crash Detect API
-* [Create](api-crashdetect-create)
+* [Create](api-crashdetect-create) (agent)
 * [List](api-crashdetect-list)
 * [Get](api-crashdetect-get)
 * [Update](api-crashdetect-update)
 * [Get Stack Data URL](api-crashdetect-stack_data_url)
 
 ### Feedback API
-* [Create](api-feedback-create)
+* [Create](api-feedback-create) (agent)
 * [List](api-feedback-list)
 * [Get](api-feedback-get)
 * [Update](api-feedback-update)
 * [Get Audio URL](api-feedback-audio_url)
 
 ### Client Log API
-* [Create](api-clientlog-create)
+* [Create](api-clientlog-create) (agent)
 * [List](api-clientlog-list)
 * [Get](api-clientlog-get)
 * [Update](api-clientlog-update)
@@ -54,7 +54,7 @@
 * [Delete](api-user-delete)
 
 ### End User API
-* [Create](api-end-user-create)
+* [Create](api-end-user-create) (agent)
 * [List](api-end-user-list)
 * [Get](api-end-user-get)
 * [Update](api-end-user-update)
