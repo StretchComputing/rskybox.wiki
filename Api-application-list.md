@@ -39,7 +39,10 @@ TODO: add a created date range
     "name"          : "<unique_application_name>",
     "version"       : "<current_application_version>",
     "date"          : "<created_date>",
-    "role"          : "<current_user_role>"
+    "role"          : "<current_user_role>",
+    "numberOfOpenLogs"     : "<number_of_open_logs>",      // number of open logs. Does include those in stealth mode.
+    "numberOfOpenCrashes"  : "<number_of_open_crashes>",   // number of open crashes. Does include those in stealth mode.
+    "numberOfOpenFeedback" : "<number_of_open_feedback>"   // number of open feedback. Does include those in stealth mode.
   }, ...]
 }
 
