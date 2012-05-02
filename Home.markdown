@@ -1,6 +1,7 @@
 ## Getting Started
 * [[Project Setup]]
 * [[TODO List]]
+* [[Project Checklists]]
 
 ## Design
 * [[Notes]]
