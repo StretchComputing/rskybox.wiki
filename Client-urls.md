@@ -23,10 +23,10 @@ Applications:  '' or /
 
 Application:  #application?appId=<applicationId>
 
-Logs:  #logs?appId=<applicationId>
+Log Incidents:  #iLogs?appId=<applicationId>
     status=<archived | new>
 
-Log:  #log?id=<logId>&appId=<applicationId>
+Log Incident:  #iLog?id=<logIncidentId>&appId=<applicationId>
 
 Crashes:  #crashes?appId=<applicationId>
     status=<archived | new>
