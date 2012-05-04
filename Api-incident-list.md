@@ -58,6 +58,7 @@ Example: /rest/v1/incidents?status=closed&tag=log
     "summary"        : "<summary_message>",
     "message"        : "<message>",
     "appId"          : "<application_id>",   // will always be the same as the application_id specified in URL
+    "mode"           : "<mode>"              // remote control mode. Possible values: [active, inactive]
   }, ...]
 }
 
