@@ -27,7 +27,8 @@ No restriction.
 {
   "userId"      : "<user_id>",        // Required. Unique ID for user that does not change over time.
   "userName"    : "<user_name>",      // Optional. User name of end user. Does not need to be unique or same over time. 
-                                      // like authentication token, email address, etc.
+                                      // No defined format but suggested to include a combination of the following 
+                                      // fields if present: first name, last name, emailAddress, phoneNumber 
   "application" : "<application>",    // Required. The application name that is being by the end user.
   "version"     : "<version>",        // Required. Application version number that is currently being used by
                                       // the end user.
@@ -51,4 +52,3 @@ No restriction.
 322  USER_ID_IS_REQUIRED
 605  APPLICATION_NOT_FOUND
 ```
-
