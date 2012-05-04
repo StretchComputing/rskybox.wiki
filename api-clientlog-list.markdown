@@ -50,7 +50,8 @@ Example: https://rskybox-stretchcom.appspot.com/rest/v1/clientLogs?status=archiv
     "logName"         : "<log_name>",       // unique name/label assigned to the log by the client application code
     "date"            : "<created_date>",   // ISO 8601 format YYYY-MM-DDThh:mm:ss.fffZ
     "summary"         : "<summary_message>",
-    "userName"        : "<user_name>",
+    "userId"      : "<user_id>,             // unique user identifier
+    "userName"    : "<user_name>",          // user name potential combo of first and last name, phone, email
     "instanceUrl"     : "<instance_url>",
     "logLevel"        : "<log_level>",
     "message"         : "<message>",
