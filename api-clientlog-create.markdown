@@ -35,7 +35,10 @@ No restrictions.
   "message"        : "<message>",            // log message
   "stackBackTrace" : ["part1", "part2", ...] // stack back trace where each 'part' of the stack is passed in
                                              // as a string.
-  "userName"       : "<user_name>",          // Unique identifier of the end user of the 3rd party app (e.g. rTeam user)
+  "userId"      : "<user_id>",               // Required. Unique ID for user that does not change over time.
+  "userName"    : "<user_name>",             // Optional. User name of end user. Does not need to be unique or same over time.
+                                             // No defined format but suggested to include a combination of the following 
+                                             // fields if present: first name, last name, emailAddress, phoneNumber 
   "instanceUrl"    : "<instance_url>",       // ServiceNow instance URL that user was logged into when they
                                              // provided feedback.
   "date"           : "<created_date>",       // Optional.  If provided, use ISO 8601 format YYYY-MM-DDThh:mm:ss.fffZ
