@@ -27,7 +27,10 @@ No restrictions.
 {
   "incidentId": "<incident_id>",      // Optional. Client specifies incident ID if it is already known to the client.
   "voice"       : "<voice_message>",  // Base64 encoded voice message.
-  "userName"    : "<user_name>",      // User name of user providing feedback.
+  "userId"      : "<user_id>",        // Required. Unique ID for user that does not change over time.
+  "userName"    : "<user_name>",      // Optional. User name of end user. Does not need to be unique or same over time.
+                                      // No defined format but suggested to include a combination of the following 
+                                      // fields if present: first name, last name, emailAddress, phoneNumber 
   "date"        : "<recorded_date>",  // Date feedback was provided. Must be in ISO 8601 format YYYY-MM-DDThh:mm:ss.fffZ
                                       // For backward compatibility, also support  YYYY-MM-DD kk:mm (24 hr clock).
   "instanceUrl" : "<instance_url>",   // ServiceNow instance URL that user was logged into when they
