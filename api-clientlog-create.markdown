@@ -35,7 +35,7 @@ No restrictions.
   "message"        : "<message>",            // log message
   "stackBackTrace" : ["part1", "part2", ...] // stack back trace where each 'part' of the stack is passed in
                                              // as a string.
-  "userId"      : "<user_id>",               // Required. Unique ID for user that does not change over time.
+  "userId"      : "<user_id>",               // Optional. Unique ID for user that does not change over time.
   "userName"    : "<user_name>",             // Optional. User name of end user. Does not need to be unique or same over time.
                                              // No defined format but suggested to include a combination of the following 
                                              // fields if present: first name, last name, emailAddress, phoneNumber 
