@@ -31,7 +31,8 @@ Must be a member of the application.
   "incidentId"  : "<incident_id>",                // ID of the 'owning' incident
   "date"        : "<recorded_date>",              // date feedback was recorded. Returns ISO 8601 format
                                                   // YYYY-MM-DDThh:mm:ss.fffZ
-  "userName"    : "<user_name>",                  // SNC user_name/login ID that provided the feedback
+  "userId"      : "<user_id>,                     // unique user identifier
+  "userName"    : "<user_name>",                  // user name potential combo of first and last name, phone, email
   "instanceUrl" : "<instance_url>",               // SNC instance URL the user was connected to when they
                                                   // provided the feedback
   "status"      : "<status>",                     // Status of feedback. Options: [new, archived]
