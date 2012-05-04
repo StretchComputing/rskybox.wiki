@@ -49,6 +49,7 @@ Example: https://tr-sandbox.appspot.com/rest/crashDetects?status#archived
     "incidentId"  : "<incident_id>",                // ID of the 'owning' incident
     "summary"     : "<summary_message>",
     "date"        : "<detected_date>",
+    "userId"      : "<user_id>,
     "userName"    : "<user_name>",
     "instanceUrl" : "<instance_url>",
     "status"      : "<status>",
