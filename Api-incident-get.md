@@ -43,6 +43,7 @@ Must be a member of the application.
   "summary"        : "<summary_message>",
   "message"        : "<message>",
   "appId"          : "<application_id>",     // will always be the same as the application_id specified in URL
+  "mode"           : "<mode>"                // remote control mode. Possible values: [active, inactive]
 }
 
 // Fields only returned if they have been set. So if a field has never been set, neither the 'label' nor
