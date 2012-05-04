@@ -32,7 +32,8 @@ Must be a member of the application.
   "summary"     : "<summary_message>",            // summary message about the crash
   "date"        : "<detected_date>",              // date crash detect was detected. Returns ISO 8601
                                                   // format YYYY-MM-DDThh:mm:ss.fffZ
-  "userName"    : "<user_name>",                  // Monitored app user_name/login ID that provided the feedback
+  "userId"      : "<user_id>,                     // unique user identifier
+  "userName"    : "<user_name>",                  // user name potential combo of first and last name, phone, email
   "instanceUrl" : "<instance_url>",               // Monitored app instance URL the user was connected to when they
                                                   // provided the feedback
   "status"      : "<status>",                     // Status of crash detect. Options: [new, archived]
