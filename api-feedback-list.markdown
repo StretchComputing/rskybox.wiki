@@ -47,7 +47,8 @@ Example: https://mobile-pulse.appspot.com/rest/feedback?status=archived
     "id"          : "<feedback_id>",
     "incidentId"  : "<incident_id>",            // ID of the 'owning' incident
     "date"        : "<recorded_date>",
-    "userName"    : "<user_name>",
+    "userId"      : "<user_id>,                 // unique user identifier
+    "userName"    : "<user_name>",              // user name potential combo of first and last name, phone, email
     "instanceUrl" : "<instance_url>",
     "status"      : "<status>",
     "appId"       : "<application_id>",        // will always be the same as the application_id specified in URL
