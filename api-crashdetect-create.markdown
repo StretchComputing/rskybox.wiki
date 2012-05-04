@@ -28,7 +28,7 @@ No restrictions.
 {
 "incidentId": "<incident_id>",     // Optional. Client specifies incident ID if it is already known to the client.
 "summary"   : "<summary_message>", // Optional. Summary of the crash.
-"userId"      : "<user_id>",       // Required. Unique ID for user that does not change over time.
+"userId"      : "<user_id>",       // Optional. Unique ID for user that does not change over time.
 "userName"    : "<user_name>",     // Optional. User name of end user. Does not need to be unique or same over time.
                                    // No defined format but suggested to include a combination of the following 
                                    // fields if present: first name, last name, emailAddress, phoneNumber 
