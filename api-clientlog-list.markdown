@@ -57,6 +57,11 @@ Example: https://rskybox-stretchcom.appspot.com/rest/v1/clientLogs?status=archiv
     "message"         : "<message>",
     "stackBackTrace"  : ["part1", "part2", ...],
     "status"          : "<status>",
+    "appActions"  : [ {                       // FIFO queue of application actions with the most recent on the top
+      "description" : "<description>",        // description of the action.
+      "timestamp"   : "<timestamp>",          // timestamp when action taken. Format: YYYY-MM-DDThh:mm:ss.fffZ
+      "duration"    : "<duration>",           // milli-seconds since last action. If first action, then -1.
+   }, ...]
     "appId"           : "<application_id>", // will always be the same as the application_id specified in URL
   }, ...]
 }
