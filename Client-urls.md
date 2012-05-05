@@ -28,15 +28,15 @@ Log Incidents:  #iLogs?appId=<applicationId>
 
 Log Incident:  #iLog?id=<logIncidentId>&appId=<applicationId>
 
-Crashes:  #crashes?appId=<applicationId>
+Crashes:  #iCrashes?appId=<applicationId>
     status=<archived | new>
 
-Crash:  #crash?id=<crashId>&appId=<applicationId>
+Crash:  #iCrash?id=<crashIncidentId>&appId=<applicationId>
 
-Feedback List:  #feedbackList?appId=<applicationId>
+Feedback List:  #iFeedbackList?appId=<applicationId>
     status=<archived | new>
 
-Feedback:  #feedback?id=<feedbackId>&appId=<applicationId>
+Feedback:  #iFeedback?id=<iFeedbackIncidentId>&appId=<applicationId>
 
 Members:  #members?appId=<applicationId>
 
