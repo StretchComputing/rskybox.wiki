@@ -19,7 +19,7 @@ Must be a member of the application.
 ```
 includeEvents:
   Optional
-  Description: if true, the events associated with this incident are also returned
+  Description: if true, the list of events associated with this incident are also returned
   Default: false
   Possible values: [true, false]
 
