@@ -15,6 +15,17 @@ Yes
 ### Authorization
 Must be a member of the application.
 
+### Parameters
+```
+includeEvents:
+  Optional
+  Description: if true, the events associated with this incident are also returned
+  Default: false
+  Possible values: [true, false]
+
+Example: /rest/v1/applications/<applicationId>/incidents/<incidentId>?includeEvents#true
+```
+
 ### Returns
 ```
 200  Success
