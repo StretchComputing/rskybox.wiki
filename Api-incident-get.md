@@ -52,7 +52,12 @@ Example: /rest/v1/applications/<applicationId>/incidents/<incidentId>?includeEve
   "summary"        : "<summary_message>",
   "message"        : "<message>",
   "appId"          : "<application_id>",     // will always be the same as the application_id specified in URL
-  "mode"           : "<mode>"                // remote control mode. Possible values: [active, inactive]
+  "mode"           : "<mode>",               // remote control mode. Possible values: [active, inactive]
+  "events" : {                               // only returned if includeEvents paramater is true
+     "logs"     :  [{log1}, {log2}, ...],         // see List Logs API for details of log fields returned
+     "crashes"  :  [{crash1}, {crash2}, ...],     // see List Crashes API for details of crash fields returned
+     "feedback" :  [{feedback1}, {feedback2} ...] // see List Feedback API for details of feedback fields returned
+   }
 }
 
 // Fields only returned if they have been set. So if a field has never been set, neither the 'label' nor
