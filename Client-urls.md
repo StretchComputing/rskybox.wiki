@@ -23,20 +23,20 @@ Applications:  '' or /
 
 Application:  #application?appId=<applicationId>
 
-Log Incidents:  #iLogs?appId=<applicationId>
+Log Incidents:  #logs?appId=<applicationId>
     status=<archived | new>
 
-Log Incident:  #iLog?id=<logIncidentId>&appId=<applicationId>
+Log Incident:  #log?id=<logIncidentId>&appId=<applicationId>
 
-Crashes:  #iCrashes?appId=<applicationId>
+Crashes:  #crashes?appId=<applicationId>
     status=<archived | new>
 
-Crash:  #iCrash?id=<crashIncidentId>&appId=<applicationId>
+Crash:  #crash?id=<crashIncidentId>&appId=<applicationId>
 
-Feedback List:  #iFeedbackList?appId=<applicationId>
+Feedback List:  #feedbackList?appId=<applicationId>
     status=<archived | new>
 
-Feedback:  #iFeedback?id=<iFeedbackIncidentId>&appId=<applicationId>
+Feedback:  #feedback?id=<iFeedbackIncidentId>&appId=<applicationId>
 
 Members:  #members?appId=<applicationId>
 
