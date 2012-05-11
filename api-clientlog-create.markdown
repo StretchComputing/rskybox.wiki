@@ -28,7 +28,7 @@ No restrictions.
   "incidentId"     : "<incident_id>",        // Optional. Client specifies incident ID if it is already known to the
                                              // client. Clients can track incidents associated to a logName.
   "summary"        : "<summary_message>",    // Optional. Summary of the crash. OS version and other context.
-  "logLevel"       : "<log_level>",          // Log level. Possible values: [debug, info, warning, error].
+  "logLevel"       : "<log_level>",          // Log level. Possible values: [debug, info, warn, error].
                                              // Default is 'error'.
   "logName"        : "<log_name>",           // Required. Unique log name assigned by client app code. Used to
                                              // thread log messages together and enable/disable log entry points.
