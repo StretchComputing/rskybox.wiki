@@ -30,7 +30,7 @@ tag:
 pageSize:
   Optional
   Default: 25
-  Possible values: 0 < pageSize < 1000
+  Possible values: 0 < pageSize <= 1000
 
 cursor:
   Should not be specified for first page, and must be specified for all the following pages. If not present,
