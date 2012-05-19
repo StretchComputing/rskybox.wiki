@@ -27,6 +27,16 @@ tag:
   Default: no default
   Possible values: [crash, log, feedback]
 
+pageSize:
+  Optional
+  Default: 25
+  Possible values: 0 < pageSize < 1000
+
+cursor:
+  Should not be specified for first page, and must be specified for all the following pages
+  Default: NA
+  Possible values: must match exactly the cursor returned by the server in the previous call to this API
+
 Example: /rest/v1/incidents?status=closed&tag=log
 ```
 
