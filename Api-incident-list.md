@@ -33,7 +33,8 @@ pageSize:
   Possible values: 0 < pageSize < 1000
 
 cursor:
-  Should not be specified for first page, and must be specified for all the following pages
+  Should not be specified for first page, and must be specified for all the following pages. If not present,
+    then assumes this is the request for the 'first' page.
   Default: NA
   Possible values: must match exactly the cursor returned by the server in the previous call to this API
 
