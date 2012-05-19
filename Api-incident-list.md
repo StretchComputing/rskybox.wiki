@@ -52,6 +52,8 @@ Example: /rest/v1/incidents?status=closed&tag=log
 {
   "apiStatus"         : "<status message of request>",  // contains success indication or error message if API
                                                         // request fails
+  "cursor"            : "<cursor_value>",    // opaque cursor value. Used in followup API calls to do
+                                             // pagination.       
   "incidents" : [ {
     "id"             : "<incident_id>",      // unique ID of incident
     "number"         : "<number>",           // incident number unique for the application
