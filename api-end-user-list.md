@@ -15,6 +15,24 @@ Yes
 ### Authorization
 Must be a member of the application.
 
+### Parameters
+```
+pageSize:
+  Optional
+  Default: 25
+  Possible values: 0 < pageSize <= 1000
+
+cursor:
+  Should not be specified for first page, and must be specified for all the following pages. If not present,
+    then assumes this is the request for the 'first' page. NOTE: when doing pagination with the cursor, the
+    the 'status' and 'tag' fields must remain the same during the series of calls. 'pageSize' can be modified
+    for each page retrieved.
+  Default: NA
+  Possible values: must match exactly the cursor returned by the server in the previous call to this API
+
+Example: /rest/v1/applications/<applicationId>/endUsers?pageSize=10
+```
+
 ### Returns
 ```
 200  Success
@@ -48,6 +66,6 @@ Must be a member of the application.
 100  SUCCESS
 203  USER_NOT_AUTHORIZED_FOR_APPLICATION
 305  APPLICATION_ID_REQUIRED
+425  INVALID_PAGE_SIZE_PARAMETER
 605  APPLICATION_NOT_FOUND
 ```
-
