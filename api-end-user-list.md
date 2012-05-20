@@ -45,6 +45,8 @@ Example: /rest/v1/applications/<applicationId>/endUsers?pageSize=10
 {
   "apiStatus" : "<status message of request>",  // contains success indication or error message if API
                                                 // request fails
+  "cursor"    : "<cursor_value>",               // opaque cursor value. Used in next API call to do
+                                                // pagination.
   "endUsers" : [ {
     "id"          : "<end_user_id>",            // Assigned by rSkybox and used by API calls to identify the user
     "userId"      : "<end_user_id>",            // unique ID assigned by 3rd party app and passed in to rSkybox  
