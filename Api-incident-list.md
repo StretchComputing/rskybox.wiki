@@ -34,7 +34,9 @@ pageSize:
 
 cursor:
   Should not be specified for first page, and must be specified for all the following pages. If not present,
-    then assumes this is the request for the 'first' page.
+    then assumes this is the request for the 'first' page. NOTE: when doing pagination with the cursor, the
+    the 'status' and 'tag' fields must remain the same during the series of calls. 'pageSize' can be modified
+    for each page retrieved.
   Default: NA
   Possible values: must match exactly the cursor returned by the server in the previous call to this API
 
