@@ -33,6 +33,7 @@ Must be a member of the application.
                                                   // format YYYY-MM-DDThh:mm:ss.fffZ
   "role"        : "<current_user_role>",          // possible values: ['owner', 'manager', 'member']
   "token"       : "<token>",                      // application token
+  "authHeader"  : "<authorization_header>",       // the complete HTTP authorization header field
   "numberOfOpenLogs"     : "<number_of_open_logs>",      // number of open logs. Does include those in stealth mode.
   "numberOfOpenCrashes"  : "<number_of_open_crashes>",   // number of open crashes. Does include those in stealth mode.
   "numberOfOpenFeedback" : "<number_of_open_feedback>"   // number of open feedback. Does include those in stealth mode.
