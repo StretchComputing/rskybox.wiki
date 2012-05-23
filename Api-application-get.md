@@ -33,10 +33,12 @@ Must be a member of the application.
                                                   // format YYYY-MM-DDThh:mm:ss.fffZ
   "role"        : "<current_user_role>",          // possible values: ['owner', 'manager', 'member']
   "token"       : "<token>",                      // application token
-  "authHeader"  : "<authorization_header>",       // the complete HTTP authorization header field
-  "numberOfOpenLogs"     : "<number_of_open_logs>",      // number of open logs. Does include those in stealth mode.
-  "numberOfOpenCrashes"  : "<number_of_open_crashes>",   // number of open crashes. Does include those in stealth mode.
-  "numberOfOpenFeedback" : "<number_of_open_feedback>"   // number of open feedback. Does include those in stealth mode.
+  "authHeader"  : "<authorization_header>",  // Pre-built HTTP authorization header with format:
+                                             // Basic rSkyboxLogin:<token_value>
+                                             // "rSkyboxLogin:<token_value>" portion is already Base64 encoded            
+ "numberOfOpenLogs"     : "<number_of_open_logs>",    // number of open logs. Does include those in stealth mode.
+ "numberOfOpenCrashes"  : "<number_of_open_crashes>",   // number of open crashes. Does include those in stealth mode.
+ "numberOfOpenFeedback" : "<number_of_open_feedback>"   // number of open feedback. Does include those in stealth mode.
 }
 // Fields only returned if they have been set. So if a field has never been set, neither the 'label' nor
 // 'value' are returned in the JSON object.
