@@ -36,7 +36,10 @@ TODO: add a created date range
   "applications"  : [ {
     "id"            : "<application_id>",
     "token"         : "<application_token>",
-    "authHeader"    : "<authorization_header>",     // the complete HTTP authorization header field
+    "authHeader"    : "<authorization_header>",  // Pre-built HTTP authorization header with format:
+                                                 // Basic rSkyboxLogin:<token_value>
+                                                 // "rSkyboxLogin:<token_value>" portion is already Base64 encoded
+    "authHeader"    : "<authorization_header>",  // the complete HTTP authorization header field
     "name"          : "<unique_application_name>",
     "version"       : "<current_application_version>",
     "date"          : "<created_date>",
