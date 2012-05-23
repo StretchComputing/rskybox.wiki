@@ -14,8 +14,9 @@ Yes
 
 ### Authorization
 ```
-* User must be owner of the application to create a manager.
-* User must be a manager of the application to create a member.
+* User must be manager to:
+  - create another manager.
+  - create a member.
 ```
 
 ### Returns
