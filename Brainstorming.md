@@ -107,6 +107,8 @@
 1. **Full Blown Issue Tracking**
   * rSkybox has full blown, integrated issue tracking
   * it's 'rethink' of issue tracking considering: social, modern interfaces and disperse teams
+  * of course, an issue is created with the full context of an incident -- do data entry needed
+  * in fact, I'm not sure if there is a differentiation of types of incidents. Some incidents would leverage the additional features of full issue tracking, but everything is 'tracked' at some level
   * Activity Stream is the main interface
   * team members vote on severity with equal weight
   * replies bring issue to top of stream
