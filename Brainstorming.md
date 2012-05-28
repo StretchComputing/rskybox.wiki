@@ -106,7 +106,7 @@
   * Could capture many (500+) app actions for use in analysis or as needed for detailed debugging.
 1. **Full Blown Issue Tracking**
   * rSkybox has full blown, integrated issue tracking
-  * it's 'rethink' of issue tracking considering modern interfaces and disperse teams
+  * it's 'rethink' of issue tracking considering: social, modern interfaces and disperse teams
   * Activity Stream is the main interface
   * team members vote on severity with equal weight
   * replies bring issue to top of stream
