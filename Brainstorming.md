@@ -110,5 +110,5 @@
   * Activity Stream is the main interface
   * team members vote on severity with equal weight
   * replies bring issue to top of stream
-  * filters: none | assigned to|
+  * filters: none | assigned to |
   * sorting: updated date | severity
