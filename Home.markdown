@@ -11,7 +11,7 @@
 * [[Incidents]]
 * [[Smart Logs]]
 
-## Business Plan
+## Business Model
 * [[Minimum Viable Product]]
 * [[Neighborhood of Competition]]
 * [[Tag Lines]]
