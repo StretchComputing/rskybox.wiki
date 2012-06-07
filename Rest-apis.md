@@ -44,6 +44,7 @@
 
 ### User API
 * [Create](api-user-create)
+* [Create Demo](api-user-create-demo)
 * [Request Confirmation Code](api-request-confirmation-code)
 * [Get Token](api-user-get-token)
 * [Confirm](api-user-confirm)
