@@ -1,5 +1,5 @@
 ### Description
-Create a new demo user.
+Create a new demo user. Used by the iOS rSkybox demo app.
 
 ### Resource URI
 ```
