@@ -70,4 +70,4 @@
 
 ### Packet API
 * [Create](api-packet-create)
-* [Get List](api-packet-get)
+* [List](api-packet-list)
