@@ -33,6 +33,7 @@ Must be a member of the application.
 {
   "apiStatus"  : "<status message of request>",  // contains success indication or error message if API request fails
   "id"         : "<stream_id>",                  // web safe ID of new stream
+  "created"    : "<boolean>",                    // True if stream just created, false if the stream was joined.
 }
 ```
 
