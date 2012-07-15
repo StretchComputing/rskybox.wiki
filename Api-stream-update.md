@@ -25,7 +25,7 @@ Must be a member of the application.
 ### JSON Input
 ```
 {
-  "status" : "<status>",  // Status of client log. Options: [new, archived]
+  "status" : "<status>",  // Status of client log. Options: [init, open, closed]
 }
 ```
 
@@ -42,8 +42,6 @@ Must be a member of the application.
 100  SUCCESS
 201  INVALID_STATUS
 203  USER_NOT_AUTHORIZED_FOR_APPLICATION
-302  CLIENT_LOG_ID_REQUIRED
-305  APPLICATION_ID_REQUIRED
-603  CLIENT_LOG_NOT_FOUND
-605  APPLICATION_NOT_FOUND
+XXX  STREAM_ID_REQUIRED
+YYY  STREAM_NOT_FOUND
 ```
