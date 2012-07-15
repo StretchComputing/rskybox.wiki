@@ -10,6 +10,7 @@
 * [[Architecture]]
 * [[Incidents]]
 * [[Smart Logs]]
+* [[Live Debug]]
 
 ## Business Model
 * [[Minimum Viable Product]]
