@@ -3,7 +3,7 @@ Get a list of packets sorted in 'date' descending order.
 
 ### Resource URI
 ```
-/rest/v1/streams/<streamId>/packets
+/rest/v1/applications/<applicationId>/streams/<streamId>/packets
 ```
 
 ### Method
@@ -46,5 +46,7 @@ None
 ```
 100  SUCCESS
 203  USER_NOT_AUTHORIZED_FOR_APPLICATION
+305  APPLICATION_ID_REQUIRED
+605  APPLICATION_NOT_FOUND
 XXX  STREAM_NOT_FOUND
 ```
