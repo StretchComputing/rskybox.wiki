@@ -3,7 +3,7 @@ Create a stream.
 
 ### Resource URI
 ```
-/rest/v1/streams
+/rest/v1/applications/<applicationId>/streams
 ```
 
 ### Method
@@ -39,5 +39,7 @@ Must be a member of the application.
 ### apiStatus Values
 ```
 100  SUCCESS
-XXX  End User not found
+305  APPLICATION_ID_REQUIRED
+XXX  END_USER_NOT_FOUND
+605  APPLICATION_NOT_FOUND
 ```
