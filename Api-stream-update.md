@@ -25,7 +25,7 @@ Must be a member of the application.
 ### JSON Input
 ```
 {
-  "status" : "<status>",  // Status of client log. Options: [init, open, closed]
+  "status" : "<status>",  // Requested new status of stream. Options: [closed]. Can only be used to close stream.
 }
 ```
 
