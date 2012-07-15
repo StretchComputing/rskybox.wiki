@@ -16,6 +16,5 @@
 7. member's rSkybox client polls every seven seconds via Get Packet List API. All pending packets are returned and then deleted from memcache. Stream status is also returned since stream may terminate at any time. Packet count is decremented as appropriate.
 
 ### Alternate Flows
-A. if packet count on server exceeds 60, rSkybox auto terminates the stream.
-B. if packet count idle for X minutes, rSkybox auto terminates the stream.
-8. 
+* if packet count on server exceeds 60, rSkybox auto terminates the stream.
+* if packet count idle for X minutes, rSkybox auto terminates the stream.
