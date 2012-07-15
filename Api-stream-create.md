@@ -24,7 +24,7 @@ Must be a member of the application.
 ### JSON Input
 ```
 {
-  "endUserEmailAddress"     : "<email_address>",      // Email address of end user.
+  "name"     : "<name>",      // Stream name.
 }
 ```
 
@@ -40,6 +40,6 @@ Must be a member of the application.
 ```
 100  SUCCESS
 305  APPLICATION_ID_REQUIRED
-XXX  END_USER_NOT_FOUND
+426  STREAM_NAME_ALREADY_USED
 605  APPLICATION_NOT_FOUND
 ```
