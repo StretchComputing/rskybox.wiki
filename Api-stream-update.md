@@ -3,7 +3,7 @@ Update specified stream. Only field that currently can be updated is 'status'.
 
 ### Resource URI
 ```
-/rest/v1/streams/<streamId>
+/rest/v1/applications/<applicationId>/streams/<streamId>
 ```
 
 ### Method
@@ -42,6 +42,8 @@ Must be a member of the application.
 100  SUCCESS
 201  INVALID_STATUS
 203  USER_NOT_AUTHORIZED_FOR_APPLICATION
+305  APPLICATION_ID_REQUIRED
+605  APPLICATION_NOT_FOUND
 XXX  STREAM_ID_REQUIRED
 YYY  STREAM_NOT_FOUND
 ```
