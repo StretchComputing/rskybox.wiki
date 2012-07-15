@@ -3,7 +3,7 @@ Create a packet.
 
 ### Resource URI
 ```
-/rest/v1/streams/<streamId>/packets
+/rest/v1/applications/<applicationId>/streams/<streamId>/packets
 ```
 
 ### Method
@@ -40,5 +40,7 @@ Must be a valid application.
 ### apiStatus Values
 ```
 100  SUCCESS
+305  APPLICATION_ID_REQUIRED
+605  APPLICATION_NOT_FOUND
 XXX  STREAM_NOT_FOUND
 ```
