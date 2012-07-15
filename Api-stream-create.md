@@ -1,5 +1,5 @@
 ### Description
-Create a stream.
+Create a stream. If stream by this name already exits, then the existing stream is joined.
 
 ### Resource URI
 ```
@@ -40,6 +40,5 @@ Must be a member of the application.
 ```
 100  SUCCESS
 305  APPLICATION_ID_REQUIRED
-426  STREAM_NAME_ALREADY_USED
 605  APPLICATION_NOT_FOUND
 ```
