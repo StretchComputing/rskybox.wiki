@@ -13,7 +13,7 @@ HTTPS POST
 Yes.
 
 ### Authorization
-Must be an active member.
+Must be a member of the application.
 
 ### Returns
 ```
