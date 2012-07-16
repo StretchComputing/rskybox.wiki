@@ -1,5 +1,5 @@
 ### Description
-Create a stream. If stream by this name already exits, then the existing stream is joined. This removes an ordering dependency so that either the member or the endUser can create the stream and the second one in will just join the stream. If the stream has already been joined by both an endUser and member (status is complete), then an error is returned.
+Create a stream. If stream by this name already exits and status in init, then the existing stream is joined. This removes an ordering dependency so that either the member or the endUser can create the stream and the second one in will just join the stream. If the stream has already been joined by both an endUser and member (status is complete), then an error is returned.
 
 ### Resource URI
 ```
