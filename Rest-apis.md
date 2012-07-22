@@ -65,6 +65,7 @@
 
 ### Stream API
 * [Create](api-stream-create)
+* [List](api-stream-list)
 * [Get](api-stream-get)
 * [Update](api-stream-update)
 
