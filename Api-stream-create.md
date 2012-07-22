@@ -1,5 +1,5 @@
 ### Description
-Create a stream. If stream by this name already exits and status in init, then the existing stream is joined. This removes an ordering dependency so that either the member or the endUser can create the stream and the second one in will just join the stream. If the stream has already been joined by both an endUser and member (status is complete), then an error is returned.
+Create a stream. If stream by this name already exits and status in init, then the existing stream is joined is requested "spot" is still opened. This removes an ordering dependency so that either the member or the endUser can create the stream and the second one in will just join the stream. If endUser making request, "spot" opened if stream has no endUser yet. If member making the request, "spot" opened if stream has no member yet.
 
 ### Resource URI
 ```
@@ -25,6 +25,8 @@ Must be a member of the application.
 ```
 {
   "name"     : "<name>",      // Stream name.
+  "userId"   : "<user_id>",   // Required if called by endUser. Unique ID for user that does not change over time.
+  "memberId" : "<user_id>",   // Required if called by member.
 }
 ```
 
@@ -41,6 +43,10 @@ Must be a member of the application.
 ```
 100  SUCCESS
 305  APPLICATION_ID_REQUIRED
-426  STREAM_NAME_ALREADY_USED
+324  EITHER_USER_ID_OR_MEMBER_ID_IS_REQUIRED
+427  STREAM_ALREADY_HAS_END_USER
+428  STREAM_ALREADY_HAS_MEMBER
 605  APPLICATION_NOT_FOUND
+
+
 ```
