@@ -57,7 +57,9 @@ Example: /rest/v1/applications/<applicationId>/incidents/<incidentId>?includeEve
      "crashes"  :  [{crash1}, {crash2}, ...],     // see List Crashes API for details of crash fields returned
      "logs"     :  [{log1}, {log2}, ...],         // see List Logs API for details of log fields returned
      "feedback" :  [{feedback1}, {feedback2} ...] // see List Feedback API for details of feedback fields returned
-   }
+   },
+  "issueTrackingLink" : "<url_of_link>",   // only specified if issue previously created in in issue
+                                           // tracking service.
 }
 
 // Fields only returned if they have been set. So if a field has never been set, neither the 'label' nor
