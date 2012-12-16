@@ -25,10 +25,12 @@ Must be a member of the application.
 ### JSON Input
 ```
 {
-  "status"   : "<status>",    // Status of client log. Options: [open, closed]
-  "severity" : "<severity>",  // Severity Options: [1 - 10]
-  "tags"     : "<tags>",      // Replaces the exiting tag list. Exactly one of the tags must be a 
-                              // well defined tags: [crash, log, feedback].
+  "status"        : "<status>",    // Status of client log. Options: [open, closed]
+  "severity"      : "<severity>",  // Severity Options: [1 - 10]
+  "tags"          : "<tags>",      // Replaces the exiting tag list. Exactly one of the tags must be a 
+                                   // well defined tags: [crash, log, feedback].
+  "issueTracking" : "<action>",    // Execute action on associated issue tracking service. Action
+                                   // options supported ['create']. Silently ignored if issue already exists.
 }
 ```
 
@@ -50,6 +52,8 @@ Must be a member of the application.
       "eventCount"     : "<event_count>",        // total count of the 'well known tag' events (e.g. log count, crash count)
       "message"        : "<message>",
       "remoteControlMode" : "<remote_control_mode>", // Possible values: [active, inactive]
+      "issueTrackingLink" : "<url_of_link>",         // only specified if issue previously created in
+                                                     // in issue tracking service.
    }
 }
 ```
