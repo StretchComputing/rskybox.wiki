@@ -1,7 +1,10 @@
 ## Possible Features
 
 1. **Live Debugging**
-  * remote debug session can be activated for a specific end user
+  * Remote debug session can be activated for a specific end user.
+  * Discovery:
+       * Phase 1. Help screen give live debug option. User clicks and session is pending.
+       * Phase 2. Via rSkybox, member creates session and ids user. Next user log connects session.
   * activated and displayed on end user screen -- not on main Client Log screen
   * implemented as a sort of "stream". End user phone would send "chunks" of logs to app engine which would store the logs in memcache, not the datastore. rSkybox client would poll app engine periodically to get log chunks
   * when member navigates off the end user detailed log page, detailed logging instantly disabled. Need ways to make sure this type of logging is not inadvertently left on.
