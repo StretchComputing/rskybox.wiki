@@ -1,5 +1,5 @@
 ### Description
-Create a stream. If stream by this name already exits and status in 'init', then the existing stream is joined if requested "spot" is still opened. This removes an ordering dependency so that either the member or the endUser can create the stream and the second one in will just join the stream. If endUser making request, "spot" opened if stream exists but has no endUser yet. If member making the request, "spot" opened if stream exists but has no member yet.
+Create a stream. If stream by this name already exits and status in 'init', then the existing stream is joined if requested "spot" is still opened. This removes an ordering dependency so that either the member or the endUser can create the stream and the second one in will just join the stream. If endUser is making request, then the "spot" is opened if stream exists but has no endUser yet. If member is making the request, then the "spot" is opened if stream exists but has no member yet.
 
 ### Resource URI
 ```
