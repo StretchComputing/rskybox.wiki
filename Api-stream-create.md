@@ -24,7 +24,7 @@ Must be a member of the application.
 ### JSON Input
 ```
 {
-  "name"     : "<name>",      // Optional. Stream name. Stream can be updated later with a name.
+  "name"     : "<name>",      // Required. Name used to make the 'connection'. Case insensitive.
   "userId"   : "<user_id>",   // Required if called by endUser. Unique ID for user that does not change over time.
   "memberId" : "<user_id>",   // Required if called by member.
 }
