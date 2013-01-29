@@ -26,7 +26,6 @@ Must be a member of the application.
 {
   "name"     : "<name>",      // Required. Stream name used to make the connection. Must be unique
                               // among all currently active streams. Case insensitive.
-
   "userId"   : "<user_id>",   // Required if called by endUser. Unique ID for user that does not change over time.
   "memberId" : "<user_id>",   // Required if called by member.
 }
