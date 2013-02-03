@@ -1,5 +1,5 @@
 ### Description
-Update specified stream. Only field that currently can be updated is 'status'.
+Update specified stream. Only field that currently can be updated is 'status'. Currently, can only be used to close a stream.
 
 ### Resource URI
 ```
