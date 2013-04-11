@@ -1,5 +1,5 @@
 ### Description
-Get a list of packets sorted in 'date' descending order.
+Get a list of packets sorted in 'date' descending order. Consumer end of a consumer-producer model. Packets are not persisted long term and are only available until retrieved via this API, and then they are deleted.
 
 ### Resource URI
 ```
