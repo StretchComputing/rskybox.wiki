@@ -1,5 +1,5 @@
 ### Description
-Create a packet.
+Create a packet. Producer end of a consumer-producer model. Packets are not persisted long term and are only available until retrieved by consumer. Once retrieved by the consumer, they are deleted.
 
 ### Resource URI
 ```
