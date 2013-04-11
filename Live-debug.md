@@ -19,4 +19,4 @@
 
 ### Alternate Flows
 * if packet count on server exceeds 60, rSkybox auto terminates the stream.
-* if packet count idle for X minutes, rSkybox auto terminates the stream via CRON job
+* if packet count constant for X minutes, rSkybox auto terminates the stream via CRON job
