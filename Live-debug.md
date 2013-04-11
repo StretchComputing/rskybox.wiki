@@ -1,7 +1,7 @@
 ## Stream Entity
 * created for each live debug session.
 * used during debug session and afterwards as a historical record.
-* attributes: createdDate, memberId, endUserId, status (init|open|closed)
+* attributes: createdDate, memberId, endUserId, status (init | open | closed)
 
 ## Packet Entity
 * No Packet Entity. Packet only stored in memcache.
