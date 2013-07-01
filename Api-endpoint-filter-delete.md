@@ -3,7 +3,7 @@ Delete specified endpoint filter.
 
 ### Resource URI
 ```
-/rest/v1/endpointFilters/<endpointFilterId>
+/rest/v1/applications/<applicationId>/endpointFilters/<endpointFilterId>
 ```
 
 ### Method
