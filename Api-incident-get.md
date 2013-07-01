@@ -23,6 +23,20 @@ includeEvents:
   Default: false
   Possible values: [true, false]
 
+localEndPoint:
+  Optional, but must be specified in remoteEndPoint is specified
+  Description: incidents store events in buckets based on keys: name, local endpoint and remote endpoint. This field 
+               partially identifies which incident bucket to return.
+  Default: first incident bucket found
+  Possible values: any string
+
+remoteEndPoint:
+  Optional, but must be specified in localEndPoint is specified
+  Description: incidents store events in buckets based on keys: name, local endpoint and remote endpoint. This field 
+               partially identifies which incident bucket to return.
+  Default: first incident bucket found
+  Possible values: any string
+
 Example: /rest/v1/applications/<applicationId>/incidents/<incidentId>?includeEvents#true
 ```
 
@@ -44,7 +58,10 @@ Example: /rest/v1/applications/<applicationId>/incidents/<incidentId>?includeEve
   "status"         : "<status>",             // Possible values: [open, closed]
   "severity"       : "<severity_level>",     // Possible values: 1 - 10 with 10 being the highest. User interface
                                              // can assign names and or colors to these levels.
-  "name"           : "<name>",               // unique name/label assigned to the log by the client application code
+  "name"           : "<name>",               // unique name/label assigned to the event by the client application code
+  "localEndPoint"  : "<local_endpoint>",     // Name of the local end point which is same as the one requested
+  "remoteEndPoint" : "<remote_endpoint>",    // Name of the remote end point which is same as the one requested
+
   "lastUpdatedDate": "<last_updated_date>",  // ISO 8601 format YYYY-MM-DDThh:mm:ss.fffZ
   "createdDate"    : "<created_date>",       // ISO 8601 format YYYY-MM-DDThh:mm:ss.fffZ
   "tags"           : ["tag1", "tag2", ...]   // at least one of the tags will be well known [crash, log, feedback]
@@ -71,6 +88,7 @@ Example: /rest/v1/applications/<applicationId>/incidents/<incidentId>?includeEve
 100  SUCCESS
 203  USER_NOT_AUTHORIZED_FOR_APPLICATION
 305  APPLICATION_ID_REQUIRED
+503  LOCAL_AND_REMOTE_ENDPOINTS_MUST_BE_SPECIFIED_TOGETHER
 605  APPLICATION_NOT_FOUND
 609  INCIDENT_NOT_FOUND
 ```
