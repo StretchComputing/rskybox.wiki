@@ -52,7 +52,8 @@ Example: https://rskybox-stretchcom.appspot.com/rest/v1/clientLogs?status=archiv
     "summary"         : "<summary_message>",
     "userId"      : "<user_id>,             // unique user identifier
     "userName"    : "<user_name>",          // user name potential combo of first and last name, phone, email
-    "instanceUrl"     : "<instance_url>",
+    "localEndPoint"  : "<local_endpoint>",  // Name of the local end point
+    "remoteEndPoint" : "<remote_endpoint>", // Name of the remote end point
     "logLevel"        : "<log_level>",
     "message"         : "<message>",
     "stackBackTrace"  : ["part1", "part2", ...],
