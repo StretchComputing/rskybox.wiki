@@ -32,7 +32,7 @@ None
 {
   "apiStatus" : "<status message of request>",  // contains success indication or error message if API
                                                 // request fails
-  "endpoints" : [ {
+  "endpointFilters" : [ {
     "id"          : "<end_user_id>",            // Assigned by rSkybox and used by API calls to identify the user
     "appId"       : "<application_id>",        // will always be the same as the application_id specified in URL
   }, ...]
