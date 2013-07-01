@@ -39,8 +39,10 @@ No restrictions.
   "userName"    : "<user_name>",             // Optional. User name of end user. Does not need to be unique or same over time.
                                              // No defined format but suggested to include a combination of the following 
                                              // fields if present: first name, last name, emailAddress, phoneNumber 
-  "localEndPoint"  : "<local_endpoint>",     // Optional. Name of the local end point. 
-  "remoteEndPoint" : "<remote_endpoint>",    // Optional. Name of the remote end point.                                          
+  "localEndPoint"  : "<local_endpoint>",     // Optional. Name of the local end point. If localEndpoint is specified,
+                                             // then remoteEndpoint must also be specified.
+  "remoteEndPoint" : "<remote_endpoint>",    // Optional. Name of the remote end point. If remoteEndpoint is specified,
+                                             // then localEndpoint must also be specified.                                        
   "date"           : "<created_date>",       // Optional.  If provided, use ISO 8601 format YYYY-MM-DDThh:mm:ss.fffZ
                                              // If not provided, server will set createdDate to time this API request
                                              // is received.
