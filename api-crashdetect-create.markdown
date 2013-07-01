@@ -39,8 +39,10 @@ No restrictions.
                                    // after crash. Must be in ISO 8601 format YYYY-MM-DDThh:mm:ss.fffZ
                                    // For backward compatibility, also support  YYYY-MM-DD kk:mm (24 hr clock).
                                    // If not provided, server will set 'date' to time this API request is received.
-"localEndPoint"  : "<local_endpoint>",     // Optional. Name of the local end point. 
-"remoteEndPoint" : "<remote_endpoint>",    // Optional. Name of the remote end point.                                          
+"localEndPoint"  : "<local_endpoint>",     // Optional. Name of the local end point. If localEndpoint is specified,
+                                           // then remoteEndpoint must also be specified.
+"remoteEndPoint" : "<remote_endpoint>",    // Optional. Name of the remote end point. If remoteEndpoint is specified,
+                                           // then localEndpoint must also be specified.                                        
 "appActions"  : [ {                         // FIFO queue of application actions with the most recent on the top
     "description" : "<description>",        // description of action.
     "timestamp"   : "<timestamp>",          // timestamp when action taken. Format: YYYY-MM-DDThh:mm:ss.fffZ
