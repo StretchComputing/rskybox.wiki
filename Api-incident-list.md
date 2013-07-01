@@ -1,6 +1,15 @@
 ### Description
 Get a list of incidents sorted in 'date' descending order.
 
+```
+An Incident is identified by three keys: name, local endpoint and remote endpoint. An incident is a grouping or 
+"bucket" of events where each event matches all three keys.  A rskybox application member can operate on an 
+incident by viewing it (and its associated events), disabling it or closing it.
+
+rSkybox also allows an application member to view incidents just by name. When viewed this way, the different 
+buckets (often used to identify a development environment) in which this incident currently exists is somehow 
+made available to the member for viewing.
+```
 ### Resource URI
 ```
 /rest/v1/applications/<applicationId>/incidents
