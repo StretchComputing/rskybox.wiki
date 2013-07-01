@@ -39,8 +39,10 @@ No restrictions.
   "userName"    : "<user_name>",             // Optional. User name of end user. Does not need to be unique or same over time.
                                              // No defined format but suggested to include a combination of the following 
                                              // fields if present: first name, last name, emailAddress, phoneNumber 
-  "instanceUrl"    : "<instance_url>",       // ServiceNow instance URL that user was logged into when they
-                                             // provided feedback.
+  "localEndPoint"  : "<local_endpoint>",     // Name of the local end point. rSkybox member can filter notifications
+                                             // and incident displays based on local and remote end points.
+  "remoteEndPoint" : "<remote_endpoint>",    // Name of the remote end point. rSkybox member can filter notifications
+                                             // and incident displays based on local and remote end points.                                         
   "date"           : "<created_date>",       // Optional.  If provided, use ISO 8601 format YYYY-MM-DDThh:mm:ss.fffZ
                                              // If not provided, server will set createdDate to time this API request
                                              // is received.
