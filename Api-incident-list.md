@@ -72,7 +72,7 @@ Example: /rest/v1/incidents?status=closed&tag=log
     "message"        : "<message>",
     "appId"          : "<application_id>",   // will always be the same as the application_id specified in URL
     "mode"           : "<mode>"              // remote control mode. Possible values: [active, inactive]
-    "endpoints"  : [ {                       // endpoint pairs in which this incident has requested status.
+    "endpoints"  : [ {                       // endpoint pairs combos contained by events that are part of this incident
                                              // Must contain at least one endpoint pair.
       "localEndPoint"  : "<local_endpoint>", // Name of the local end point.
       "remoteEndPoint" : "<remote_endpoint>",// Name of the remote end point.
