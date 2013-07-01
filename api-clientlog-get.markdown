@@ -38,8 +38,8 @@ Must be a member of the application.
   "summary"         : "<summary_message>",            // summary info like OS version, etc.
   "userId"          : "<user_id>,                     // unique user identifier
   "userName"        : "<user_name>",                  // user name potential combo of first and last name, phone, email
-  "instanceUrl"     : "<instance_url>",               // SNC instance URL the user was connected to when they
-                                                      // provided the client log
+  "localEndPoint"  : "<local_endpoint>",              // Name of the local end point
+  "remoteEndPoint" : "<remote_endpoint>",             // Name of the remote end point
   "logLevel"        : "<log_level>",                  // log level
   "message"         : "<message>",                    // log message
   "stackBackTrace"  : ["part1", "part2", ...]         // stack back trace
