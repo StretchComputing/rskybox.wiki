@@ -27,14 +27,14 @@ localEndPoint:
   Optional, but must be specified if remoteEndPoint is specified
   Description: incidents store events in buckets based on keys: name, local endpoint and remote endpoint. This field 
                partially identifies which incident bucket to return.
-  Default: first incident bucket found
+  Default: first incident bucket found (typically only left blank if it's assumed there is only a single bucket)
   Possible values: any string
 
 remoteEndPoint:
   Optional, but must be specified if localEndPoint is specified
   Description: incidents store events in buckets based on keys: name, local endpoint and remote endpoint. This field 
                partially identifies which incident bucket to return.
-  Default: first incident bucket found
+  Default: first incident bucket found (typically only left blank if it's assumed there is only a single bucket)
   Possible values: any string
 
 Example: /rest/v1/applications/<applicationId>/incidents/<incidentId>?includeEvents#true
