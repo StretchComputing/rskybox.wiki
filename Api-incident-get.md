@@ -24,14 +24,14 @@ includeEvents:
   Possible values: [true, false]
 
 localEndPoint:
-  Optional, but must be specified in remoteEndPoint is specified
+  Optional, but must be specified if remoteEndPoint is specified
   Description: incidents store events in buckets based on keys: name, local endpoint and remote endpoint. This field 
                partially identifies which incident bucket to return.
   Default: first incident bucket found
   Possible values: any string
 
 remoteEndPoint:
-  Optional, but must be specified in localEndPoint is specified
+  Optional, but must be specified if localEndPoint is specified
   Description: incidents store events in buckets based on keys: name, local endpoint and remote endpoint. This field 
                partially identifies which incident bucket to return.
   Default: first incident bucket found
