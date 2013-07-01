@@ -73,6 +73,8 @@ Example: /rest/v1/incidents?status=closed&tag=log
     "severity"       : "<severity_level>",   // Possible values: 1 - 10 with 10 being the highest. User interface
                                              // can assign names and or colors to these levels.
     "name"           : "<name>",             // unique name/label assigned to the log by the client application code
+    "localEndPoint"  : "<local_endpoint>",   // Name of the local end point.
+    "remoteEndPoint" : "<remote_endpoint>",  // Name of the remote end point.
     "lastUpdatedDate": "<last_updated_date>",// ISO 8601 format YYYY-MM-DDThh:mm:ss.fffZ
     "createdDate"    : "<created_date>",     // ISO 8601 format YYYY-MM-DDThh:mm:ss.fffZ
     "tags"           : ["tag1", "tag2", ...] // at least one of the tags will be well known [crash, log, feedback]
@@ -81,12 +83,6 @@ Example: /rest/v1/incidents?status=closed&tag=log
     "message"        : "<message>",
     "appId"          : "<application_id>",   // will always be the same as the application_id specified in URL
     "mode"           : "<mode>"              // remote control mode. Possible values: [active, inactive]
-    "endpoints"  : [ {                       // endpoint pairs combos of by events that are contained in this incident --
-                                             // (i.e. the different incident "buckets" that match this "name")
-                                             // Must contain at least one endpoint pair.
-      "localEndPoint"  : "<local_endpoint>", // Name of the local end point.
-      "remoteEndPoint" : "<remote_endpoint>",// Name of the remote end point.
-     }, ... ]                                    
   }, ...]
 }
 
