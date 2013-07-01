@@ -72,3 +72,10 @@
 ### Packet API
 * [Create](api-packet-create)
 * [List](api-packet-list)
+
+
+### Endpoint Filter API
+* [Create](api-endpoint-filter-create) (agent)
+* [List](api-endpoint-filter-list)
+* [Update](api-endpoint-filter-update)
+
