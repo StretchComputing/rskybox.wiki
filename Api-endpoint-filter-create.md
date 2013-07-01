@@ -1,9 +1,9 @@
 ### Description
-Create a new end user.
+Create a new endpoint filter.
 
 ### Resource URI
 ```
-/rest/v1/applications/<applicationId>/endpoints
+/rest/v1/applications/<applicationId>/endpointFilters
 ```
 
 ### Method
