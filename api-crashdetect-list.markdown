@@ -51,7 +51,8 @@ Example: https://tr-sandbox.appspot.com/rest/crashDetects?status#archived
     "date"        : "<detected_date>",
     "userId"      : "<user_id>,
     "userName"    : "<user_name>",
-    "instanceUrl" : "<instance_url>",
+    "localEndPoint"  : "<local_endpoint>",    // Name of the local end point
+    "remoteEndPoint" : "<remote_endpoint>",   // Name of the remote end point
     "status"      : "<status>",
     "appActions"  : [ {                       // FIFO queue of application actions with the most recent on the top
       "description" : "<description>",        // description of the action.
