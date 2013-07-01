@@ -75,7 +75,7 @@
 
 
 ### Endpoint Filter API
-* [Create](api-endpoint-filter-create) (agent)
+* [Create](api-endpoint-filter-create)
 * [List](api-endpoint-filter-list)
 * [Update](api-endpoint-filter-update)
 
