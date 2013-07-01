@@ -39,6 +39,10 @@ No restrictions.
                                    // after crash. Must be in ISO 8601 format YYYY-MM-DDThh:mm:ss.fffZ
                                    // For backward compatibility, also support  YYYY-MM-DD kk:mm (24 hr clock).
                                    // If not provided, server will set 'date' to time this API request is received.
+"localEndPoint"  : "<local_endpoint>",     // Name of the local end point. rSkybox member can filter notifications
+                                           // and incident displays based on local and remote end points.
+"remoteEndPoint" : "<remote_endpoint>",    // Name of the remote end point. rSkybox member can filter notifications
+                                             // and incident displays based on local and remote end points.                                         
 "appActions"  : [ {                         // FIFO queue of application actions with the most recent on the top
     "description" : "<description>",        // description of action.
     "timestamp"   : "<timestamp>",          // timestamp when action taken. Format: YYYY-MM-DDThh:mm:ss.fffZ
