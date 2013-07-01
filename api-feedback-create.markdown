@@ -33,10 +33,8 @@ No restrictions.
                                       // fields if present: first name, last name, emailAddress, phoneNumber 
   "date"        : "<recorded_date>",  // Date feedback was provided. Must be in ISO 8601 format YYYY-MM-DDThh:mm:ss.fffZ
                                       // For backward compatibility, also support  YYYY-MM-DD kk:mm (24 hr clock).
-  "localEndPoint"  : "<local_endpoint>",     // Name of the local end point. rSkybox member can filter notifications
-                                             // and incident displays based on local and remote end points.
-  "remoteEndPoint" : "<remote_endpoint>",    // Name of the remote end point. rSkybox member can filter notifications
-                                             // and incident displays based on local and remote end points.                                         
+  "localEndPoint"  : "<local_endpoint>",     // Optional. Name of the local end point. 
+  "remoteEndPoint" : "<remote_endpoint>",    // Optional. Name of the remote end point.                                          
 }
 ```
 
