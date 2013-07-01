@@ -33,8 +33,8 @@ Must be a member of the application.
                                                   // YYYY-MM-DDThh:mm:ss.fffZ
   "userId"      : "<user_id>,                     // unique user identifier
   "userName"    : "<user_name>",                  // user name potential combo of first and last name, phone, email
-  "instanceUrl" : "<instance_url>",               // SNC instance URL the user was connected to when they
-                                                  // provided the feedback
+  "localEndPoint"  : "<local_endpoint>",          // Name of the local end point
+  "remoteEndPoint" : "<remote_endpoint>",         // Name of the remote end point
   "status"      : "<status>",                     // Status of feedback. Options: [new, archived]
   "appId"       : "<application_id>",             // will always be the same as the application_id specified in URL
 }
