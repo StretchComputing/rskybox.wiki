@@ -34,8 +34,8 @@ Must be a member of the application.
                                                   // format YYYY-MM-DDThh:mm:ss.fffZ
   "userId"      : "<user_id>,                     // unique user identifier
   "userName"    : "<user_name>",                  // user name potential combo of first and last name, phone, email
-  "instanceUrl" : "<instance_url>",               // Monitored app instance URL the user was connected to when they
-                                                  // provided the feedback
+  "localEndPoint"  : "<local_endpoint>",          // Name of the local end point
+  "remoteEndPoint" : "<remote_endpoint>",         // Name of the remote end point
   "status"      : "<status>",                     // Status of crash detect. Options: [new, archived]
   "appActions"  : [ {                       // FIFO queue of application actions with the most recent on the top
     "description" : "<description>",        // description of the action.
