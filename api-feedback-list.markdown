@@ -49,7 +49,8 @@ Example: https://mobile-pulse.appspot.com/rest/feedback?status=archived
     "date"        : "<recorded_date>",
     "userId"      : "<user_id>,                 // unique user identifier
     "userName"    : "<user_name>",              // user name potential combo of first and last name, phone, email
-    "instanceUrl" : "<instance_url>",
+    "localEndPoint"  : "<local_endpoint>",      // Name of the local end point
+    "remoteEndPoint" : "<remote_endpoint>",     // Name of the remote end point
     "status"      : "<status>",
     "appId"       : "<application_id>",        // will always be the same as the application_id specified in URL
   }, ...]
