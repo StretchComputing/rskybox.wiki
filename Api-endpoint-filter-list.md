@@ -1,5 +1,9 @@
 ### Description
-Get a list of endpoint filters for this application.
+Get a list of endpoint filters for this application. 
+
+```
+Two types of endpoint filters are returned in the list: existing filters created earlier by this member and 'potential' filters that are derived (in an unspecified way) from incident events the server has historically received. The two types of filters are differentiated by the 'id' field -- existing filters have an id, potential filters do not.
+```
 
 ### Resource URI
 ```
@@ -33,7 +37,10 @@ None
   "apiStatus" : "<status message of request>",  // contains success indication or error message if API
                                                 // request fails
   "endpointFilters" : [ {
-    "id"          : "<end_user_id>",           // Assigned by rSkybox and used by API calls to identify the user
+    "id"          : "<endpoint_filter_id>",    // Assigned by rSkybox and used by API calls to identify the end point
+                                               // filter. (as described above, 'potential' filters have no id)
+    "active"      : <boolean>,                 // True if the filter is active, false otherwise. Potential filters
+                                               // will always be false (inactive).
     "localEndPoint"  : "<local_endpoint>",     // Name of the local end point.
     "remoteEndPoint" : "<remote_endpoint>",    // Name of the remote end point.                                        
     "appId"       : "<application_id>",        // will always be the same as the application_id specified in URL
