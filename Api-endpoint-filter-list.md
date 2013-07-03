@@ -3,8 +3,8 @@ Get a list of endpoint filters for this application.
 
 ```
 Two types of endpoint filters are returned in the list: existing filters created earlier by this member and 
-'potential' filters that are derived (in an unspecified way) from incident events the server has historically
-received. The two types of filters are differentiated by the 'id' field -- existing filters have an id,
+potential filters that are derived (in an unspecified way) from incident events the server has historically
+received. The two types of filters are differentiated by the id field -- existing filters have an id,
 potential filters do not.
 ```
 
