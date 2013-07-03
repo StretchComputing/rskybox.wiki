@@ -1,5 +1,5 @@
 ### Description
-Update specified endpoint filter. Only field that currently can be updated is 'status'. 
+Update specified endpoint filter. Only field that currently can be updated is 'active'. 
 
 ### Resource URI
 ```
