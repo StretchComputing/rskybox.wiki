@@ -1,10 +1,9 @@
 ### Description
-Get a list of incidents sorted in 'date' descending order.
+Get a list of incidents sorted in 'date' descending order. Active endpoint filters are applied and so only unfiltered incidents are returned.
 
 ```
 An Incident is identified by three keys: name, local endpoint and remote endpoint. An incident is a grouping or 
-"bucket" of events where each event matches all three keys.  A rskybox application member can operate on an 
-incident by viewing it (and its associated events), disabling it or closing it.
+"bucket" of events where each event matches all three keys. An endpoint filter specifies both a local endpoint and a remote endpoint.  An active filter matches an incident if both the local and remote endpoints specified in the filter match the local and remote endpoints of the incident.  For every application, each user is automatically given an ALL filter. When active, the ALL filter -- by definition -- matches all incidents
 ```
 ### Resource URI
 ```
