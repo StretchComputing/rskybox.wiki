@@ -38,7 +38,8 @@ Must be a member of the application.
                                              // "rSkyboxLogin:<token_value>" portion is already Base64 encoded            
  "numberOfOpenLogs"     : "<number_of_open_logs>",    // number of open logs. Does include those in stealth mode.
  "numberOfOpenCrashes"  : "<number_of_open_crashes>",   // number of open crashes. Does include those in stealth mode.
- "numberOfOpenFeedback" : "<number_of_open_feedback>"   // number of open feedback. Does include those in stealth mode.
+ "numberOfOpenFeedback" : "<number_of_open_feedback>",  // number of open feedback. Does include those in stealth mode.
+ "allFilterActive"      : <boolean>                     // true if ALL filter active for this app; false otherwise
 }
 // Fields only returned if they have been set. So if a field has never been set, neither the 'label' nor
 // 'value' are returned in the JSON object.
