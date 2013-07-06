@@ -8,7 +8,7 @@ An Incident is identified by three keys: name, local endpoint and remote endpoin
 An endpoint filter specifies both a local endpoint and a remote endpoint.  An active filter matches an incident 
 if both the local and remote endpoints specified in the filter match the local and remote endpoints of the 
 incident.  For every application, each user is automatically given an ALL filter. When active, the ALL 
-filter -- by definition -- matches all incidents
+filter -- by definition -- matches all incidents.
 ```
 ### Resource URI
 ```
