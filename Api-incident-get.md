@@ -1,12 +1,6 @@
 ### Description
 Get detailed information on the specified incident.
 
-```
-An Incident is identified by three keys: name, local endpoint and remote endpoint. An incident is a grouping or 
-"bucket" of events where each event matches all three keys.  A rskybox application member can operate on an 
-incident by viewing it (and its associated events), disabling it or closing it.
-```
-
 ### Resource URI
 ```
 /rest/v1/applications/<applicationId>/incidents/<incidentId>
