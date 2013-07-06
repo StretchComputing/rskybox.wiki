@@ -1,11 +1,6 @@
 ### Description
 Create an incident. Note: no known use case where an application would create an incident directly. Instead, an application should create a log, crash or feedback. rSkybox will create the new incident as appropriate. Eventually, we may find a use case where this API will be called directly.
 
-```
-An Incident is identified by three keys: name, local endpoint and remote endpoint. An incident is a grouping or 
-"bucket" of events where each event matches all three keys.  A rskybox application member can operate on an 
-incident by viewing it (and its associated events), disabling it or closing it.
-```
 
 ### Resource URI
 ```
