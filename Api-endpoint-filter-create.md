@@ -25,8 +25,8 @@ No restriction.
 ### JSON Input
 ```
 {
-  "localEndPoint"  : "<local_endpoint>",     // Required. Name of the local end point.
-  "remoteEndPoint" : "<remote_endpoint>",    // Required. Name of the remote end point.                                        
+  "localEndpoint"  : "<local_endpoint>",     // Required. Name of the local end point.
+  "remoteEndpoint" : "<remote_endpoint>",    // Required. Name of the remote end point.                                        
 }
 ```
 
