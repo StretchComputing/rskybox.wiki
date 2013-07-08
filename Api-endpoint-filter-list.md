@@ -44,8 +44,8 @@ None
                                                // filter. (as described above, 'potential' filters have no id)
     "active"      : <boolean>,                 // True if the filter is active, false otherwise. Potential filters
                                                // will always be false (inactive).
-    "localEndPoint"  : "<local_endpoint>",     // Name of the local end point.
-    "remoteEndPoint" : "<remote_endpoint>",    // Name of the remote end point.                                        
+    "localEndpoint"  : "<local_endpoint>",     // Name of the local end point.
+    "remoteEndpoint" : "<remote_endpoint>",    // Name of the remote end point.                                        
     "appId"       : "<application_id>",        // will always be the same as the application_id specified in URL
   }, ...]
 }
