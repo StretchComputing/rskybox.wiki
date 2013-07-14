@@ -1,5 +1,5 @@
 ### Description
-Create a new end user.
+Create a new end user. This API is idempotent (can be called multiple times with error or negative effect). When called periodically, it is used as a simulated PUSH mechanism from the server to the agent to allow the server to send information and commands to the agent (e.g. don't report this error anymore)
 
 ### Resource URI
 ```
