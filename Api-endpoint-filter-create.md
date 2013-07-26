@@ -35,6 +35,7 @@ No restriction.
 {
   "apiStatus" : "<status message of request>",  // contains success indication or error message if API
                                                 // request fails
+   "id"       : "<endpoint_filter_id>",         // web safe ID of new endpoint filter
 }
 ```
 
