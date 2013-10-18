@@ -9,7 +9,7 @@
   * implemented as a sort of "stream". End user phone would send "chunks" of logs to app engine which would store the logs in memcache, not the datastore. rSkybox client would poll app engine periodically to get log chunks
   * when member navigates off the end user detailed log page, detailed logging instantly disabled. Need ways to make sure this type of logging is not inadvertently left on.
   * Can have two App Engine instances: normal and one with detailed logging turned on -- other than that, the exact same code base.  When detailed logging is turned on the specific remote phone, the phone changes it URL to point to the detailed logging app engine instance.  So during a debug session, we would have access to detailed logging both on the client and the server!
-1. **Incidents are Resources**
+1. **Incidents are Resources** (25% complete)
   * resource as in uniform resource identifier (URI)
   * resource is an object with "extras".  It encapsulates many things including severity, status, versions and other contextual information.
   * uses semantic web and RDF concepts, but not in implementation (future work). Unlike a SQL database, RDF supports unstructured data that is loosely coupled and can be widely distributed where each piece of data only tells part of the story.
