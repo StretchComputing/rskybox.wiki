@@ -1,6 +1,6 @@
 ## Possible Features
 
-1. **Live Debugging**
+1. **Live Debugging** (90% complete)
   * Remote debug session can be activated for a specific end user.
   * Discovery:
        * Phase 1. Help screen give live debug option. User clicks and session is pending.
@@ -21,6 +21,24 @@
   * member can turn any log "on" or "off" or put the log into "count only" mode (client reports counts upon request)
   * logs can be configured for all users, or one end user at a time
   * for efficiency, client log configuration can be modified via a single client/server interaction (for efficiency reasons)
+1. **Severity Overlay**
+  * implement a "leaky bucket" algorithm to determine severity of problem
+  * each rSkybox member on options page could use a slider control to determine what severity level results in a notification
+  * severity a function of: #user experiencing the problem, the total number of occurrences, wide spread, etc
+  * Member voting. Similar to like/unlike buttons, developers give their input on severity - so instead of one person deciding the priority of an issue, the team decides.
+1. **Activity Feed**
+  * integrated directly into rSkybox -- similar to rTeam's activity feed
+  * contains auto-postings (e.g. "Joe: viewed client logs",  "Terry: inactivated log xyz")
+  * supports manual postings by members
+  * displays thumbnail of poster right in posting
+  * eventually supports special click actions (e.g. click on 'log inactivated' posting and it displays that log thread)
+1. **CrowdSourcing**
+  * background: a fundamental principle of rSkybox is participation of the device based on the idea a single user device can participate at a higher level than a shared resource like a server.  CrowdSourcing extends the participation to the end user. New business models are now possible with the technologies of the web, cloud and mobile. rSkybox will allow you to put your users to work for which they will receive compensation.
+  * select users are asked to participate. UserTesting.com is intentionally random -- this approach is anything but random. You can select users based on hardware/software version or even their willingness to report problems.
+  * ways select end users can participate
+    * beta testing
+    * usability testing
+    * live debugging sessions (especially needed to address a hw/sw version you don't have in house)
 1. **iPad Log Viewer**
   * use Rails log viewer as starting point. This provides compelling access to log files to rSkybox members.
   * leverage "touch" interface to further enhance log viewer.
@@ -32,11 +50,6 @@
   * promotions
   * known bugs/major bug fixes
   * simplified release notes
-1. **Severity Overlay**
-  * implement a "leaky bucket" algorithm to determine severity of problem
-  * each rSkybox member on options page could use a slider control to determine what severity level results in a notification
-  * severity a function of: #user experiencing the problem, the total number of occurrences, wide spread, etc
-  * Member voting. Similar to like/unlike buttons, developers give their input on severity - so instead of one person deciding the priority of an issue, the team decides.
 1. **Clients Monitoring Server**
   * rSkybox uses the server to monitor clients. But when an app uses cloud infrastructure, immediate access to how the servers is performing may not be available.
   * in this feature, each client the app runs on monitors the server interface. The combined view of all the clients creates a good indicator on how the server is functioning.
@@ -65,24 +78,10 @@
   * with network effect, this because a app ranking mechanism that is based on "real" data
   * candidate for HTML5 
   * have a check-in capability so that becomes an indicator of how many users are aware of a current problem
-1. **Activity Feed**
-  * integrated directly into rSkybox -- similar to rTeam's activity feed
-  * contains auto-postings (e.g. "Joe: viewed client logs",  "Terry: inactivated log xyz")
-  * supports manual postings by members
-  * displays thumbnail of poster right in posting
-  * eventually supports special click actions (e.g. click on 'log inactivated' posting and it displays that log thread)
 1. **Custom Notifications to End Users**
   * notify users when issues they encountered have been resolved
   * meaningful release notes that highlight issues you, as an end user, experienced and are now fixed
   * these will occur automatically as the server associates which errors a users experiences and which bugs are fixed
-1. **CrowdSourcing**
-  * background: a fundamental principle of rSkybox is participation of the device based on the idea a single user device can participate at a higher level than a shared resource like a server.  CrowdSourcing extends the participation to the end user. New business models are now possible with the technologies of the web, cloud and mobile. rSkybox will allow you to put your users to work for which they will receive compensation.
-  * select users are asked to participate. UserTesting.com is intentionally random -- this approach is anything but random. You can select users based on hardware/software version or even their willingness to report problems.
-  * ways select end users can participate
-    * beta testing
-    * usability testing
-    * live debugging sessions (especially needed to address a hw/sw version you don't have in house)
-
 1. **Send code to the client in response to logging/errors**
   * Allow the user to specify messages or possibly even code to send to the user if an incident occurs.
   * UI to let user create incidents and/or add messages/code to send to the client in response to incident reports.
