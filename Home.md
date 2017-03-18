@@ -3,7 +3,6 @@
 * [[TODO List]]
 * [[Project Checklists]]
 
-* [[this is the label|Joe Test 1]]
 
 ## Design
 * [[Notes]]
