@@ -3,7 +3,7 @@
 * [[TODO List]]
 * [[Project Checklists]]
 
-* [[Joe Test 1]]
+* [[Only testing|Joe Test 1]]
 
 ## Design
 * [[Notes]]
